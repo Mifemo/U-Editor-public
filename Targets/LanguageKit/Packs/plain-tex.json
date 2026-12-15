@@ -1,0 +1,92 @@
+{
+  "id": "plain-tex",
+  "name": "Plain TeX",
+  "aliases": [
+    "plaintex"
+  ],
+  "extensions": [],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "tex"
+  ],
+  "contentHints": [
+    "\\\\bye\\b",
+    "\\\\catcode",
+    "\\\\input\\s+\\w"
+  ],
+  "comment": {
+    "line": "%",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "\\def",
+      "\\let",
+      "\\input",
+      "\\bye",
+      "\\catcode",
+      "\\csname",
+      "\\endcsname",
+      "\\hbox",
+      "\\vbox",
+      "\\vskip",
+      "\\hskip",
+      "\\relax",
+      "\\newcount",
+      "\\newdimen",
+      "\\advance",
+      "\\multiply",
+      "\\divide",
+      "\\loop",
+      "\\repeat",
+      "\\if",
+      "\\else",
+      "\\fi",
+      "\\ifx",
+      "\\expandafter",
+      "\\noindent",
+      "\\par",
+      "\\penalty",
+      "\\kern",
+      "\\hfil",
+      "\\vfil",
+      "\\halign",
+      "\\valign",
+      "\\cr",
+      "\\over",
+      "\\global",
+      "\\long",
+      "\\outer",
+      "\\edef",
+      "\\gdef",
+      "\\xdef"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "tex ${file}",
+  "build": "tex ${file}",
+  "test": null,
+  "repl": null,
+  "docs": null
+}

@@ -1,0 +1,48 @@
+{
+  "id": "fountain",
+  "name": "Fountain",
+  "aliases": [
+    "screenplay"
+  ],
+  "extensions": [
+    "fountain"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "FADE IN:",
+      "FADE OUT.",
+      "CUT TO:",
+      "SMASH CUT TO:",
+      "MATCH CUT TO:",
+      "DISSOLVE TO:",
+      "INT.",
+      "EXT.",
+      "EST.",
+      "I/E.",
+      "TITLE:",
+      "CREDIT:",
+      "AUTHOR:",
+      "SOURCE:",
+      "DRAFT DATE:",
+      "CONTACT:",
+      "TRANSITION:",
+      "CENTERED",
+      "THE END",
+      "CONTINUED:",
+      "MORE"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [],
+    "caseInsensitive": false
+  }
+}

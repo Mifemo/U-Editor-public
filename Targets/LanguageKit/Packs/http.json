@@ -1,0 +1,48 @@
+{
+  "id": "http",
+  "name": "HTTP",
+  "aliases": [
+    "http-request",
+    "rest-client"
+  ],
+  "extensions": [
+    "http",
+    "rest"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "GET",
+      "POST",
+      "PUT",
+      "PATCH",
+      "DELETE",
+      "HEAD",
+      "OPTIONS",
+      "CONNECT",
+      "TRACE",
+      "HTTP",
+      "Content-Type",
+      "Accept",
+      "Authorization",
+      "Cookie",
+      "User-Agent",
+      "Host",
+      "###",
+      "@"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  }
+}

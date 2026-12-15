@@ -1,0 +1,148 @@
+{
+  "id": "ada",
+  "name": "Ada",
+  "aliases": [
+    "ada95"
+  ],
+  "extensions": [
+    "adb",
+    "ads"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "--",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "abort",
+      "abs",
+      "accept",
+      "access",
+      "all",
+      "and",
+      "array",
+      "at",
+      "begin",
+      "body",
+      "case",
+      "constant",
+      "declare",
+      "delay",
+      "delta",
+      "digits",
+      "do",
+      "else",
+      "elsif",
+      "end",
+      "entry",
+      "exception",
+      "exit",
+      "for",
+      "function",
+      "generic",
+      "goto",
+      "if",
+      "in",
+      "interface",
+      "is",
+      "limited",
+      "loop",
+      "mod",
+      "new",
+      "not",
+      "null",
+      "of",
+      "or",
+      "others",
+      "out",
+      "overriding",
+      "package",
+      "pragma",
+      "private",
+      "procedure",
+      "protected",
+      "raise",
+      "range",
+      "record",
+      "rem",
+      "renames",
+      "requeue",
+      "return",
+      "reverse",
+      "select",
+      "separate",
+      "subtype",
+      "tagged",
+      "task",
+      "terminate",
+      "then",
+      "type",
+      "until",
+      "use",
+      "when",
+      "while",
+      "with",
+      "xor"
+    ],
+    "types": [
+      "Integer",
+      "Natural",
+      "Positive",
+      "Float",
+      "Boolean",
+      "Character",
+      "String",
+      "Long_Integer",
+      "Duration"
+    ],
+    "builtins": [
+      "Put_Line",
+      "Put",
+      "Get_Line",
+      "Ada.Text_IO",
+      "Ada.Integer_Text_IO",
+      "Ada.Float_Text_IO"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lsp": {
+    "cmd": "ada_language_server",
+    "args": [],
+    "install": {
+      "mac": "alr install ada_language_server  (Alire: brew install alire)",
+      "linux": "alr install ada_language_server  (Alire: https://alire.ada.dev)"
+    }
+  },
+  "build": "gprbuild",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

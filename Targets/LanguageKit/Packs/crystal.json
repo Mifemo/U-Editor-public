@@ -1,0 +1,161 @@
+{
+  "id": "crystal",
+  "name": "Crystal",
+  "aliases": [
+    "cr"
+  ],
+  "extensions": [
+    "cr"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "abstract",
+      "alias",
+      "annotation",
+      "as",
+      "asm",
+      "begin",
+      "break",
+      "case",
+      "class",
+      "def",
+      "do",
+      "else",
+      "elsif",
+      "end",
+      "ensure",
+      "enum",
+      "extend",
+      "for",
+      "fun",
+      "if",
+      "in",
+      "include",
+      "instance_sizeof",
+      "is_a?",
+      "lib",
+      "macro",
+      "module",
+      "next",
+      "nil",
+      "of",
+      "out",
+      "pointerof",
+      "private",
+      "protected",
+      "require",
+      "rescue",
+      "return",
+      "select",
+      "self",
+      "sizeof",
+      "struct",
+      "super",
+      "then",
+      "true",
+      "false",
+      "type",
+      "typeof",
+      "union",
+      "unless",
+      "until",
+      "when",
+      "while",
+      "with",
+      "yield"
+    ],
+    "types": [
+      "Int8",
+      "Int16",
+      "Int32",
+      "Int64",
+      "UInt8",
+      "UInt16",
+      "UInt32",
+      "UInt64",
+      "Float32",
+      "Float64",
+      "String",
+      "Bool",
+      "Char",
+      "Array",
+      "Hash",
+      "Nil",
+      "Symbol",
+      "Range",
+      "Tuple",
+      "NamedTuple"
+    ],
+    "builtins": [
+      "puts",
+      "print",
+      "p",
+      "pp",
+      "raise",
+      "loop",
+      "gets",
+      "sleep",
+      "Set",
+      "Proc",
+      "Time"
+    ],
+    "constants": [
+      "nil",
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "crystalline",
+    "args": [],
+    "install": {
+      "mac": "brew install crystalline",
+      "linux": "download from github.com/elbywan/crystalline/releases"
+    }
+  },
+  "format": {
+    "cmd": "crystal",
+    "args": [
+      "tool",
+      "format",
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "included with crystal",
+      "linux": "included with crystal"
+    }
+  },
+  "run": "crystal run ${file}",
+  "build": "crystal build ${file}",
+  "test": "crystal spec",
+  "repl": {
+    "cmd": "icr",
+    "fallback": "crystal"
+  }
+}

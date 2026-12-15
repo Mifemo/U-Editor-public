@@ -1,0 +1,96 @@
+{
+  "id": "prisma",
+  "name": "Prisma",
+  "extensions": [
+    "prisma"
+  ],
+  "comment": {
+    "line": "//",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "model",
+      "enum",
+      "datasource",
+      "generator",
+      "type",
+      "view",
+      "provider",
+      "url",
+      "output",
+      "previewFeatures",
+      "binaryTargets",
+      "relationMode",
+      "map",
+      "unique",
+      "index",
+      "default",
+      "relation",
+      "id",
+      "updatedAt",
+      "fields",
+      "references",
+      "onDelete",
+      "onUpdate"
+    ],
+    "types": [
+      "String",
+      "Int",
+      "Float",
+      "Boolean",
+      "DateTime",
+      "Json",
+      "Bytes",
+      "BigInt",
+      "Decimal",
+      "Unsupported"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  },
+  "lsp": {
+    "cmd": "prisma-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g @prisma/language-server",
+      "linux": "npm install -g @prisma/language-server"
+    }
+  },
+  "format": {
+    "cmd": "prisma",
+    "args": [
+      "format",
+      "--schema",
+      "${file}"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "npm install -g prisma",
+      "linux": "npm install -g prisma"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id": "xcode",
+  "name": "Xcode (Default)",
+  "summary": "U-Editor's own shortcuts, which follow Xcode and the macOS standards.",
+  "bindings": {}
+}

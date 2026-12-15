@@ -1,0 +1,202 @@
+{
+  "id": "dart",
+  "name": "Dart",
+  "aliases": [],
+  "extensions": [
+    "dart"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "dart",
+  "lexer": {
+    "keywords": [
+      "abstract",
+      "as",
+      "assert",
+      "async",
+      "await",
+      "break",
+      "case",
+      "catch",
+      "class",
+      "const",
+      "continue",
+      "covariant",
+      "default",
+      "deferred",
+      "do",
+      "dynamic",
+      "else",
+      "enum",
+      "export",
+      "extends",
+      "extension",
+      "external",
+      "factory",
+      "false",
+      "final",
+      "finally",
+      "for",
+      "Function",
+      "get",
+      "hide",
+      "if",
+      "implements",
+      "import",
+      "in",
+      "interface",
+      "is",
+      "late",
+      "library",
+      "mixin",
+      "new",
+      "null",
+      "on",
+      "operator",
+      "part",
+      "required",
+      "rethrow",
+      "return",
+      "set",
+      "show",
+      "static",
+      "super",
+      "switch",
+      "sync",
+      "this",
+      "throw",
+      "true",
+      "try",
+      "typedef",
+      "var",
+      "void",
+      "while",
+      "with",
+      "yield"
+    ],
+    "types": [
+      "int",
+      "double",
+      "num",
+      "String",
+      "bool",
+      "List",
+      "Map",
+      "Set",
+      "Future",
+      "Stream",
+      "Object",
+      "Iterable",
+      "Null",
+      "Never",
+      "dynamic",
+      "Record"
+    ],
+    "builtins": [
+      "print",
+      "identical",
+      "identityHashCode",
+      "Duration",
+      "DateTime",
+      "Uri",
+      "RegExp",
+      "StringBuffer"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "'''",
+      "\"\"\"",
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "dart",
+    "args": [
+      "language-server",
+      "--protocol=lsp"
+    ],
+    "install": {
+      "mac": "brew tap dart-lang/dart && brew install dart (or install Flutter, which bundles Dart)",
+      "linux": "sudo apt install dart (after adding the Dart apt repo)"
+    }
+  },
+  "dap": {
+    "cmd": "dart",
+    "args": [
+      "debug_adapter"
+    ],
+    "type": "dart",
+    "launch": {
+      "request": "launch",
+      "type": "dart",
+      "program": "${file}",
+      "cwd": "${workspace}"
+    },
+    "install": {
+      "mac": "bundled with the Dart SDK",
+      "linux": "bundled with the Dart SDK"
+    }
+  },
+  "format": {
+    "cmd": "dart",
+    "args": [
+      "format",
+      "${file}"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "bundled with the Dart SDK",
+      "linux": "bundled with the Dart SDK"
+    }
+  },
+  "lint": {
+    "cmd": "dart",
+    "args": [
+      "analyze",
+      "--format=machine",
+      "${file}"
+    ],
+    "matcher": "^(?<sev>\\w+)\\|[^|]+\\|[^|]+\\|(?<file>[^|]+)\\|(?<line>\\d+)\\|(?<col>\\d+)\\|\\d+\\|(?<msg>.*)$",
+    "install": {
+      "mac": "bundled with the Dart SDK",
+      "linux": "bundled with the Dart SDK"
+    }
+  },
+  "run": "dart ${file}",
+  "build": "dart compile exe ${file}",
+  "test": "dart test",
+  "docs": "https://api.dart.dev/?q=${word}",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

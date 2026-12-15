@@ -1,0 +1,51 @@
+{
+  "id": "graphql",
+  "name": "GraphQL",
+  "extensions": [
+    "graphql",
+    "gql"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "graphql",
+  "lsp": {
+    "cmd": "graphql-lsp",
+    "args": [
+      "server",
+      "-m",
+      "stream"
+    ],
+    "install": {
+      "mac": "npm install -g graphql-language-service-cli",
+      "linux": "npm install -g graphql-language-service-cli"
+    }
+  },
+  "format": {
+    "cmd": "prettier",
+    "args": [
+      "--parser",
+      "graphql"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "npm install -g prettier",
+      "linux": "npm install -g prettier"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "yaml",
+  "name": "YAML",
+  "aliases": [
+    "yml"
+  ],
+  "extensions": [
+    "yml",
+    "yaml"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "yaml",
+  "lsp": {
+    "cmd": "yaml-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "initOptions": {},
+    "install": {
+      "mac": "npm install -g yaml-language-server",
+      "linux": "npm install -g yaml-language-server"
+    }
+  },
+  "lint": {
+    "cmd": "yamllint",
+    "args": [
+      "-f",
+      "parsable",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): \\[(?<sev>\\w+)\\] (?<msg>.*)$",
+    "install": {
+      "mac": "brew install yamllint",
+      "linux": "sudo apt install yamllint  (or: pipx install yamllint)"
+    }
+  },
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

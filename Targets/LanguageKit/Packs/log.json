@@ -1,0 +1,33 @@
+{
+  "id": "log",
+  "name": "Log",
+  "aliases": [
+    "logfile"
+  ],
+  "extensions": [
+    "log"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "ERROR",
+      "WARN",
+      "WARNING",
+      "INFO",
+      "DEBUG",
+      "TRACE",
+      "FATAL",
+      "CRITICAL",
+      "NOTICE",
+      "SEVERE"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": true
+  }
+}

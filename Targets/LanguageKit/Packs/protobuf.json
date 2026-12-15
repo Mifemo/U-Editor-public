@@ -1,0 +1,118 @@
+{
+  "id": "protobuf",
+  "name": "Protocol Buffers",
+  "aliases": [
+    "proto",
+    "proto3"
+  ],
+  "extensions": [
+    "proto"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "syntax",
+      "package",
+      "import",
+      "public",
+      "weak",
+      "option",
+      "message",
+      "enum",
+      "service",
+      "rpc",
+      "returns",
+      "stream",
+      "oneof",
+      "map",
+      "repeated",
+      "optional",
+      "required",
+      "reserved",
+      "extend",
+      "extensions",
+      "to",
+      "max",
+      "group"
+    ],
+    "types": [
+      "double",
+      "float",
+      "int32",
+      "int64",
+      "uint32",
+      "uint64",
+      "sint32",
+      "sint64",
+      "fixed32",
+      "fixed64",
+      "sfixed32",
+      "sfixed64",
+      "bool",
+      "string",
+      "bytes"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  },
+  "lsp": {
+    "cmd": "buf",
+    "args": [
+      "beta",
+      "lsp"
+    ],
+    "install": {
+      "mac": "brew install bufbuild/buf/buf",
+      "linux": "download from github.com/bufbuild/buf/releases"
+    }
+  },
+  "format": {
+    "cmd": "clang-format",
+    "args": [
+      "--assume-filename=${file}"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install clang-format",
+      "linux": "sudo apt install clang-format"
+    }
+  },
+  "lint": {
+    "cmd": "buf",
+    "args": [
+      "lint",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+):(?<msg>.*)$",
+    "install": {
+      "mac": "brew install bufbuild/buf/buf",
+      "linux": "download from github.com/bufbuild/buf/releases"
+    }
+  }
+}

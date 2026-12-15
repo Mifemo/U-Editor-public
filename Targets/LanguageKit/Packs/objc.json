@@ -1,0 +1,153 @@
+{
+  "id": "objc",
+  "name": "Objective-C",
+  "aliases": [
+    "objective-c",
+    "objc",
+    "objective-c++",
+    "objcpp"
+  ],
+  "extensions": [
+    "m",
+    "mm"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "h"
+  ],
+  "contentHints": [
+    "@interface\\b",
+    "@implementation\\b",
+    "@protocol\\b",
+    "#import\\s"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "@interface",
+      "@implementation",
+      "@end",
+      "@protocol",
+      "@property",
+      "@synthesize",
+      "@dynamic",
+      "@class",
+      "@selector",
+      "@encode",
+      "@public",
+      "@private",
+      "@protected",
+      "@try",
+      "@catch",
+      "@finally",
+      "@throw",
+      "@synchronized",
+      "@autoreleasepool",
+      "@import",
+      "self",
+      "super",
+      "nil",
+      "id",
+      "return",
+      "if",
+      "else",
+      "for",
+      "while",
+      "do",
+      "switch",
+      "case",
+      "break",
+      "continue",
+      "default",
+      "typedef",
+      "struct",
+      "enum",
+      "union",
+      "sizeof",
+      "static",
+      "const",
+      "extern",
+      "inline",
+      "void"
+    ],
+    "types": [
+      "id",
+      "BOOL",
+      "NSObject",
+      "NSString",
+      "NSNumber",
+      "NSArray",
+      "NSDictionary",
+      "NSInteger",
+      "NSUInteger",
+      "CGFloat",
+      "SEL",
+      "Class",
+      "IMP"
+    ],
+    "builtins": [],
+    "constants": [
+      "YES",
+      "NO",
+      "nil",
+      "NULL",
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "clangd",
+    "args": [],
+    "install": {
+      "mac": "xcode-select --install  (or brew install llvm)",
+      "linux": "sudo apt install clangd"
+    }
+  },
+  "format": {
+    "cmd": "clang-format",
+    "args": [
+      "--assume-filename=${file}"
+    ],
+    "install": {
+      "mac": "brew install clang-format",
+      "linux": "sudo apt install clang-format"
+    }
+  },
+  "run": "clang -fobjc-arc -framework Foundation ${file} -o ${fileDir}/${fileBasenameNoExtension} && ${fileDir}/${fileBasenameNoExtension}",
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": "https://developer.apple.com/search/?q=${word}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

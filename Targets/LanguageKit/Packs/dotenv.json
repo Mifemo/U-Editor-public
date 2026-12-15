@@ -1,0 +1,34 @@
+{
+  "id": "dotenv",
+  "name": "dotenv",
+  "aliases": [
+    "env"
+  ],
+  "extensions": [],
+  "filenames": [
+    ".env",
+    ".env.local",
+    ".env.example"
+  ],
+  "pathPatterns": [
+    ".env.*"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "export"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

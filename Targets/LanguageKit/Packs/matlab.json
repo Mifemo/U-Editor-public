@@ -1,0 +1,139 @@
+{
+  "id": "matlab",
+  "name": "MATLAB",
+  "aliases": [
+    "matlab",
+    "mlab"
+  ],
+  "extensions": [],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "m"
+  ],
+  "contentHints": [
+    "(?m)^\\s*function\\s",
+    "(?m)^\\s*%"
+  ],
+  "comment": {
+    "line": "%",
+    "block": [
+      "%{",
+      "%}"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "matlab",
+  "lexer": {
+    "keywords": [
+      "function",
+      "end",
+      "if",
+      "elseif",
+      "else",
+      "for",
+      "while",
+      "switch",
+      "case",
+      "otherwise",
+      "do",
+      "until",
+      "break",
+      "continue",
+      "return",
+      "try",
+      "catch",
+      "global",
+      "persistent",
+      "classdef",
+      "properties",
+      "methods",
+      "events",
+      "enumeration",
+      "parfor",
+      "spmd",
+      "arguments"
+    ],
+    "types": [
+      "double",
+      "single",
+      "int8",
+      "int16",
+      "int32",
+      "int64",
+      "uint8",
+      "uint16",
+      "uint32",
+      "uint64",
+      "logical",
+      "char",
+      "string",
+      "cell",
+      "struct",
+      "table",
+      "categorical"
+    ],
+    "builtins": [
+      "disp",
+      "fprintf",
+      "sprintf",
+      "size",
+      "length",
+      "zeros",
+      "ones",
+      "eye",
+      "rand",
+      "plot",
+      "figure",
+      "xlabel",
+      "ylabel",
+      "title",
+      "legend"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "pi",
+      "inf",
+      "nan",
+      "eps",
+      "NaN",
+      "Inf"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "matlab-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g matlab-language-server",
+      "linux": "npm install -g matlab-language-server  (Node.js: sudo apt install nodejs npm)"
+    }
+  },
+  "run": "matlab -batch \"run('${file}')\"",
+  "build": null,
+  "test": "matlab -batch \"runtests\"",
+  "repl": {
+    "cmd": "matlab -nodesktop -nosplash"
+  },
+  "docs": "https://www.mathworks.com/help/search/index.html?qb=${word}"
+}

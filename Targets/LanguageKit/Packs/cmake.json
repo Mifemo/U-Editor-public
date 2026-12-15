@@ -1,0 +1,47 @@
+{
+  "id": "cmake",
+  "name": "CMake",
+  "extensions": [
+    "cmake"
+  ],
+  "filenames": [
+    "CMakeLists.txt"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "#[[",
+      "]]"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ]
+  ],
+  "treeSitter": "cmake",
+  "lsp": {
+    "cmd": "neocmakelsp",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "brew install neocmakelsp",
+      "linux": "cargo install neocmakelsp --locked"
+    }
+  },
+  "format": {
+    "cmd": "cmake-format",
+    "args": [
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "pipx install cmake-format",
+      "linux": "pipx install cmake-format"
+    }
+  },
+  "build": "cmake -S ${fileDir} -B build && cmake --build build",
+  "docs": "https://cmake.org/cmake/help/latest/search.html?q=${word}"
+}

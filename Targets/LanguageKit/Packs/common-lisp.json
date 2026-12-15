@@ -1,0 +1,148 @@
+{
+  "id": "common-lisp",
+  "name": "Common Lisp",
+  "aliases": [
+    "lisp",
+    "sbcl"
+  ],
+  "extensions": [
+    "lisp",
+    "lsp",
+    "asd"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "cl"
+  ],
+  "contentHints": [
+    "^\\s*\\(\\s*(defun|defmacro|defpackage|in-package|defvar|defparameter|defclass)\\b"
+  ],
+  "comment": {
+    "line": ";",
+    "block": [
+      "#|",
+      "|#"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "defun",
+      "defmacro",
+      "defvar",
+      "defparameter",
+      "defconstant",
+      "defclass",
+      "defmethod",
+      "defgeneric",
+      "defstruct",
+      "defpackage",
+      "in-package",
+      "let",
+      "let*",
+      "flet",
+      "labels",
+      "lambda",
+      "if",
+      "cond",
+      "case",
+      "ecase",
+      "typecase",
+      "when",
+      "unless",
+      "do",
+      "dolist",
+      "dotimes",
+      "loop",
+      "return",
+      "return-from",
+      "block",
+      "tagbody",
+      "go",
+      "progn",
+      "prog1",
+      "setq",
+      "setf",
+      "push",
+      "pop",
+      "incf",
+      "decf",
+      "handler-case",
+      "handler-bind",
+      "restart-case",
+      "unwind-protect",
+      "catch",
+      "throw",
+      "signal",
+      "error",
+      "and",
+      "or",
+      "not",
+      "eq",
+      "eql",
+      "equal",
+      "multiple-value-bind",
+      "defsetf"
+    ],
+    "types": [
+      "integer",
+      "float",
+      "string",
+      "list",
+      "vector",
+      "array",
+      "hash-table",
+      "symbol",
+      "number",
+      "character"
+    ],
+    "builtins": [
+      "format",
+      "print",
+      "princ",
+      "car",
+      "cdr",
+      "cons",
+      "list",
+      "append",
+      "mapcar",
+      "reduce",
+      "length",
+      "make-array",
+      "gethash",
+      "aref",
+      "funcall",
+      "apply",
+      "values",
+      "nth",
+      "subseq"
+    ],
+    "constants": [
+      "t",
+      "nil"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "run": "sbcl --script ${file}",
+  "repl": {
+    "cmd": "sbcl",
+    "fallback": "clisp"
+  }
+}

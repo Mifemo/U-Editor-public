@@ -1,0 +1,23 @@
+{
+  "id": "csv",
+  "name": "CSV",
+  "aliases": [
+    "comma-separated-values"
+  ],
+  "extensions": [
+    "csv",
+    "tsv"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "brackets": [],
+  "lexer": {
+    "keywords": [],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  }
+}

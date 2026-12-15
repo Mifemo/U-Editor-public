@@ -1,0 +1,126 @@
+{
+  "id": "octave",
+  "name": "GNU Octave",
+  "aliases": [
+    "octave"
+  ],
+  "extensions": [],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "m"
+  ],
+  "contentHints": [
+    "(?m)^\\s*(endfunction|endif|endwhile|endfor|endswitch)\\b",
+    "(?m)^\\s*#"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "%{",
+      "%}"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "function",
+      "endfunction",
+      "if",
+      "elseif",
+      "else",
+      "endif",
+      "for",
+      "endfor",
+      "while",
+      "endwhile",
+      "do",
+      "until",
+      "switch",
+      "case",
+      "otherwise",
+      "endswitch",
+      "try",
+      "catch",
+      "end_try_catch",
+      "unwind_protect",
+      "unwind_protect_cleanup",
+      "end_unwind_protect",
+      "break",
+      "continue",
+      "return",
+      "global",
+      "persistent",
+      "parfor",
+      "endparfor"
+    ],
+    "types": [
+      "double",
+      "single",
+      "int8",
+      "int16",
+      "int32",
+      "int64",
+      "uint8",
+      "uint16",
+      "uint32",
+      "uint64",
+      "logical",
+      "char",
+      "cell",
+      "struct"
+    ],
+    "builtins": [
+      "printf",
+      "fprintf",
+      "disp",
+      "size",
+      "numel",
+      "zeros",
+      "ones",
+      "eye",
+      "rand",
+      "plot",
+      "figure",
+      "xlabel",
+      "ylabel",
+      "title",
+      "legend"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "pi",
+      "e",
+      "Inf",
+      "NaN",
+      "NA",
+      "eps"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "octave --no-gui --quiet ${file}",
+  "build": null,
+  "test": null,
+  "repl": {
+    "cmd": "octave"
+  },
+  "docs": null
+}

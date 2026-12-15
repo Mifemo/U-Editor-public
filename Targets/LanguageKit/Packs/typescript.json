@@ -1,0 +1,92 @@
+{
+  "id": "typescript",
+  "name": "TypeScript",
+  "aliases": ["ts"],
+  "extensions": ["ts", "tsx", "mts", "cts"],
+  "filenames": [],
+  "shebangs": ["ts-node", "tsx", "deno", "bun"],
+  "comment": {
+    "line": "//",
+    "block": ["/*", "*/"]
+  },
+  "brackets": [["(", ")"], ["[", "]"], ["{", "}"]],
+  "treeSitter": "typescript",
+  "lexer": {
+    "keywords": [
+      "function", "const", "let", "var", "if", "else", "for", "while", "do", "return", "class",
+      "extends", "import", "export", "from", "default", "async", "await", "try", "catch", "finally",
+      "throw", "new", "delete", "typeof", "instanceof", "in", "of", "switch", "case", "break",
+      "continue", "yield", "static", "get", "set", "void", "with", "debugger", "interface", "type",
+      "implements", "enum", "namespace", "declare", "readonly", "abstract", "public", "private",
+      "protected", "as", "satisfies", "keyof", "infer", "is"
+    ],
+    "types": [
+      "string", "number", "boolean", "any", "unknown", "never", "object", "symbol", "bigint", "Array",
+      "Promise", "Map", "Set", "Record", "Partial", "Readonly"
+    ],
+    "builtins": [
+      "this", "super", "console", "window", "document", "process", "require", "module", "exports",
+      "globalThis"
+    ],
+    "constants": ["true", "false", "null", "undefined", "NaN", "Infinity"],
+    "strings": ["`", "\"", "'"],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "typescript-language-server",
+    "args": ["--stdio"],
+    "initOptions": {},
+    "install": {
+      "mac": "npm install -g typescript typescript-language-server",
+      "linux": "npm install -g typescript typescript-language-server  (Node.js: sudo apt install nodejs npm)"
+    }
+  },
+  "dap": {
+    "cmd": "js-debug-adapter",
+    "args": ["${port}", "127.0.0.1"],
+    "type": "pwa-node",
+    "launch": {
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspace}",
+      "runtimeExecutable": "tsx",
+      "console": "internalConsole"
+    },
+    "install": {
+      "mac": "Get js-debug-dap-*.tar.gz from github.com/microsoft/vscode-js-debug/releases and put a js-debug-adapter launcher on PATH that runs: node <dir>/js-debug/src/dapDebugServer.js \"$@\"",
+      "linux": "Get js-debug-dap-*.tar.gz from github.com/microsoft/vscode-js-debug/releases and put a js-debug-adapter launcher on PATH that runs: node <dir>/js-debug/src/dapDebugServer.js \"$@\""
+    }
+  },
+  "format": {
+    "cmd": "prettier",
+    "args": ["--stdin-filepath", "${file}"],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install prettier",
+      "linux": "npm install -g prettier"
+    }
+  },
+  "lint": {
+    "cmd": "eslint",
+    "args": ["--format", "unix", "${file}"],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*?) \\[(?<sev>Error|Warning|error|warning)(?:/[^\\]]*)?\\]$",
+    "install": {
+      "mac": "npm install -g eslint",
+      "linux": "npm install -g eslint"
+    }
+  },
+  "run": "npx --yes tsx ${file}",
+  "build": "npx tsc --noEmit",
+  "test": "npm test",
+  "repl": {
+    "cmd": "tsx",
+    "fallback": "node"
+  },
+  "inspector": null,
+  "docs": "https://www.typescriptlang.org/search?q=${word}",
+  "snippets": "typescript.json",
+  "columns": {
+    "rulers": [100],
+    "fixedForm": false
+  }
+}

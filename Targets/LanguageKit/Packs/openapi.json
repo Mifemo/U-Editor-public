@@ -1,0 +1,65 @@
+{
+  "id": "openapi",
+  "name": "OpenAPI",
+  "aliases": [
+    "swagger"
+  ],
+  "extensions": [],
+  "pathPatterns": [
+    "openapi*.yaml",
+    "openapi*.yml",
+    "openapi*.json",
+    "swagger*.json",
+    "swagger*.yaml",
+    "swagger*.yml"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "openapi",
+      "swagger",
+      "info",
+      "paths",
+      "components",
+      "servers",
+      "tags",
+      "schemas",
+      "responses",
+      "parameters",
+      "requestBody",
+      "operationId",
+      "get",
+      "put",
+      "post",
+      "delete",
+      "patch",
+      "$ref",
+      "required",
+      "securitySchemes",
+      "description",
+      "summary"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

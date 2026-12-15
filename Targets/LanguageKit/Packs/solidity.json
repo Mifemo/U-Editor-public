@@ -1,0 +1,194 @@
+{
+  "id": "solidity",
+  "name": "Solidity",
+  "aliases": [
+    "sol"
+  ],
+  "extensions": [
+    "sol"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "contract",
+      "interface",
+      "library",
+      "abstract",
+      "is",
+      "function",
+      "modifier",
+      "constructor",
+      "event",
+      "emit",
+      "error",
+      "struct",
+      "enum",
+      "mapping",
+      "public",
+      "private",
+      "internal",
+      "external",
+      "pure",
+      "view",
+      "payable",
+      "constant",
+      "immutable",
+      "override",
+      "virtual",
+      "returns",
+      "return",
+      "if",
+      "else",
+      "for",
+      "while",
+      "do",
+      "break",
+      "continue",
+      "try",
+      "catch",
+      "throw",
+      "revert",
+      "require",
+      "assert",
+      "new",
+      "delete",
+      "import",
+      "pragma",
+      "using",
+      "storage",
+      "memory",
+      "calldata",
+      "indexed",
+      "unchecked",
+      "fallback",
+      "receive",
+      "assembly",
+      "type",
+      "anonymous",
+      "solidity"
+    ],
+    "types": [
+      "address",
+      "bool",
+      "string",
+      "bytes",
+      "bytes32",
+      "uint",
+      "uint8",
+      "uint16",
+      "uint32",
+      "uint64",
+      "uint128",
+      "uint256",
+      "int",
+      "int8",
+      "int32",
+      "int64",
+      "int128",
+      "int256",
+      "fixed",
+      "ufixed"
+    ],
+    "builtins": [
+      "msg",
+      "block",
+      "tx",
+      "abi",
+      "keccak256",
+      "sha256",
+      "ripemd160",
+      "ecrecover",
+      "selfdestruct",
+      "addmod",
+      "mulmod",
+      "gasleft",
+      "blockhash"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "wei",
+      "gwei",
+      "ether",
+      "seconds",
+      "minutes",
+      "hours",
+      "days",
+      "weeks",
+      "years"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "nomicfoundation-solidity-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g @nomicfoundation/solidity-language-server",
+      "linux": "npm install -g @nomicfoundation/solidity-language-server"
+    }
+  },
+  "format": {
+    "cmd": "npx",
+    "args": [
+      "prettier",
+      "--stdin-filepath",
+      "${file}"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "npm install -g prettier prettier-plugin-solidity",
+      "linux": "npm install -g prettier prettier-plugin-solidity"
+    }
+  },
+  "lint": {
+    "cmd": "npx",
+    "args": [
+      "solhint",
+      "-f",
+      "unix",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+) - (?<msg>.*)$",
+    "install": {
+      "mac": "npm install -g solhint",
+      "linux": "npm install -g solhint"
+    }
+  },
+  "build": "npx hardhat compile",
+  "test": "npx hardhat test",
+  "docs": "https://docs.soliditylang.org/en/latest/search.html?q=${word}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

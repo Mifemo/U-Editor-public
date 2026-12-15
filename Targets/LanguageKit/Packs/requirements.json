@@ -1,0 +1,37 @@
+{
+  "id": "requirements",
+  "name": "pip requirements",
+  "aliases": [
+    "requirements-txt"
+  ],
+  "extensions": [],
+  "filenames": [
+    "requirements.txt"
+  ],
+  "pathPatterns": [
+    "requirements-*.txt",
+    "requirements_*.txt"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "-r",
+      "-c",
+      "-e",
+      "-i",
+      "--index-url",
+      "--extra-index-url",
+      "--hash",
+      "--no-binary",
+      "--only-binary",
+      "--find-links",
+      "--trusted-host",
+      "--require-hashes"
+    ],
+    "strings": []
+  }
+}

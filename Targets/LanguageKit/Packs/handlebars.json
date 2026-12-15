@@ -1,0 +1,61 @@
+{
+  "id": "handlebars",
+  "name": "Handlebars",
+  "aliases": [
+    "hbs",
+    "mustache"
+  ],
+  "extensions": [
+    "hbs",
+    "handlebars"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "{{!--",
+      "--}}"
+    ]
+  },
+  "brackets": [
+    [
+      "{{",
+      "}}"
+    ],
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "if",
+      "else",
+      "unless",
+      "each",
+      "with",
+      "in",
+      "as",
+      "this",
+      "lookup",
+      "log",
+      "block",
+      "partial",
+      "yield",
+      "dynamic"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null",
+      "undefined"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

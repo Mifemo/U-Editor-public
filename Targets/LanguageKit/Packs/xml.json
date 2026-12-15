@@ -1,0 +1,98 @@
+{
+  "id": "xml",
+  "name": "XML",
+  "aliases": [
+    "xsd",
+    "xslt"
+  ],
+  "extensions": [
+    "xml",
+    "xsd",
+    "xsl",
+    "xslt",
+    "svg",
+    "plist",
+    "csproj",
+    "vbproj",
+    "fsproj"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "<",
+      ">"
+    ],
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "DOCTYPE",
+      "ELEMENT",
+      "ATTLIST",
+      "ENTITY",
+      "NOTATION",
+      "CDATA",
+      "PUBLIC",
+      "SYSTEM",
+      "xmlns",
+      "version",
+      "encoding",
+      "standalone"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  },
+  "lsp": {
+    "cmd": "lemminx",
+    "args": [],
+    "install": {
+      "mac": "brew install lemminx",
+      "linux": "download the binary from github.com/eclipse/lemminx/releases"
+    }
+  },
+  "format": {
+    "cmd": "xmllint",
+    "args": [
+      "--format",
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install libxml2",
+      "linux": "sudo apt install libxml2-utils"
+    }
+  },
+  "lint": {
+    "cmd": "xmllint",
+    "args": [
+      "--noout",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install libxml2",
+      "linux": "sudo apt install libxml2-utils"
+    }
+  },
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

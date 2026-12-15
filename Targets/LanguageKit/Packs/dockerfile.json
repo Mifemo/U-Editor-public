@@ -1,0 +1,93 @@
+{
+  "id": "dockerfile",
+  "name": "Dockerfile",
+  "aliases": [
+    "docker",
+    "containerfile"
+  ],
+  "extensions": [
+    "dockerfile"
+  ],
+  "filenames": [
+    "Dockerfile",
+    "Containerfile"
+  ],
+  "pathPatterns": [
+    "Dockerfile.*",
+    "*.dockerfile"
+  ],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "treeSitter": "dockerfile",
+  "lexer": {
+    "keywords": [
+      "FROM",
+      "AS",
+      "RUN",
+      "CMD",
+      "LABEL",
+      "EXPOSE",
+      "ENV",
+      "ADD",
+      "COPY",
+      "ENTRYPOINT",
+      "VOLUME",
+      "USER",
+      "WORKDIR",
+      "ARG",
+      "ONBUILD",
+      "STOPSIGNAL",
+      "HEALTHCHECK",
+      "SHELL",
+      "MAINTAINER"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lsp": {
+    "cmd": "docker-langserver",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g dockerfile-language-server-nodejs",
+      "linux": "npm install -g dockerfile-language-server-nodejs"
+    }
+  },
+  "lint": {
+    "cmd": "hadolint",
+    "args": [
+      "--no-color",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+) \\S+ (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install hadolint",
+      "linux": "download binary from github.com/hadolint/hadolint/releases"
+    }
+  },
+  "build": "docker build -f ${file} -t ${fileBasenameNoExtension} ${fileDir}",
+  "docs": "https://docs.docker.com/search/?q=${word}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

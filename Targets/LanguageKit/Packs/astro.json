@@ -1,0 +1,89 @@
+{
+  "id": "astro",
+  "name": "Astro",
+  "extensions": [
+    "astro"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "if",
+      "else",
+      "each",
+      "await",
+      "then",
+      "catch",
+      "key",
+      "html",
+      "debug",
+      "const",
+      "let",
+      "var",
+      "export",
+      "import",
+      "from",
+      "as",
+      "function",
+      "return",
+      "class",
+      "new",
+      "true",
+      "false",
+      "null",
+      "props",
+      "Astro",
+      "slot",
+      "set",
+      "is"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'",
+      "`"
+    ]
+  },
+  "lsp": {
+    "cmd": "astro-ls",
+    "args": [
+      "--stdio"
+    ],
+    "initOptions": {
+      "typescript": {}
+    },
+    "install": {
+      "mac": "npm install -g @astrojs/language-server",
+      "linux": "npm install -g @astrojs/language-server"
+    }
+  },
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

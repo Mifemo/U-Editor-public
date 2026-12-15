@@ -1,0 +1,129 @@
+{
+  "id": "prolog",
+  "name": "Prolog",
+  "aliases": [
+    "swipl"
+  ],
+  "extensions": [
+    "pro",
+    "prolog"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "pl"
+  ],
+  "contentHints": [
+    "^\\s*:-\\s*\\w",
+    "^\\s*\\w+\\([^)]*\\)\\s*:-"
+  ],
+  "comment": {
+    "line": "%",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "is",
+      "mod",
+      "rem",
+      "not",
+      "call",
+      "catch",
+      "throw",
+      "findall",
+      "bagof",
+      "setof",
+      "forall",
+      "assert",
+      "asserta",
+      "assertz",
+      "retract",
+      "dynamic",
+      "discontiguous",
+      "initialization",
+      "module",
+      "use_module",
+      "ensure_loaded",
+      "consult",
+      "include",
+      "op",
+      "format",
+      "write",
+      "nl",
+      "halt",
+      "fail",
+      "true",
+      "once",
+      "ignore",
+      "between",
+      "succ_or_fail",
+      "table"
+    ],
+    "types": [],
+    "builtins": [
+      "atom_length",
+      "atom_codes",
+      "atom_chars",
+      "length",
+      "append",
+      "member",
+      "msort",
+      "sort",
+      "nth0",
+      "nth1",
+      "maplist",
+      "foldl",
+      "format_atom",
+      "read_term",
+      "write_canonical"
+    ],
+    "constants": [
+      "[]"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "swipl",
+    "args": [
+      "-g",
+      "use_module(library(lsp_server)).",
+      "-g",
+      "lsp_server:main",
+      "-t",
+      "halt",
+      "--",
+      "stdio"
+    ],
+    "install": {
+      "mac": "brew install swi-prolog, then in swipl: pack_install(lsp_server).",
+      "linux": "sudo apt install swi-prolog, then in swipl: pack_install(lsp_server)."
+    }
+  },
+  "run": "swipl ${file}",
+  "test": "swipl -g run_tests -t halt ${file}",
+  "repl": {
+    "cmd": "swipl",
+    "fallback": null
+  }
+}

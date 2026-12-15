@@ -1,0 +1,233 @@
+{
+  "id": "php",
+  "name": "PHP",
+  "aliases": [
+    "php"
+  ],
+  "extensions": [
+    "php",
+    "phtml",
+    "php3",
+    "php4",
+    "php5",
+    "phps"
+  ],
+  "filenames": [],
+  "shebangs": [
+    "php"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "php",
+  "lexer": {
+    "keywords": [
+      "abstract",
+      "and",
+      "array",
+      "as",
+      "break",
+      "callable",
+      "case",
+      "catch",
+      "class",
+      "clone",
+      "const",
+      "continue",
+      "declare",
+      "default",
+      "die",
+      "do",
+      "echo",
+      "else",
+      "elseif",
+      "empty",
+      "enddeclare",
+      "endfor",
+      "endforeach",
+      "endif",
+      "endswitch",
+      "endwhile",
+      "enum",
+      "eval",
+      "exit",
+      "extends",
+      "final",
+      "finally",
+      "fn",
+      "for",
+      "foreach",
+      "function",
+      "global",
+      "goto",
+      "if",
+      "implements",
+      "include",
+      "include_once",
+      "instanceof",
+      "insteadof",
+      "interface",
+      "isset",
+      "list",
+      "match",
+      "namespace",
+      "new",
+      "or",
+      "print",
+      "private",
+      "protected",
+      "public",
+      "readonly",
+      "require",
+      "require_once",
+      "return",
+      "static",
+      "switch",
+      "throw",
+      "trait",
+      "try",
+      "unset",
+      "use",
+      "var",
+      "while",
+      "xor",
+      "yield",
+      "from"
+    ],
+    "types": [
+      "int",
+      "float",
+      "string",
+      "bool",
+      "array",
+      "object",
+      "iterable",
+      "mixed",
+      "void",
+      "never",
+      "null",
+      "false",
+      "true",
+      "self",
+      "parent"
+    ],
+    "builtins": [
+      "strlen",
+      "count",
+      "array_map",
+      "array_filter",
+      "str_replace",
+      "json_encode",
+      "json_decode",
+      "var_dump",
+      "print_r",
+      "sprintf",
+      "preg_match",
+      "preg_replace",
+      "explode",
+      "implode"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null",
+      "PHP_EOL",
+      "PHP_VERSION",
+      "__FILE__",
+      "__LINE__",
+      "__DIR__",
+      "__CLASS__",
+      "__FUNCTION__",
+      "__METHOD__",
+      "__NAMESPACE__"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "intelephense",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g intelephense",
+      "linux": "npm install -g intelephense  (Node.js: sudo apt install nodejs npm)"
+    }
+  },
+  "dap": {
+    "cmd": "php-debug-adapter",
+    "args": [],
+    "type": "php",
+    "launch": {
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspace}",
+      "port": 9003
+    },
+    "install": {
+      "mac": "pecl install xdebug; get vscode-php-debug (github.com/xdebug/vscode-php-debug/releases) and put a php-debug-adapter launcher on PATH that runs: node <dir>/extension/out/phpDebug.js",
+      "linux": "pecl install xdebug; get vscode-php-debug (github.com/xdebug/vscode-php-debug/releases) and put a php-debug-adapter launcher on PATH that runs: node <dir>/extension/out/phpDebug.js"
+    }
+  },
+  "format": {
+    "cmd": "php-cs-fixer",
+    "args": [
+      "fix",
+      "--using-cache=no",
+      "--quiet",
+      "${file}"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "brew install php-cs-fixer",
+      "linux": "sudo apt install php-cs-fixer"
+    }
+  },
+  "lint": {
+    "cmd": "php",
+    "args": [
+      "-l",
+      "${file}"
+    ],
+    "matcher": "^(?:PHP )?Parse error:\\s+(?<msg>.*?) in (?<file>.+?) on line (?<line>\\d+)$",
+    "install": {
+      "mac": "brew install php",
+      "linux": "sudo apt install php-cli"
+    }
+  },
+  "run": "php ${file}",
+  "build": null,
+  "test": "vendor/bin/phpunit",
+  "repl": {
+    "cmd": "psysh",
+    "fallback": "php -a"
+  },
+  "docs": "https://www.php.net/manual-search.php?q=${word}",
+  "columns": {
+    "rulers": [
+      120
+    ],
+    "fixedForm": false
+  }
+}

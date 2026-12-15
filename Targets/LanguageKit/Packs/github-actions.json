@@ -1,0 +1,56 @@
+{
+  "id": "github-actions",
+  "name": "GitHub Actions",
+  "aliases": [
+    "gha"
+  ],
+  "extensions": [],
+  "pathPatterns": [
+    ".github/workflows/*.yml",
+    ".github/workflows/*.yaml"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "yaml",
+  "lsp": {
+    "cmd": "yaml-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "initOptions": {
+      "yaml": {
+        "schemas": {
+          "https://json.schemastore.org/github-workflow.json": ".github/workflows/*.yml"
+        }
+      }
+    },
+    "install": {
+      "mac": "npm install -g yaml-language-server",
+      "linux": "npm install -g yaml-language-server"
+    }
+  },
+  "lint": {
+    "cmd": "actionlint",
+    "args": [
+      "-no-color",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install actionlint",
+      "linux": "go install github.com/rhysd/actionlint/cmd/actionlint@latest"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "nim",
+  "name": "Nim",
+  "aliases": [
+    "nimrod"
+  ],
+  "extensions": [
+    "nim",
+    "nims",
+    "nimble"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": [
+      "#[",
+      "]#"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "addr",
+      "and",
+      "as",
+      "asm",
+      "bind",
+      "block",
+      "break",
+      "case",
+      "cast",
+      "concept",
+      "const",
+      "continue",
+      "converter",
+      "defer",
+      "discard",
+      "distinct",
+      "div",
+      "do",
+      "elif",
+      "else",
+      "end",
+      "enum",
+      "except",
+      "export",
+      "finally",
+      "for",
+      "from",
+      "func",
+      "if",
+      "import",
+      "in",
+      "include",
+      "interface",
+      "is",
+      "isnot",
+      "iterator",
+      "let",
+      "macro",
+      "method",
+      "mixin",
+      "mod",
+      "nil",
+      "not",
+      "notin",
+      "object",
+      "of",
+      "or",
+      "out",
+      "proc",
+      "ptr",
+      "raise",
+      "ref",
+      "return",
+      "shl",
+      "shr",
+      "static",
+      "template",
+      "try",
+      "tuple",
+      "type",
+      "using",
+      "var",
+      "when",
+      "while",
+      "xor",
+      "yield"
+    ],
+    "types": [
+      "int",
+      "int8",
+      "int16",
+      "int32",
+      "int64",
+      "uint",
+      "uint8",
+      "uint16",
+      "uint32",
+      "uint64",
+      "float",
+      "float32",
+      "float64",
+      "bool",
+      "char",
+      "string",
+      "cstring",
+      "seq",
+      "array",
+      "openArray",
+      "set",
+      "Table",
+      "ref",
+      "ptr"
+    ],
+    "builtins": [
+      "echo",
+      "len",
+      "newSeq",
+      "add",
+      "discard",
+      "assert",
+      "doAssert",
+      "repr",
+      "toString",
+      "readLine"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "nil"
+    ],
+    "strings": [
+      "\"\"\"",
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "nimlangserver",
+    "args": [],
+    "install": {
+      "mac": "nimble install nimlangserver",
+      "linux": "nimble install nimlangserver"
+    }
+  },
+  "format": {
+    "cmd": "nimpretty",
+    "args": [
+      "${file}"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "nimble install nimpretty",
+      "linux": "nimble install nimpretty"
+    }
+  },
+  "run": "nim r ${file}",
+  "build": "nim c ${file}",
+  "test": "nimble test",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

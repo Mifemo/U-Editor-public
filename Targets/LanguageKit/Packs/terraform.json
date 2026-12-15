@@ -1,0 +1,57 @@
+{
+  "id": "terraform",
+  "name": "Terraform",
+  "aliases": [
+    "tf"
+  ],
+  "extensions": [
+    "tf",
+    "tfvars"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "hcl",
+  "lsp": {
+    "cmd": "terraform-ls",
+    "args": [
+      "serve"
+    ],
+    "install": {
+      "mac": "brew install hashicorp/tap/terraform-ls",
+      "linux": "download from releases.hashicorp.com/terraform-ls"
+    }
+  },
+  "format": {
+    "cmd": "terraform",
+    "args": [
+      "fmt",
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install terraform",
+      "linux": "see developer.hashicorp.com/terraform/install"
+    }
+  },
+  "build": "terraform -chdir=${fileDir} validate",
+  "docs": "https://developer.hashicorp.com/terraform/search?q=${word}"
+}

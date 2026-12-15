@@ -1,0 +1,181 @@
+{
+  "id": "verilog",
+  "name": "Verilog",
+  "aliases": [
+    "systemverilog",
+    "sv"
+  ],
+  "extensions": [
+    "sv",
+    "svh"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "module",
+      "endmodule",
+      "input",
+      "output",
+      "inout",
+      "wire",
+      "reg",
+      "logic",
+      "always",
+      "always_ff",
+      "always_comb",
+      "always_latch",
+      "assign",
+      "begin",
+      "end",
+      "if",
+      "else",
+      "case",
+      "casex",
+      "casez",
+      "endcase",
+      "for",
+      "while",
+      "repeat",
+      "forever",
+      "initial",
+      "function",
+      "endfunction",
+      "task",
+      "endtask",
+      "parameter",
+      "localparam",
+      "posedge",
+      "negedge",
+      "or",
+      "and",
+      "not",
+      "default",
+      "generate",
+      "endgenerate",
+      "genvar",
+      "typedef",
+      "struct",
+      "enum",
+      "package",
+      "endpackage",
+      "interface",
+      "endinterface",
+      "import",
+      "export",
+      "class",
+      "endclass",
+      "fork",
+      "join",
+      "return",
+      "packed",
+      "unique",
+      "priority",
+      "automatic",
+      "static",
+      "const"
+    ],
+    "types": [
+      "wire",
+      "reg",
+      "logic",
+      "bit",
+      "byte",
+      "shortint",
+      "int",
+      "longint",
+      "integer",
+      "real",
+      "realtime",
+      "time",
+      "signed",
+      "unsigned"
+    ],
+    "builtins": [
+      "$display",
+      "$write",
+      "$monitor",
+      "$finish",
+      "$stop",
+      "$time",
+      "$random",
+      "$readmemh",
+      "$readmemb",
+      "$fopen",
+      "$fclose",
+      "$dumpfile",
+      "$dumpvars",
+      "$clog2",
+      "$error",
+      "$info"
+    ],
+    "constants": [
+      "x",
+      "z"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "verible-verilog-ls",
+    "args": [],
+    "install": {
+      "mac": "brew install verible",
+      "linux": "download from github.com/chipsalliance/verible/releases"
+    }
+  },
+  "format": {
+    "cmd": "verible-verilog-format",
+    "args": [
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install verible",
+      "linux": "download from github.com/chipsalliance/verible/releases"
+    }
+  },
+  "lint": {
+    "cmd": "verible-verilog-lint",
+    "args": [
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install verible",
+      "linux": "download from github.com/chipsalliance/verible/releases"
+    }
+  },
+  "run": "iverilog -g2012 -o ${fileBasenameNoExtension}.out ${file} && vvp ${fileBasenameNoExtension}.out",
+  "build": "iverilog -g2012 -o ${fileBasenameNoExtension}.out ${file}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

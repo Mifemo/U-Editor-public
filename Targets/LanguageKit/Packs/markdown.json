@@ -1,0 +1,93 @@
+{
+  "id": "markdown",
+  "name": "Markdown",
+  "aliases": [
+    "md",
+    "mdown",
+    "mkd"
+  ],
+  "extensions": [
+    "md",
+    "markdown",
+    "mdown",
+    "mkd",
+    "mkdn"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": null,
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": null,
+  "lexer": {
+    "keywords": [],
+    "types": [],
+    "builtins": [],
+    "strings": [],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "marksman",
+    "args": [
+      "server"
+    ],
+    "initOptions": {},
+    "install": {
+      "mac": "brew install marksman",
+      "linux": "Download from github.com/artempyanykh/marksman/releases  (or: snap install marksman)"
+    }
+  },
+  "dap": null,
+  "format": {
+    "cmd": "prettier",
+    "args": [
+      "--stdin-filepath",
+      "${file}"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install prettier",
+      "linux": "npm install -g prettier"
+    }
+  },
+  "lint": {
+    "cmd": "markdownlint",
+    "args": [
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+)(?::(?<col>\\d+))? (?<msg>.*)$",
+    "install": {
+      "mac": "brew install markdownlint-cli",
+      "linux": "npm install -g markdownlint-cli"
+    }
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "inspector": null,
+  "docs": "https://commonmark.org/help/",
+  "snippets": "markdown.json",
+  "columns": {
+    "rulers": [],
+    "fixedForm": false
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "textile",
+  "name": "Textile",
+  "aliases": [
+    "textile-markup"
+  ],
+  "extensions": [
+    "textile"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "###.",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "h1",
+      "h2",
+      "h3",
+      "h4",
+      "h5",
+      "h6",
+      "bq",
+      "bc",
+      "pre",
+      "notextile",
+      "table",
+      "tr",
+      "td",
+      "th",
+      "fn",
+      "ul",
+      "ol",
+      "li",
+      "dl",
+      "dt",
+      "dd",
+      "div",
+      "span"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [],
+    "caseInsensitive": false
+  }
+}

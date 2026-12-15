@@ -1,0 +1,48 @@
+{
+  "id": "ansible",
+  "name": "Ansible",
+  "extensions": [],
+  "pathPatterns": [
+    "playbook*.yml",
+    "playbook*.yaml",
+    "*/roles/*/tasks/*.yml",
+    "*/roles/*/tasks/*.yaml"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "yaml",
+  "lsp": {
+    "cmd": "ansible-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g @ansible/ansible-language-server",
+      "linux": "npm install -g @ansible/ansible-language-server"
+    }
+  },
+  "lint": {
+    "cmd": "ansible-lint",
+    "args": [
+      "-p",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+): \\[(?<sev>[^\\]]+)\\] (?<msg>.*)$",
+    "install": {
+      "mac": "pipx install ansible-lint",
+      "linux": "pipx install ansible-lint"
+    }
+  }
+}

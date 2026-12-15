@@ -1,0 +1,37 @@
+{
+  "id": "diff",
+  "name": "Diff",
+  "aliases": [
+    "unified-diff"
+  ],
+  "extensions": [
+    "diff",
+    "patch"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "diff",
+      "index",
+      "---",
+      "+++",
+      "@@",
+      "new",
+      "deleted",
+      "file",
+      "mode",
+      "similarity",
+      "rename",
+      "from",
+      "to",
+      "Binary",
+      "Only"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [],
+    "caseInsensitive": false
+  }
+}

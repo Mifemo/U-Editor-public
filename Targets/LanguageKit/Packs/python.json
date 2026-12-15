@@ -1,0 +1,96 @@
+{
+  "id": "python",
+  "name": "Python",
+  "aliases": ["py", "python3"],
+  "extensions": ["py", "pyw", "pyi"],
+  "filenames": [],
+  "shebangs": ["python", "python3"],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [["(", ")"], ["[", "]"], ["{", "}"]],
+  "treeSitter": "python",
+  "lexer": {
+    "keywords": [
+      "def", "class", "import", "from", "as", "if", "elif", "else", "for", "while", "return", "try",
+      "except", "finally", "with", "lambda", "yield", "raise", "pass", "break", "continue", "and", "or",
+      "not", "in", "is", "global", "nonlocal", "assert", "del", "async", "await", "match", "case"
+    ],
+    "types": ["int", "str", "float", "bool", "list", "dict", "set", "tuple", "bytes", "object", "type"],
+    "builtins": [
+      "self", "cls", "print", "len", "range", "str", "int", "float", "list", "dict", "set", "tuple",
+      "super", "isinstance", "open", "enumerate", "zip", "map", "filter", "sorted"
+    ],
+    "constants": ["None", "True", "False"],
+    "strings": ["\"\"\"", "'''", "\"", "'"],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "basedpyright-langserver",
+    "args": ["--stdio"],
+    "alternatives": ["pyright-langserver"],
+    "initOptions": {},
+    "install": {
+      "mac": "brew install basedpyright",
+      "linux": "pipx install basedpyright  (or: npm install -g pyright)"
+    }
+  },
+  "dap": {
+    "cmd": "python3",
+    "args": ["-m", "debugpy.adapter"],
+    "type": "debugpy",
+    "launch": {
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspace}",
+      "console": "internalConsole",
+      "justMyCode": true
+    },
+    "install": {
+      "mac": "python3 -m pip install debugpy",
+      "linux": "python3 -m pip install debugpy  (or: sudo apt install python3-debugpy)"
+    }
+  },
+  "format": {
+    "cmd": "ruff",
+    "args": ["format", "--stdin-filename", "${file}", "-"],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install ruff",
+      "linux": "pipx install ruff  (or: sudo apt install ruff)"
+    }
+  },
+  "fix": {
+    "cmd": "ruff",
+    "args": ["check", "--fix", "--exit-zero", "--quiet", "--stdin-filename", "${file}", "-"],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install ruff",
+      "linux": "pipx install ruff  (or: sudo apt install ruff)"
+    }
+  },
+  "lint": {
+    "cmd": "ruff",
+    "args": ["check", "--output-format=concise", "${file}"],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install ruff",
+      "linux": "pipx install ruff  (or: sudo apt install ruff)"
+    }
+  },
+  "run": "python3 ${file}",
+  "build": null,
+  "test": "python3 -m pytest",
+  "repl": {
+    "cmd": "ipython",
+    "fallback": "python3"
+  },
+  "inspector": "python",
+  "docs": "https://docs.python.org/3/search.html?q=${word}",
+  "snippets": "python.json",
+  "columns": {
+    "rulers": [88],
+    "fixedForm": false
+  }
+}

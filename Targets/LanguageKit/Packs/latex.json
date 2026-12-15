@@ -1,0 +1,109 @@
+{
+  "id": "latex",
+  "name": "LaTeX",
+  "aliases": [
+    "tex",
+    "latex2e"
+  ],
+  "extensions": [
+    "tex",
+    "ltx",
+    "sty",
+    "cls"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "%",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "latex",
+  "lexer": {
+    "keywords": [
+      "\\documentclass",
+      "\\usepackage",
+      "\\begin",
+      "\\end",
+      "\\section",
+      "\\subsection",
+      "\\subsubsection",
+      "\\chapter",
+      "\\paragraph",
+      "\\label",
+      "\\ref",
+      "\\eqref",
+      "\\cite",
+      "\\include",
+      "\\input",
+      "\\newcommand",
+      "\\renewcommand",
+      "\\providecommand",
+      "\\newenvironment",
+      "\\title",
+      "\\author",
+      "\\date",
+      "\\maketitle",
+      "\\item",
+      "\\textbf",
+      "\\textit",
+      "\\emph",
+      "\\frac",
+      "\\includegraphics",
+      "\\caption",
+      "\\figure",
+      "\\table",
+      "\\tabular",
+      "\\bibliography",
+      "\\bibliographystyle",
+      "\\makeindex",
+      "\\tableofcontents"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "texlab",
+    "args": [],
+    "install": {
+      "mac": "brew install texlab",
+      "linux": "cargo install texlab  (or download from github.com/latex-lsp/texlab/releases)"
+    }
+  },
+  "lint": {
+    "cmd": "chktex",
+    "args": [
+      "-q",
+      "-f%f:%l:%c:%k:%m\\n",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+):(?<sev>\\w+):(?<msg>.*)$",
+    "install": {
+      "mac": "brew install chktex  (or MacTeX)",
+      "linux": "sudo apt install chktex"
+    }
+  },
+  "run": "latexmk -pdf -interaction=nonstopmode -file-line-error ${file}",
+  "build": "latexmk -pdf -interaction=nonstopmode -file-line-error ${file}",
+  "test": null,
+  "repl": null,
+  "docs": null
+}

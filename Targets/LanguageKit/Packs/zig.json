@@ -1,0 +1,169 @@
+{
+  "id": "zig",
+  "name": "Zig",
+  "aliases": [
+    "zig"
+  ],
+  "extensions": [
+    "zig",
+    "zon"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "zig",
+  "lexer": {
+    "keywords": [
+      "addrspace",
+      "align",
+      "allowzero",
+      "and",
+      "anyframe",
+      "anytype",
+      "asm",
+      "async",
+      "await",
+      "break",
+      "callconv",
+      "catch",
+      "comptime",
+      "const",
+      "continue",
+      "defer",
+      "else",
+      "enum",
+      "errdefer",
+      "error",
+      "export",
+      "extern",
+      "fn",
+      "for",
+      "if",
+      "inline",
+      "linksection",
+      "noalias",
+      "noinline",
+      "nosuspend",
+      "opaque",
+      "or",
+      "orelse",
+      "packed",
+      "pub",
+      "resume",
+      "return",
+      "struct",
+      "suspend",
+      "switch",
+      "test",
+      "threadlocal",
+      "try",
+      "union",
+      "unreachable",
+      "usingnamespace",
+      "var",
+      "volatile",
+      "while"
+    ],
+    "types": [
+      "u8",
+      "u16",
+      "u32",
+      "u64",
+      "u128",
+      "usize",
+      "i8",
+      "i16",
+      "i32",
+      "i64",
+      "i128",
+      "isize",
+      "f16",
+      "f32",
+      "f64",
+      "f80",
+      "f128",
+      "bool",
+      "void",
+      "anyerror",
+      "type",
+      "noreturn",
+      "comptime_int",
+      "comptime_float",
+      "c_int"
+    ],
+    "builtins": [
+      "@import",
+      "@panic",
+      "@as",
+      "@intCast",
+      "@floatCast",
+      "@TypeOf",
+      "@sizeOf",
+      "@alignOf",
+      "@ptrCast",
+      "@intFromPtr",
+      "@typeInfo",
+      "@field",
+      "@embedFile",
+      "@compileError",
+      "@memcpy"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null",
+      "undefined"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "zls",
+    "args": [],
+    "install": {
+      "mac": "brew install zls",
+      "linux": "download from github.com/zigtools/zls/releases"
+    }
+  },
+  "format": {
+    "cmd": "zig",
+    "args": [
+      "fmt",
+      "--stdin"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "included with zig",
+      "linux": "included with zig"
+    }
+  },
+  "run": "zig run ${file}",
+  "build": "zig build",
+  "test": "zig build test",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "batch",
+  "name": "Batch",
+  "aliases": [
+    "batch",
+    "dos",
+    "windows-batch"
+  ],
+  "extensions": [
+    "bat",
+    "cmd"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "REM",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "echo",
+      "off",
+      "on",
+      "call",
+      "goto",
+      "if",
+      "else",
+      "exist",
+      "defined",
+      "not",
+      "errorlevel",
+      "equ",
+      "neq",
+      "lss",
+      "leq",
+      "gtr",
+      "geq",
+      "for",
+      "in",
+      "do",
+      "set",
+      "setlocal",
+      "endlocal",
+      "enabledelayedexpansion",
+      "pause",
+      "exit",
+      "cd",
+      "md",
+      "mkdir",
+      "rd",
+      "rmdir",
+      "del",
+      "copy",
+      "move",
+      "ren",
+      "rename",
+      "type",
+      "cls",
+      "start",
+      "shift",
+      "choice",
+      "nul",
+      "title",
+      "pushd",
+      "popd"
+    ],
+    "types": [],
+    "builtins": [
+      "dir",
+      "echo"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": true
+  },
+  "run": "cmd /c \"${file}\"",
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

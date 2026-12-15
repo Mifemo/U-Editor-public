@@ -1,0 +1,102 @@
+{
+  "id": "tcl",
+  "name": "Tcl",
+  "aliases": [
+    "tcltk"
+  ],
+  "extensions": [
+    "tcl",
+    "tm"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "proc",
+      "if",
+      "elseif",
+      "else",
+      "foreach",
+      "for",
+      "while",
+      "switch",
+      "return",
+      "set",
+      "expr",
+      "catch",
+      "error",
+      "namespace",
+      "package",
+      "source",
+      "variable",
+      "global",
+      "upvar",
+      "uplevel",
+      "array",
+      "dict",
+      "incr",
+      "string",
+      "list",
+      "info",
+      "break",
+      "continue",
+      "eval",
+      "exec",
+      "after",
+      "apply",
+      "lappend",
+      "unset",
+      "puts",
+      "interp"
+    ],
+    "types": [],
+    "builtins": [
+      "puts",
+      "format",
+      "lindex",
+      "llength",
+      "lrange",
+      "lsearch",
+      "lsort",
+      "regexp",
+      "regsub",
+      "split",
+      "join",
+      "file",
+      "open",
+      "close",
+      "gets",
+      "read",
+      "clock",
+      "exit"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "tclsh ${file}",
+  "repl": {
+    "cmd": "tclsh",
+    "fallback": null
+  }
+}

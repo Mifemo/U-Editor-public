@@ -1,0 +1,175 @@
+{
+  "id": "julia",
+  "name": "Julia",
+  "aliases": [
+    "julia-lang"
+  ],
+  "extensions": [
+    "jl"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": [
+      "#=",
+      "=#"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "julia",
+  "lexer": {
+    "keywords": [
+      "function",
+      "end",
+      "if",
+      "elseif",
+      "else",
+      "for",
+      "while",
+      "in",
+      "return",
+      "break",
+      "continue",
+      "let",
+      "try",
+      "catch",
+      "finally",
+      "struct",
+      "mutable",
+      "abstract",
+      "primitive",
+      "type",
+      "module",
+      "using",
+      "import",
+      "export",
+      "const",
+      "global",
+      "local",
+      "macro",
+      "quote",
+      "begin",
+      "do",
+      "where",
+      "isa"
+    ],
+    "types": [
+      "Int",
+      "Int8",
+      "Int16",
+      "Int32",
+      "Int64",
+      "UInt",
+      "UInt8",
+      "UInt64",
+      "Float16",
+      "Float32",
+      "Float64",
+      "String",
+      "Char",
+      "Bool",
+      "Symbol",
+      "Any",
+      "Nothing",
+      "Missing",
+      "Vector",
+      "Matrix",
+      "Array",
+      "Dict",
+      "Tuple",
+      "Set",
+      "Range",
+      "Function"
+    ],
+    "builtins": [
+      "println",
+      "print",
+      "map",
+      "filter",
+      "reduce",
+      "sum",
+      "length",
+      "push!",
+      "pop!",
+      "zeros",
+      "ones",
+      "rand",
+      "collect",
+      "typeof",
+      "similar",
+      "show",
+      "error",
+      "throw",
+      "nothing"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "nothing",
+      "missing",
+      "pi",
+      "im",
+      "Inf",
+      "NaN"
+    ],
+    "strings": [
+      "\"\"\"",
+      "\"",
+      "'",
+      "`"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "julia",
+    "args": [
+      "--startup-file=no",
+      "--history-file=no",
+      "-e",
+      "using LanguageServer; runserver()"
+    ],
+    "install": {
+      "mac": "julia -e 'import Pkg; Pkg.add(\"LanguageServer\")'",
+      "linux": "julia -e 'import Pkg; Pkg.add(\"LanguageServer\")'"
+    }
+  },
+  "format": {
+    "cmd": "julia",
+    "args": [
+      "-e",
+      "using JuliaFormatter; format_file(\"${file}\")"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "julia -e 'import Pkg; Pkg.add(\"JuliaFormatter\")'",
+      "linux": "julia -e 'import Pkg; Pkg.add(\"JuliaFormatter\")'"
+    }
+  },
+  "run": "julia ${file}",
+  "test": "julia --project -e 'using Pkg; Pkg.test()'",
+  "repl": {
+    "cmd": "julia",
+    "fallback": "julia"
+  },
+  "docs": "https://docs.julialang.org/en/v1/search/?q=${word}",
+  "columns": {
+    "rulers": [
+      92
+    ],
+    "fixedForm": false
+  }
+}

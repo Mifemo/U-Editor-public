@@ -1,0 +1,191 @@
+{
+  "id": "d",
+  "name": "D",
+  "aliases": [
+    "dlang"
+  ],
+  "extensions": [
+    "d",
+    "di"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "alias",
+      "align",
+      "asm",
+      "assert",
+      "auto",
+      "body",
+      "break",
+      "case",
+      "cast",
+      "catch",
+      "class",
+      "const",
+      "continue",
+      "debug",
+      "default",
+      "delegate",
+      "delete",
+      "deprecated",
+      "do",
+      "else",
+      "enum",
+      "export",
+      "extern",
+      "false",
+      "final",
+      "finally",
+      "for",
+      "foreach",
+      "function",
+      "goto",
+      "if",
+      "immutable",
+      "import",
+      "in",
+      "inout",
+      "interface",
+      "invariant",
+      "is",
+      "lazy",
+      "macro",
+      "mixin",
+      "module",
+      "new",
+      "nothrow",
+      "null",
+      "out",
+      "override",
+      "package",
+      "pragma",
+      "private",
+      "protected",
+      "public",
+      "pure",
+      "ref",
+      "return",
+      "scope",
+      "shared",
+      "static",
+      "struct",
+      "super",
+      "switch",
+      "synchronized",
+      "template",
+      "this",
+      "throw",
+      "true",
+      "try",
+      "typedef",
+      "typeid",
+      "typeof",
+      "union",
+      "unittest",
+      "version",
+      "volatile",
+      "while",
+      "with",
+      "__gshared",
+      "__traits",
+      "__FILE__",
+      "__LINE__",
+      "@safe",
+      "@nogc"
+    ],
+    "types": [
+      "bool",
+      "byte",
+      "ubyte",
+      "short",
+      "ushort",
+      "int",
+      "uint",
+      "long",
+      "ulong",
+      "cent",
+      "ucent",
+      "char",
+      "wchar",
+      "dchar",
+      "float",
+      "double",
+      "real",
+      "string",
+      "wstring",
+      "dstring",
+      "size_t"
+    ],
+    "builtins": [
+      "writeln",
+      "writefln",
+      "format",
+      "enforce",
+      "to",
+      "map",
+      "filter",
+      "reduce",
+      "iota"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'",
+      "`"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "serve-d",
+    "args": [],
+    "install": {
+      "mac": "brew install serve-d",
+      "linux": "download from github.com/Pure-D/serve-d/releases"
+    }
+  },
+  "format": {
+    "cmd": "dfmt",
+    "args": [],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install dfmt",
+      "linux": "download from github.com/dlang-community/dfmt/releases"
+    }
+  },
+  "run": "rdmd ${file}",
+  "build": "dub build",
+  "test": "dub test",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

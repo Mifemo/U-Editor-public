@@ -1,0 +1,146 @@
+{
+  "id": "elixir",
+  "name": "Elixir",
+  "aliases": [
+    "exs"
+  ],
+  "extensions": [
+    "ex",
+    "exs"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "elixir",
+  "lexer": {
+    "keywords": [
+      "def",
+      "defp",
+      "defmodule",
+      "defstruct",
+      "defmacro",
+      "defmacrop",
+      "defprotocol",
+      "defimpl",
+      "defdelegate",
+      "defexception",
+      "defguard",
+      "do",
+      "end",
+      "fn",
+      "when",
+      "case",
+      "cond",
+      "if",
+      "unless",
+      "else",
+      "with",
+      "for",
+      "receive",
+      "after",
+      "try",
+      "rescue",
+      "catch",
+      "raise",
+      "throw",
+      "import",
+      "alias",
+      "require",
+      "use",
+      "quote",
+      "unquote",
+      "super",
+      "in",
+      "and",
+      "or",
+      "not"
+    ],
+    "types": [
+      "atom",
+      "binary",
+      "bitstring",
+      "float",
+      "integer",
+      "list",
+      "map",
+      "pid",
+      "reference",
+      "tuple"
+    ],
+    "builtins": [
+      "IO.puts",
+      "IO.inspect",
+      "Enum",
+      "Map",
+      "String",
+      "List",
+      "Kernel",
+      "Agent",
+      "GenServer",
+      "Task",
+      "Process"
+    ],
+    "constants": [
+      "nil",
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"\"\"",
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "elixir-ls",
+    "args": [],
+    "install": {
+      "mac": "brew install elixir-ls",
+      "linux": "download elixir-ls release from github.com/elixir-lsp/elixir-ls"
+    }
+  },
+  "format": {
+    "cmd": "mix",
+    "args": [
+      "format",
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "included with Elixir",
+      "linux": "included with Elixir"
+    }
+  },
+  "run": "elixir ${file}",
+  "build": "mix compile",
+  "test": "mix test",
+  "repl": {
+    "cmd": "iex -S mix",
+    "fallback": "iex"
+  },
+  "docs": "https://hexdocs.pm/elixir/search.html?q=${word}",
+  "columns": {
+    "rulers": [
+      98
+    ],
+    "fixedForm": false
+  }
+}

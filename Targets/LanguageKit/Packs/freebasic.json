@@ -1,0 +1,144 @@
+{
+  "id": "freebasic",
+  "name": "FreeBASIC",
+  "aliases": [
+    "freebasic",
+    "fb"
+  ],
+  "extensions": [
+    "bas",
+    "bi"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "'",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "Declare",
+      "Dim",
+      "As",
+      "Sub",
+      "Function",
+      "End",
+      "If",
+      "Then",
+      "Else",
+      "ElseIf",
+      "For",
+      "To",
+      "Step",
+      "Next",
+      "While",
+      "Wend",
+      "Do",
+      "Loop",
+      "Until",
+      "Select",
+      "Case",
+      "Type",
+      "Enum",
+      "Const",
+      "Return",
+      "Exit",
+      "Goto",
+      "Gosub",
+      "Print",
+      "Input",
+      "Open",
+      "Close",
+      "ByVal",
+      "ByRef",
+      "Private",
+      "Public",
+      "Shared",
+      "Static",
+      "Extern",
+      "Namespace",
+      "Using",
+      "Scope",
+      "Union",
+      "Field",
+      "Constructor",
+      "Destructor",
+      "Operator",
+      "Property",
+      "Get",
+      "Set",
+      "Let",
+      "With",
+      "Asm",
+      "Ptr",
+      "Byref",
+      "Redim",
+      "Preserve",
+      "Is",
+      "Mod",
+      "And",
+      "Or",
+      "Not",
+      "Xor",
+      "Imp",
+      "Eqv"
+    ],
+    "types": [
+      "Integer",
+      "Long",
+      "Short",
+      "Byte",
+      "UByte",
+      "UInteger",
+      "ULongInt",
+      "LongInt",
+      "Double",
+      "Single",
+      "String",
+      "ZString",
+      "WString",
+      "Boolean",
+      "Any"
+    ],
+    "builtins": [
+      "Len",
+      "Left",
+      "Right",
+      "Mid",
+      "Str",
+      "Val",
+      "Asc",
+      "Chr",
+      "Trim"
+    ],
+    "constants": [
+      "True",
+      "False",
+      "NULL"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "run": "fbc ${file} -x ${fileDir}/${fileBasenameNoExtension} && ${fileDir}/${fileBasenameNoExtension}",
+  "build": "fbc ${file} -x ${fileDir}/${fileBasenameNoExtension}",
+  "test": null,
+  "repl": null,
+  "docs": null
+}

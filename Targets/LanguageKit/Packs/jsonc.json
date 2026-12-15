@@ -1,0 +1,48 @@
+{
+  "id": "jsonc",
+  "name": "JSON with Comments",
+  "aliases": [
+    "json-with-comments"
+  ],
+  "extensions": [
+    "jsonc"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "{",
+      "}"
+    ],
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "lexer": {
+    "keywords": [],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\""
+    ]
+  },
+  "lsp": {
+    "cmd": "vscode-json-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g vscode-langservers-extracted",
+      "linux": "npm install -g vscode-langservers-extracted"
+    }
+  }
+}

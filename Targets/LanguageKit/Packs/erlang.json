@@ -1,0 +1,143 @@
+{
+  "id": "erlang",
+  "name": "Erlang",
+  "aliases": [],
+  "extensions": [
+    "erl",
+    "hrl"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "%",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "after",
+      "and",
+      "andalso",
+      "band",
+      "begin",
+      "bnot",
+      "bor",
+      "bsl",
+      "bsr",
+      "bxor",
+      "case",
+      "catch",
+      "cond",
+      "div",
+      "end",
+      "fun",
+      "if",
+      "let",
+      "not",
+      "of",
+      "or",
+      "orelse",
+      "receive",
+      "rem",
+      "try",
+      "when",
+      "xor",
+      "module",
+      "export",
+      "import",
+      "define",
+      "include",
+      "include_lib",
+      "record",
+      "spec",
+      "type",
+      "opaque",
+      "behaviour",
+      "behavior",
+      "callback",
+      "ifdef",
+      "ifndef",
+      "else",
+      "endif",
+      "undef",
+      "export_type"
+    ],
+    "types": [],
+    "builtins": [
+      "spawn",
+      "self",
+      "link",
+      "unlink",
+      "register",
+      "whereis",
+      "send",
+      "is_atom",
+      "is_list",
+      "is_integer",
+      "length",
+      "hd",
+      "tl",
+      "element",
+      "setelement",
+      "tuple_size",
+      "list_to_binary",
+      "io:format",
+      "lists",
+      "maps"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "undefined"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "erlang_ls",
+    "args": [],
+    "install": {
+      "mac": "build from github.com/erlang-ls/erlang_ls (rebar3 escriptize)",
+      "linux": "build from github.com/erlang-ls/erlang_ls (rebar3 escriptize)"
+    }
+  },
+  "format": {
+    "cmd": "erlfmt",
+    "args": [
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "download from github.com/WhatsApp/erlfmt/releases",
+      "linux": "download from github.com/WhatsApp/erlfmt/releases"
+    }
+  },
+  "run": "escript ${file}",
+  "build": "rebar3 compile",
+  "test": "rebar3 eunit",
+  "repl": {
+    "cmd": "erl",
+    "fallback": "erl"
+  },
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

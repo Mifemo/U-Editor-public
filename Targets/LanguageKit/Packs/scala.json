@@ -1,0 +1,162 @@
+{
+  "id": "scala",
+  "name": "Scala",
+  "aliases": [
+    "scala3"
+  ],
+  "extensions": [
+    "scala",
+    "sc",
+    "sbt"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "scala",
+  "lexer": {
+    "keywords": [
+      "abstract",
+      "case",
+      "catch",
+      "class",
+      "def",
+      "do",
+      "else",
+      "enum",
+      "export",
+      "extends",
+      "derives",
+      "final",
+      "finally",
+      "for",
+      "forSome",
+      "given",
+      "if",
+      "implicit",
+      "import",
+      "lazy",
+      "match",
+      "new",
+      "null",
+      "object",
+      "opaque",
+      "override",
+      "package",
+      "private",
+      "protected",
+      "return",
+      "sealed",
+      "super",
+      "then",
+      "this",
+      "throw",
+      "trait",
+      "try",
+      "type",
+      "using",
+      "val",
+      "var",
+      "while",
+      "with",
+      "yield"
+    ],
+    "types": [
+      "Int",
+      "Long",
+      "Double",
+      "Float",
+      "Boolean",
+      "String",
+      "Unit",
+      "Any",
+      "AnyRef",
+      "AnyVal",
+      "Nothing",
+      "Null",
+      "Option",
+      "List",
+      "Seq",
+      "Map",
+      "Set",
+      "Array",
+      "Char",
+      "Byte",
+      "Short",
+      "Vector"
+    ],
+    "builtins": [
+      "println",
+      "print",
+      "Some",
+      "None",
+      "Future",
+      "Try",
+      "Either",
+      "require",
+      "assert"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"\"\"",
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "metals",
+    "args": [],
+    "install": {
+      "mac": "cs install metals  (or: brew install metals)",
+      "linux": "cs install metals  (Coursier: https://get-coursier.io)"
+    }
+  },
+  "format": {
+    "cmd": "scalafmt",
+    "args": [
+      "--stdin"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install scalafmt",
+      "linux": "cs install scalafmt"
+    }
+  },
+  "run": "scala ${file}",
+  "build": "sbt compile",
+  "test": "sbt test",
+  "repl": {
+    "cmd": "scala",
+    "fallback": "scala"
+  },
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

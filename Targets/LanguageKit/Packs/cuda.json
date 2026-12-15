@@ -1,0 +1,160 @@
+{
+  "id": "cuda",
+  "name": "CUDA",
+  "aliases": [
+    "cuda-cpp"
+  ],
+  "extensions": [
+    "cu",
+    "cuh"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "__global__",
+      "__device__",
+      "__host__",
+      "__shared__",
+      "__constant__",
+      "__managed__",
+      "__restrict__",
+      "__syncthreads",
+      "__launch_bounds__",
+      "auto",
+      "break",
+      "case",
+      "catch",
+      "class",
+      "const",
+      "continue",
+      "default",
+      "delete",
+      "do",
+      "else",
+      "enum",
+      "explicit",
+      "extern",
+      "for",
+      "friend",
+      "if",
+      "inline",
+      "namespace",
+      "new",
+      "operator",
+      "private",
+      "protected",
+      "public",
+      "return",
+      "sizeof",
+      "static",
+      "struct",
+      "switch",
+      "template",
+      "this",
+      "throw",
+      "try",
+      "typedef",
+      "typename",
+      "union",
+      "using",
+      "virtual",
+      "void",
+      "volatile",
+      "while"
+    ],
+    "types": [
+      "dim3",
+      "int",
+      "unsigned",
+      "float",
+      "double",
+      "char",
+      "bool",
+      "size_t",
+      "half",
+      "float2",
+      "float3",
+      "float4",
+      "int2",
+      "int3",
+      "int4",
+      "cudaError_t",
+      "cudaStream_t"
+    ],
+    "builtins": [
+      "cudaMalloc",
+      "cudaFree",
+      "cudaMemcpy",
+      "cudaMemset",
+      "cudaDeviceSynchronize",
+      "cudaGetLastError",
+      "cudaStreamCreate",
+      "threadIdx",
+      "blockIdx",
+      "blockDim",
+      "gridDim",
+      "warpSize",
+      "atomicAdd",
+      "atomicCAS"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "nullptr"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "clangd",
+    "args": [],
+    "install": {
+      "mac": "brew install llvm (provides clangd)",
+      "linux": "sudo apt install clangd"
+    }
+  },
+  "format": {
+    "cmd": "clang-format",
+    "args": [
+      "--assume-filename=${file}"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install clang-format",
+      "linux": "sudo apt install clang-format"
+    }
+  },
+  "run": "nvcc -o ${fileBasenameNoExtension} ${file} && ./${fileBasenameNoExtension}",
+  "build": "nvcc -o ${fileBasenameNoExtension} ${file}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

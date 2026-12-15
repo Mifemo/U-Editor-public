@@ -1,0 +1,125 @@
+{
+  "id": "mojo",
+  "name": "Mojo",
+  "aliases": [
+    "mojolang"
+  ],
+  "extensions": [
+    "mojo",
+    "🔥"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "fn",
+      "def",
+      "struct",
+      "var",
+      "let",
+      "alias",
+      "if",
+      "elif",
+      "else",
+      "for",
+      "in",
+      "while",
+      "return",
+      "raise",
+      "try",
+      "except",
+      "import",
+      "from",
+      "as",
+      "pass",
+      "break",
+      "continue",
+      "trait",
+      "inout",
+      "owned",
+      "borrowed",
+      "ref",
+      "out",
+      "async",
+      "await",
+      "with",
+      "del",
+      "raises",
+      "capturing",
+      "escaping",
+      "assert",
+      "lambda",
+      "yield"
+    ],
+    "types": [
+      "Int",
+      "Int8",
+      "Int16",
+      "Int32",
+      "Int64",
+      "UInt8",
+      "UInt16",
+      "UInt32",
+      "UInt64",
+      "Float16",
+      "Float32",
+      "Float64",
+      "String",
+      "Bool",
+      "SIMD",
+      "DType",
+      "Tensor",
+      "StringLiteral",
+      "Error"
+    ],
+    "builtins": [
+      "print",
+      "len",
+      "range",
+      "str",
+      "int",
+      "float",
+      "List",
+      "Dict",
+      "Optional",
+      "Pointer",
+      "sizeof"
+    ],
+    "constants": [
+      "True",
+      "False",
+      "None"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "mojo run ${file}",
+  "build": "mojo build ${file}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

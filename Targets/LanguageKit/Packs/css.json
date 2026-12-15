@@ -1,0 +1,62 @@
+{
+  "id": "css",
+  "name": "CSS",
+  "aliases": [],
+  "extensions": ["css", "scss", "less"],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": null,
+    "block": ["/*", "*/"]
+  },
+  "brackets": [["(", ")"], ["[", "]"], ["{", "}"]],
+  "treeSitter": "css",
+  "lexer": {
+    "keywords": ["important", "inherit", "initial", "unset", "none", "auto"],
+    "types": [],
+    "builtins": [],
+    "strings": ["\"", "'"],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "vscode-css-language-server",
+    "args": ["--stdio"],
+    "initOptions": {
+      "provideFormatter": true
+    },
+    "install": {
+      "mac": "npm install -g vscode-langservers-extracted",
+      "linux": "npm install -g vscode-langservers-extracted  (Node.js: sudo apt install nodejs npm)"
+    }
+  },
+  "dap": null,
+  "format": {
+    "cmd": "prettier",
+    "args": ["--stdin-filepath", "${file}"],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install prettier",
+      "linux": "npm install -g prettier"
+    }
+  },
+  "lint": {
+    "cmd": "stylelint",
+    "args": ["--formatter", "unix", "${file}"],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*?) \\[(?<sev>Error|Warning|error|warning)(?:/[^\\]]*)?\\]$",
+    "install": {
+      "mac": "brew install stylelint",
+      "linux": "npm install -g stylelint"
+    }
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "inspector": null,
+  "docs": "https://developer.mozilla.org/en-US/search?q=${word}",
+  "snippets": "css.json",
+  "columns": {
+    "rulers": [],
+    "fixedForm": false
+  }
+}

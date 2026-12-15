@@ -1,0 +1,57 @@
+{
+  "id": "vue",
+  "name": "Vue",
+  "extensions": [
+    "vue"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "vue",
+  "lsp": {
+    "cmd": "vue-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g @vue/language-server",
+      "linux": "npm install -g @vue/language-server"
+    }
+  },
+  "format": {
+    "cmd": "prettier",
+    "args": [
+      "--stdin-filepath",
+      "${file}"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "npm install -g prettier",
+      "linux": "npm install -g prettier"
+    }
+  },
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

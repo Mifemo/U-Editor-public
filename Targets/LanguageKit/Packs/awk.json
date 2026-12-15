@@ -1,0 +1,83 @@
+{
+  "id": "awk",
+  "name": "AWK",
+  "aliases": [
+    "gawk"
+  ],
+  "extensions": [
+    "awk"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "BEGIN",
+      "END",
+      "if",
+      "else",
+      "while",
+      "for",
+      "do",
+      "break",
+      "continue",
+      "next",
+      "nextfile",
+      "exit",
+      "function",
+      "return",
+      "delete",
+      "getline",
+      "in",
+      "print",
+      "printf"
+    ],
+    "types": [],
+    "builtins": [
+      "length",
+      "substr",
+      "index",
+      "split",
+      "sub",
+      "gsub",
+      "match",
+      "sprintf",
+      "tolower",
+      "toupper",
+      "system",
+      "close",
+      "fflush",
+      "NR",
+      "NF",
+      "FS",
+      "OFS",
+      "RS",
+      "ORS",
+      "FILENAME",
+      "FNR"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "awk -f ${file}"
+}

@@ -1,0 +1,88 @@
+{
+  "id": "liquid",
+  "name": "Liquid",
+  "extensions": [
+    "liquid"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "{% comment %}",
+      "{% endcomment %}"
+    ]
+  },
+  "brackets": [
+    [
+      "{{",
+      "}}"
+    ],
+    [
+      "{%",
+      "%}"
+    ],
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "assign",
+      "capture",
+      "case",
+      "endcase",
+      "when",
+      "cycle",
+      "decrement",
+      "increment",
+      "echo",
+      "else",
+      "elsif",
+      "endfor",
+      "endif",
+      "endunless",
+      "endcapture",
+      "for",
+      "if",
+      "include",
+      "layout",
+      "raw",
+      "endraw",
+      "render",
+      "section",
+      "tablerow",
+      "endtablerow",
+      "unless",
+      "with",
+      "break",
+      "continue",
+      "in",
+      "and",
+      "or",
+      "contains",
+      "as"
+    ],
+    "builtins": [
+      "forloop",
+      "tablerowloop",
+      "paginate",
+      "form",
+      "section"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "nil",
+      "empty",
+      "blank"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

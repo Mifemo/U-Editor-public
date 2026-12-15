@@ -1,0 +1,79 @@
+{
+  "id": "systemd",
+  "name": "systemd unit",
+  "aliases": [
+    "systemd-unit"
+  ],
+  "extensions": [
+    "service",
+    "timer",
+    "socket",
+    "mount",
+    "target",
+    "path",
+    "swap",
+    "slice"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "Description",
+      "Documentation",
+      "After",
+      "Before",
+      "Requires",
+      "Wants",
+      "BindsTo",
+      "Conflicts",
+      "ExecStart",
+      "ExecStartPre",
+      "ExecStartPost",
+      "ExecStop",
+      "ExecReload",
+      "Restart",
+      "RestartSec",
+      "Type",
+      "User",
+      "Group",
+      "WorkingDirectory",
+      "Environment",
+      "EnvironmentFile",
+      "StandardOutput",
+      "StandardError",
+      "WantedBy",
+      "RequiredBy",
+      "Alias",
+      "OnCalendar",
+      "OnBootSec",
+      "OnUnitActiveSec",
+      "Persistent",
+      "ListenStream",
+      "ListenDatagram",
+      "ConditionPathExists",
+      "LimitNOFILE",
+      "ProtectSystem",
+      "NoNewPrivileges",
+      "Unit",
+      "Service",
+      "Install",
+      "Timer",
+      "Socket"
+    ],
+    "constants": [
+      "yes",
+      "no",
+      "true",
+      "false",
+      "on",
+      "off"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

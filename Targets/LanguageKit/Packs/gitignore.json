@@ -1,0 +1,15 @@
+{
+  "id": "gitignore",
+  "name": "gitignore",
+  "extensions": [],
+  "filenames": [
+    ".gitignore",
+    ".dockerignore",
+    ".npmignore"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": []
+}

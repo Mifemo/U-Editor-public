@@ -1,0 +1,174 @@
+{
+  "id": "perl",
+  "name": "Perl",
+  "aliases": [
+    "perl5"
+  ],
+  "extensions": [
+    "pl",
+    "pm",
+    "t",
+    "pod"
+  ],
+  "filenames": [],
+  "shebangs": [
+    "perl"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "sub",
+      "my",
+      "our",
+      "local",
+      "use",
+      "no",
+      "package",
+      "require",
+      "if",
+      "elsif",
+      "else",
+      "unless",
+      "while",
+      "until",
+      "for",
+      "foreach",
+      "do",
+      "last",
+      "next",
+      "redo",
+      "return",
+      "and",
+      "or",
+      "not",
+      "xor",
+      "eq",
+      "ne",
+      "lt",
+      "gt",
+      "le",
+      "ge",
+      "cmp",
+      "BEGIN",
+      "END",
+      "goto",
+      "eval",
+      "__END__",
+      "__DATA__",
+      "qw",
+      "q",
+      "qq"
+    ],
+    "types": [],
+    "builtins": [
+      "print",
+      "printf",
+      "sprintf",
+      "say",
+      "die",
+      "warn",
+      "ref",
+      "bless",
+      "push",
+      "pop",
+      "shift",
+      "unshift",
+      "splice",
+      "keys",
+      "values",
+      "each",
+      "delete",
+      "exists",
+      "defined",
+      "join",
+      "split",
+      "grep",
+      "map",
+      "sort",
+      "reverse",
+      "length",
+      "substr",
+      "index",
+      "open",
+      "close",
+      "chomp",
+      "chop",
+      "lc",
+      "uc"
+    ],
+    "constants": [
+      "__PACKAGE__",
+      "__FILE__",
+      "__LINE__"
+    ],
+    "strings": [
+      "\"",
+      "'",
+      "`"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "perlnavigator",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g perlnavigator-server",
+      "linux": "npm install -g perlnavigator-server"
+    }
+  },
+  "format": {
+    "cmd": "perltidy",
+    "args": [
+      "-st"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "cpanm Perl::Tidy",
+      "linux": "sudo apt install perltidy"
+    }
+  },
+  "lint": {
+    "cmd": "perl",
+    "args": [
+      "-c",
+      "${file}"
+    ],
+    "matcher": "^(?<msg>.*) at (?<file>[^ ]+) line (?<line>\\d+)",
+    "install": {
+      "mac": "included with perl",
+      "linux": "included with perl"
+    }
+  },
+  "run": "perl ${file}",
+  "test": "prove -lv",
+  "repl": {
+    "cmd": "reply",
+    "fallback": "perl -de0"
+  },
+  "docs": "https://metacpan.org/search?q=${word}",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

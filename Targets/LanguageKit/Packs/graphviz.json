@@ -1,0 +1,69 @@
+{
+  "id": "graphviz",
+  "name": "Graphviz DOT",
+  "aliases": [
+    "dot"
+  ],
+  "extensions": [
+    "dot",
+    "gv"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "digraph",
+      "graph",
+      "subgraph",
+      "node",
+      "edge",
+      "strict"
+    ],
+    "types": [],
+    "builtins": [
+      "rankdir",
+      "label",
+      "shape",
+      "color",
+      "style",
+      "fontname",
+      "fontsize",
+      "rank",
+      "arrowhead",
+      "arrowtail",
+      "dir",
+      "weight",
+      "splines",
+      "newrank",
+      "compound"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": true
+  },
+  "run": "dot -Tpng -O ${file}"
+}

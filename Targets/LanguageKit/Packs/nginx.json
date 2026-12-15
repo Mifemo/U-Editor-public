@@ -1,0 +1,66 @@
+{
+  "id": "nginx",
+  "name": "Nginx",
+  "extensions": [],
+  "weakExtensions": [
+    "conf"
+  ],
+  "filenames": [
+    "nginx.conf"
+  ],
+  "pathPatterns": [
+    "*/nginx/*.conf"
+  ],
+  "contentHints": [
+    "^\\s*(server|location|upstream|events|http)\\s*\\{",
+    "^\\s*(listen|server_name|proxy_pass|worker_processes)\\b"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "server",
+      "location",
+      "upstream",
+      "http",
+      "events",
+      "if",
+      "return",
+      "rewrite",
+      "set",
+      "include",
+      "listen",
+      "server_name",
+      "root",
+      "index",
+      "proxy_pass",
+      "try_files",
+      "proxy_set_header",
+      "ssl_certificate",
+      "ssl_certificate_key",
+      "access_log",
+      "error_log",
+      "worker_processes",
+      "keepalive_timeout",
+      "gzip",
+      "add_header",
+      "fastcgi_pass"
+    ],
+    "constants": [
+      "on",
+      "off"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

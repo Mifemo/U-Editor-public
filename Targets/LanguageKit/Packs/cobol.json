@@ -1,0 +1,170 @@
+{
+  "id": "cobol",
+  "name": "COBOL",
+  "aliases": [
+    "cobol85"
+  ],
+  "extensions": [
+    "cob",
+    "cbl",
+    "cpy"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "*>",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "IDENTIFICATION",
+      "ID",
+      "DIVISION",
+      "PROGRAM-ID",
+      "ENVIRONMENT",
+      "CONFIGURATION",
+      "SOURCE-COMPUTER",
+      "OBJECT-COMPUTER",
+      "SPECIAL-NAMES",
+      "INPUT-OUTPUT",
+      "FILE-CONTROL",
+      "SELECT",
+      "ASSIGN",
+      "ORGANIZATION",
+      "ACCESS",
+      "FILE",
+      "DATA",
+      "WORKING-STORAGE",
+      "LOCAL-STORAGE",
+      "LINKAGE",
+      "SECTION",
+      "PICTURE",
+      "PIC",
+      "VALUE",
+      "VALUES",
+      "OCCURS",
+      "REDEFINES",
+      "COPY",
+      "USING",
+      "RETURNING",
+      "PROCEDURE",
+      "DISPLAY",
+      "ACCEPT",
+      "MOVE",
+      "TO",
+      "ADD",
+      "SUBTRACT",
+      "MULTIPLY",
+      "DIVIDE",
+      "GIVING",
+      "COMPUTE",
+      "IF",
+      "ELSE",
+      "END-IF",
+      "PERFORM",
+      "END-PERFORM",
+      "UNTIL",
+      "VARYING",
+      "EVALUATE",
+      "WHEN",
+      "END-EVALUATE",
+      "STOP",
+      "RUN",
+      "GOBACK",
+      "EXIT",
+      "CALL",
+      "CANCEL",
+      "OPEN",
+      "CLOSE",
+      "READ",
+      "WRITE",
+      "REWRITE",
+      "DELETE",
+      "START",
+      "INTO",
+      "AT",
+      "END",
+      "INVALID",
+      "KEY",
+      "NOT",
+      "STRING",
+      "UNSTRING",
+      "INSPECT",
+      "TALLYING",
+      "REPLACING",
+      "SEARCH",
+      "SORT",
+      "MERGE",
+      "CONTINUE",
+      "INITIALIZE",
+      "SET",
+      "GO",
+      "TIMES"
+    ],
+    "types": [],
+    "builtins": [
+      "FUNCTION",
+      "LENGTH",
+      "UPPER-CASE",
+      "LOWER-CASE",
+      "NUMVAL"
+    ],
+    "constants": [
+      "ZERO",
+      "ZEROS",
+      "ZEROES",
+      "SPACE",
+      "SPACES",
+      "HIGH-VALUES",
+      "LOW-VALUES",
+      "QUOTE",
+      "QUOTES"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "dap": {
+    "cmd": "lldb-dap",
+    "args": [],
+    "type": "lldb-dap",
+    "launch": {
+      "request": "launch",
+      "program": "${fileDir}/${fileBasenameNoExtension}",
+      "cwd": "${fileDir}",
+      "args": []
+    },
+    "install": {
+      "mac": "xcode-select --install  (Xcode 16+ ships lldb-dap) or brew install llvm",
+      "linux": "sudo apt install lldb  (provides lldb-dap), or gdb 14+ as a fallback"
+    }
+  },
+  "run": "cobc -x ${file} -o ${fileDir}/${fileBasenameNoExtension} && ${fileDir}/${fileBasenameNoExtension}",
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null,
+  "columns": {
+    "rulers": [
+      7,
+      72
+    ],
+    "fixedForm": true
+  }
+}

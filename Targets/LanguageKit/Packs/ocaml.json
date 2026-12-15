@@ -1,0 +1,160 @@
+{
+  "id": "ocaml",
+  "name": "OCaml",
+  "aliases": [
+    "ocamllex"
+  ],
+  "extensions": [
+    "ml",
+    "mli",
+    "mll",
+    "mly"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "block": [
+      "(*",
+      "*)"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "and",
+      "as",
+      "assert",
+      "begin",
+      "class",
+      "constraint",
+      "do",
+      "done",
+      "downto",
+      "else",
+      "end",
+      "exception",
+      "external",
+      "for",
+      "fun",
+      "function",
+      "functor",
+      "if",
+      "in",
+      "include",
+      "inherit",
+      "initializer",
+      "lazy",
+      "let",
+      "match",
+      "method",
+      "module",
+      "mutable",
+      "new",
+      "nonrec",
+      "object",
+      "of",
+      "open",
+      "private",
+      "rec",
+      "sig",
+      "struct",
+      "then",
+      "to",
+      "try",
+      "type",
+      "val",
+      "virtual",
+      "when",
+      "while",
+      "with",
+      "land",
+      "lor",
+      "lxor",
+      "lsl",
+      "lsr",
+      "asr",
+      "mod",
+      "or"
+    ],
+    "types": [
+      "int",
+      "float",
+      "string",
+      "bool",
+      "char",
+      "unit",
+      "list",
+      "option",
+      "array",
+      "ref",
+      "bytes",
+      "exn"
+    ],
+    "builtins": [
+      "print_endline",
+      "print_string",
+      "string_of_int",
+      "int_of_string",
+      "float_of_int",
+      "failwith",
+      "raise",
+      "ignore",
+      "fst",
+      "snd",
+      "not",
+      "incr",
+      "decr",
+      "invalid_arg"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "ocamllsp",
+    "args": [],
+    "install": {
+      "mac": "opam install ocaml-lsp-server",
+      "linux": "opam install ocaml-lsp-server"
+    }
+  },
+  "format": {
+    "cmd": "ocamlformat",
+    "args": [
+      "--name=${file}",
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "opam install ocamlformat",
+      "linux": "opam install ocamlformat"
+    }
+  },
+  "run": "ocaml ${file}",
+  "build": "dune build",
+  "test": "dune test",
+  "repl": {
+    "cmd": "utop",
+    "fallback": "ocaml"
+  },
+  "docs": "https://ocaml.org/search?q=${word}"
+}

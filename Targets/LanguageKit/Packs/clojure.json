@@ -1,0 +1,144 @@
+{
+  "id": "clojure",
+  "name": "Clojure",
+  "aliases": [
+    "clj",
+    "cljs"
+  ],
+  "extensions": [
+    "clj",
+    "cljs",
+    "cljc",
+    "edn"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": ";",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "def",
+      "defn",
+      "defn-",
+      "defmacro",
+      "defmulti",
+      "defmethod",
+      "defprotocol",
+      "defrecord",
+      "deftype",
+      "defonce",
+      "ns",
+      "let",
+      "loop",
+      "recur",
+      "fn",
+      "if",
+      "when",
+      "when-not",
+      "if-let",
+      "when-let",
+      "cond",
+      "case",
+      "do",
+      "try",
+      "catch",
+      "finally",
+      "throw",
+      "for",
+      "doseq",
+      "dotimes",
+      "while",
+      "and",
+      "or",
+      "not",
+      "require",
+      "import",
+      "use",
+      "refer-clojure",
+      "in-ns",
+      "binding",
+      "letfn",
+      "declare",
+      "defclass"
+    ],
+    "types": [],
+    "builtins": [
+      "println",
+      "prn",
+      "map",
+      "filter",
+      "reduce",
+      "first",
+      "rest",
+      "cons",
+      "conj",
+      "assoc",
+      "dissoc",
+      "get",
+      "count",
+      "into",
+      "str",
+      "atom",
+      "swap!",
+      "reset!",
+      "deref",
+      "partial",
+      "comp",
+      "apply",
+      "keys",
+      "vals"
+    ],
+    "constants": [
+      "nil",
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "clojure-lsp",
+    "args": [],
+    "install": {
+      "mac": "brew install clojure-lsp/brew/clojure-lsp-native",
+      "linux": "download static binary from github.com/clojure-lsp/clojure-lsp/releases"
+    }
+  },
+  "lint": {
+    "cmd": "clj-kondo",
+    "args": [
+      "--lint",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install clj-kondo/brew/clj-kondo",
+      "linux": "download from github.com/clj-kondo/clj-kondo/releases"
+    }
+  },
+  "run": "clojure -M ${file}",
+  "test": "clojure -M:test",
+  "repl": {
+    "cmd": "clj",
+    "fallback": "clojure"
+  },
+  "docs": "https://clojuredocs.org/search?q=${word}"
+}

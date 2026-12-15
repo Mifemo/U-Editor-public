@@ -1,0 +1,110 @@
+{
+  "id": "scheme",
+  "name": "Scheme",
+  "aliases": [
+    "guile"
+  ],
+  "extensions": [
+    "scm",
+    "ss",
+    "sld"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": ";",
+    "block": [
+      "#|",
+      "|#"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "define",
+      "lambda",
+      "let",
+      "let*",
+      "letrec",
+      "letrec*",
+      "if",
+      "cond",
+      "case",
+      "and",
+      "or",
+      "when",
+      "unless",
+      "do",
+      "begin",
+      "set!",
+      "quote",
+      "quasiquote",
+      "unquote",
+      "unquote-splicing",
+      "define-syntax",
+      "let-syntax",
+      "letrec-syntax",
+      "syntax-rules",
+      "define-record-type",
+      "import",
+      "export",
+      "library",
+      "else",
+      "=>",
+      "named-lambda",
+      "delay",
+      "force",
+      "values",
+      "call-with-values",
+      "parameterize",
+      "guard"
+    ],
+    "types": [],
+    "builtins": [
+      "display",
+      "newline",
+      "car",
+      "cdr",
+      "cons",
+      "list",
+      "append",
+      "map",
+      "for-each",
+      "apply",
+      "vector",
+      "string-append",
+      "error",
+      "assert",
+      "length",
+      "reverse",
+      "filter",
+      "fold"
+    ],
+    "constants": [
+      "#t",
+      "#f"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "run": "guile ${file}",
+  "repl": {
+    "cmd": "guile",
+    "fallback": null
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "id": "bibtex",
+  "name": "BibTeX",
+  "aliases": [
+    "bibtex",
+    "bib"
+  ],
+  "extensions": [
+    "bib"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "%",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "article",
+      "book",
+      "booklet",
+      "conference",
+      "inbook",
+      "incollection",
+      "inproceedings",
+      "manual",
+      "mastersthesis",
+      "misc",
+      "phdthesis",
+      "proceedings",
+      "techreport",
+      "unpublished",
+      "string",
+      "preamble",
+      "comment"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lsp": {
+    "cmd": "texlab",
+    "args": [],
+    "install": {
+      "mac": "brew install texlab",
+      "linux": "cargo install texlab  (or download from github.com/latex-lsp/texlab/releases)"
+    }
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

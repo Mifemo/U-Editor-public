@@ -1,0 +1,112 @@
+{
+  "id": "eiffel",
+  "name": "Eiffel",
+  "aliases": [
+    "eiffel"
+  ],
+  "extensions": [
+    "e"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "--",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "class",
+      "feature",
+      "do",
+      "end",
+      "if",
+      "then",
+      "else",
+      "elseif",
+      "inherit",
+      "create",
+      "local",
+      "is",
+      "deferred",
+      "effective",
+      "once",
+      "rescue",
+      "retry",
+      "require",
+      "ensure",
+      "invariant",
+      "across",
+      "as",
+      "check",
+      "debug",
+      "from",
+      "until",
+      "loop",
+      "variant",
+      "not",
+      "and",
+      "or",
+      "implies",
+      "xor",
+      "old",
+      "result",
+      "precursor",
+      "agent",
+      "expanded",
+      "frozen",
+      "obsolete",
+      "note",
+      "alias",
+      "attached",
+      "detachable",
+      "export",
+      "external",
+      "like",
+      "creation",
+      "when",
+      "inspect",
+      "obsolete"
+    ],
+    "types": [
+      "INTEGER",
+      "REAL",
+      "BOOLEAN",
+      "CHARACTER",
+      "STRING",
+      "ANY",
+      "NONE"
+    ],
+    "builtins": [],
+    "constants": [
+      "True",
+      "False",
+      "Void",
+      "Current",
+      "Result"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

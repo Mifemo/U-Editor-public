@@ -1,0 +1,130 @@
+{
+  "id": "vim-script",
+  "name": "Vim script",
+  "aliases": [
+    "vim",
+    "viml",
+    "vimscript"
+  ],
+  "extensions": [
+    "vim"
+  ],
+  "filenames": [
+    ".vimrc",
+    "_vimrc",
+    ".gvimrc",
+    "_gvimrc"
+  ],
+  "shebangs": [],
+  "comment": {
+    "line": "\"",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "let",
+      "set",
+      "setlocal",
+      "function",
+      "endfunction",
+      "if",
+      "endif",
+      "else",
+      "elseif",
+      "for",
+      "endfor",
+      "while",
+      "endwhile",
+      "return",
+      "call",
+      "command",
+      "autocmd",
+      "augroup",
+      "map",
+      "nmap",
+      "imap",
+      "vmap",
+      "xmap",
+      "noremap",
+      "nnoremap",
+      "inoremap",
+      "vnoremap",
+      "execute",
+      "try",
+      "catch",
+      "finally",
+      "endtry",
+      "source",
+      "syntax",
+      "highlight",
+      "echo",
+      "echom",
+      "unlet",
+      "silent",
+      "normal",
+      "runtime",
+      "packadd",
+      "colorscheme"
+    ],
+    "types": [],
+    "builtins": [
+      "exists",
+      "has",
+      "len",
+      "split",
+      "join",
+      "map",
+      "filter",
+      "substitute",
+      "matchstr",
+      "printf",
+      "expand",
+      "getline",
+      "setline",
+      "strlen",
+      "get",
+      "extend",
+      "remove"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "vim-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g vim-language-server",
+      "linux": "npm install -g vim-language-server"
+    }
+  },
+  "lint": {
+    "cmd": "vint",
+    "args": [
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+):\\s*(?<msg>.*)$",
+    "install": {
+      "mac": "pip install vim-vint",
+      "linux": "pip install vim-vint"
+    }
+  }
+}

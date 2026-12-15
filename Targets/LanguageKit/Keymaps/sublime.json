@@ -1,0 +1,21 @@
+{
+  "id": "sublime",
+  "name": "Sublime Text",
+  "summary": "Goto Anything, line moves, join lines and bookmarks of Sublime Text.",
+  "bindings": {
+    "commandPalette": "cmd+shift+p",
+    "openQuickly": "cmd+p",
+    "goToLine": "ctrl+g",
+    "deleteLine": "ctrl+shift+k",
+    "joinLines": "cmd+j",
+    "moveLineUp": "ctrl+cmd+up",
+    "moveLineDown": "ctrl+cmd+down",
+    "switchHeaderSource": "option+o",
+    "fold": "option+cmd+[",
+    "toggleBookmark": "cmd+f2",
+    "nextBookmark": "f2",
+    "previousBookmark": "shift+f2",
+    "print": "ctrl+option+cmd+p",
+    "pageSetup": "ctrl+option+shift+cmd+p"
+  }
+}

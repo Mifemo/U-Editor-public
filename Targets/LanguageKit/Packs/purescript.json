@@ -1,0 +1,124 @@
+{
+  "id": "purescript",
+  "name": "PureScript",
+  "aliases": [
+    "purs"
+  ],
+  "extensions": [
+    "purs"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "--",
+    "block": [
+      "{-",
+      "-}"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "module",
+      "where",
+      "import",
+      "as",
+      "hiding",
+      "class",
+      "instance",
+      "derive",
+      "newtype",
+      "data",
+      "type",
+      "foreign",
+      "infix",
+      "infixl",
+      "infixr",
+      "forall",
+      "do",
+      "let",
+      "in",
+      "if",
+      "then",
+      "else",
+      "case",
+      "of",
+      "ado",
+      "qualified"
+    ],
+    "types": [
+      "Int",
+      "Number",
+      "String",
+      "Boolean",
+      "Char",
+      "Unit",
+      "Array",
+      "Maybe",
+      "Either",
+      "Effect",
+      "Aff"
+    ],
+    "builtins": [
+      "show",
+      "map",
+      "bind",
+      "pure",
+      "log",
+      "identity",
+      "const",
+      "flip",
+      "unit"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "purescript-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g purescript-language-server",
+      "linux": "npm install -g purescript-language-server"
+    }
+  },
+  "format": {
+    "cmd": "purs-tidy",
+    "args": [
+      "format"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "npm install -g purs-tidy",
+      "linux": "npm install -g purs-tidy"
+    }
+  },
+  "run": "spago run",
+  "build": "spago build",
+  "test": "spago test",
+  "repl": {
+    "cmd": "spago repl",
+    "fallback": "purs repl"
+  },
+  "docs": "https://pursuit.purescript.org/search?q=${word}"
+}

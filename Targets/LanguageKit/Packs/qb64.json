@@ -1,0 +1,150 @@
+{
+  "id": "qb64",
+  "name": "QB64",
+  "aliases": [
+    "qb64",
+    "qbasic",
+    "quickbasic"
+  ],
+  "extensions": [],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "bas"
+  ],
+  "contentHints": [
+    "(?im)^\\s*\\$(Console|Resize|Dynamic|Static)",
+    "(?im)^\\s*_(Title|Display|Limit)\\b",
+    "(?im)^\\s*SCREEN\\s+\\d+"
+  ],
+  "comment": {
+    "line": "'",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "Declare",
+      "Dim",
+      "As",
+      "Sub",
+      "Function",
+      "End",
+      "If",
+      "Then",
+      "Else",
+      "ElseIf",
+      "For",
+      "To",
+      "Step",
+      "Next",
+      "While",
+      "Wend",
+      "Do",
+      "Loop",
+      "Until",
+      "Select",
+      "Case",
+      "Type",
+      "Enum",
+      "Const",
+      "Return",
+      "Exit",
+      "Goto",
+      "Gosub",
+      "Print",
+      "Input",
+      "Open",
+      "Close",
+      "ByVal",
+      "ByRef",
+      "Private",
+      "Public",
+      "Shared",
+      "Static",
+      "Extern",
+      "Namespace",
+      "Using",
+      "Scope",
+      "Union",
+      "Field",
+      "Constructor",
+      "Destructor",
+      "Operator",
+      "Property",
+      "Get",
+      "Set",
+      "Let",
+      "With",
+      "Asm",
+      "Ptr",
+      "Byref",
+      "Redim",
+      "Preserve",
+      "Is",
+      "Mod",
+      "And",
+      "Or",
+      "Not",
+      "Xor",
+      "Imp",
+      "Eqv",
+      "_Title",
+      "_Display",
+      "_Limit",
+      "_Delay",
+      "_Sound",
+      "_SndPlay",
+      "Screen",
+      "Color",
+      "Locate",
+      "Cls",
+      "Line",
+      "Circle",
+      "Pset",
+      "Paint",
+      "Draw",
+      "Sleep",
+      "Randomize"
+    ],
+    "types": [
+      "Integer",
+      "Long",
+      "Single",
+      "Double",
+      "String",
+      "_Byte",
+      "_Integer64",
+      "_Unsigned",
+      "_Float"
+    ],
+    "builtins": [],
+    "constants": [
+      "True",
+      "False"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": "emacs",
+  "name": "Emacs",
+  "summary": "Incremental search on ⌃S and ⌃R and Meta-style commands on ⌃⌥. The text fields already know ⌃A, ⌃E, ⌃K, ⌃Y and ⌃F/⌃B/⌃N/⌃P.",
+  "bindings": {
+    "find": "ctrl+s",
+    "findPrevious": "ctrl+r",
+    "commandPalette": "ctrl+option+x",
+    "goToLine": "ctrl+option+g",
+    "toggleComment": "ctrl+option+;",
+    "openQuickly": "ctrl+option+f",
+    "deleteLine": "ctrl+shift+delete",
+    "jumpToDefinition": "ctrl+option+."
+  }
+}

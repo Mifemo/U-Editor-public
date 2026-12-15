@@ -1,0 +1,129 @@
+{
+  "id": "elm",
+  "name": "Elm",
+  "aliases": [
+    "elm-lang"
+  ],
+  "extensions": [
+    "elm"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "--",
+    "block": [
+      "{-",
+      "-}"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "module",
+      "exposing",
+      "import",
+      "as",
+      "type",
+      "alias",
+      "port",
+      "effect",
+      "where",
+      "let",
+      "in",
+      "if",
+      "then",
+      "else",
+      "case",
+      "of",
+      "infix"
+    ],
+    "types": [
+      "String",
+      "Int",
+      "Float",
+      "Bool",
+      "Char",
+      "List",
+      "Maybe",
+      "Result",
+      "Cmd",
+      "Sub",
+      "Html",
+      "Msg"
+    ],
+    "builtins": [
+      "identity",
+      "always",
+      "not",
+      "append",
+      "toString",
+      "map",
+      "filter",
+      "foldl",
+      "foldr",
+      "modBy",
+      "round",
+      "floor",
+      "ceiling",
+      "sqrt",
+      "max",
+      "min"
+    ],
+    "constants": [
+      "True",
+      "False"
+    ],
+    "strings": [
+      "\"\"\"",
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "elm-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g @elm-tooling/elm-language-server",
+      "linux": "npm install -g @elm-tooling/elm-language-server"
+    }
+  },
+  "format": {
+    "cmd": "elm-format",
+    "args": [
+      "--stdin"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "npm install -g elm-format",
+      "linux": "npm install -g elm-format"
+    }
+  },
+  "build": "elm make ${file} --output=/dev/null",
+  "test": "elm-test",
+  "repl": {
+    "cmd": "elm repl",
+    "fallback": "elm repl"
+  },
+  "docs": "https://package.elm-lang.org/?q=${word}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

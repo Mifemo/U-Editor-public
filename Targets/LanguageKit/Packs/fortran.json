@@ -1,0 +1,224 @@
+{
+  "id": "fortran",
+  "name": "Fortran",
+  "aliases": [
+    "f90",
+    "fortran90",
+    "f77"
+  ],
+  "extensions": [
+    "f",
+    "f77",
+    "f90",
+    "f95",
+    "f03",
+    "f08",
+    "for",
+    "ftn"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "!",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "fortran",
+  "lexer": {
+    "keywords": [
+      "program",
+      "end",
+      "subroutine",
+      "function",
+      "module",
+      "contains",
+      "use",
+      "implicit",
+      "none",
+      "integer",
+      "real",
+      "complex",
+      "logical",
+      "character",
+      "double",
+      "precision",
+      "dimension",
+      "allocatable",
+      "intent",
+      "in",
+      "out",
+      "inout",
+      "parameter",
+      "save",
+      "data",
+      "if",
+      "then",
+      "else",
+      "elseif",
+      "endif",
+      "do",
+      "while",
+      "enddo",
+      "call",
+      "return",
+      "stop",
+      "cycle",
+      "exit",
+      "select",
+      "case",
+      "default",
+      "where",
+      "forall",
+      "interface",
+      "procedure",
+      "type",
+      "class",
+      "pointer",
+      "target",
+      "allocate",
+      "deallocate",
+      "read",
+      "write",
+      "print",
+      "open",
+      "close",
+      "format",
+      "go",
+      "to",
+      "continue",
+      "public",
+      "private",
+      "protected",
+      "extends",
+      "abstract",
+      "sequence",
+      "include",
+      "block",
+      "associate",
+      "contiguous",
+      "pure",
+      "elemental",
+      "recursive",
+      "result",
+      "optional",
+      "only",
+      "nullify",
+      "equivalence",
+      "common"
+    ],
+    "types": [
+      "integer",
+      "real",
+      "complex",
+      "logical",
+      "character",
+      "double",
+      "precision",
+      "type"
+    ],
+    "builtins": [
+      "abs",
+      "sqrt",
+      "sin",
+      "cos",
+      "tan",
+      "exp",
+      "log",
+      "max",
+      "min",
+      "mod",
+      "size",
+      "shape",
+      "sum",
+      "product",
+      "maxval",
+      "minval",
+      "len",
+      "trim",
+      "adjustl",
+      "allocated",
+      "associated",
+      "present",
+      "kind"
+    ],
+    "constants": [
+      ".true.",
+      ".false."
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lsp": {
+    "cmd": "fortls",
+    "args": [],
+    "install": {
+      "mac": "pipx install fortls",
+      "linux": "pipx install fortls  (or: pip install fortls)"
+    }
+  },
+  "dap": {
+    "cmd": "lldb-dap",
+    "args": [],
+    "type": "lldb-dap",
+    "launch": {
+      "request": "launch",
+      "program": "${fileDir}/${fileBasenameNoExtension}",
+      "cwd": "${fileDir}",
+      "args": []
+    },
+    "install": {
+      "mac": "xcode-select --install  (Xcode 16+ ships lldb-dap) or brew install llvm",
+      "linux": "sudo apt install lldb  (provides lldb-dap), or gdb 14+ as a fallback"
+    }
+  },
+  "format": {
+    "cmd": "fprettify",
+    "args": [
+      "${file}"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "pipx install fprettify",
+      "linux": "pipx install fprettify"
+    }
+  },
+  "lint": {
+    "cmd": "gfortran",
+    "args": [
+      "-fsyntax-only",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+):\\s*(?<msg>.*)$",
+    "install": {
+      "mac": "brew install gcc  (includes gfortran)",
+      "linux": "sudo apt install gfortran"
+    }
+  },
+  "run": "gfortran ${file} -o ${fileDir}/${fileBasenameNoExtension} && ${fileDir}/${fileBasenameNoExtension}",
+  "build": "make",
+  "test": null,
+  "repl": null,
+  "docs": null,
+  "columns": {
+    "rulers": [
+      132
+    ],
+    "fixedForm": false
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "pascal",
+  "name": "Pascal",
+  "aliases": [
+    "objectpascal",
+    "delphi",
+    "object-pascal",
+    "freepascal"
+  ],
+  "extensions": [
+    "pas",
+    "pp",
+    "lpr",
+    "dpr",
+    "inc"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "{",
+      "}"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "pascal",
+  "lexer": {
+    "keywords": [
+      "and",
+      "array",
+      "as",
+      "asm",
+      "begin",
+      "case",
+      "class",
+      "const",
+      "constructor",
+      "destructor",
+      "dispinterface",
+      "div",
+      "do",
+      "downto",
+      "else",
+      "end",
+      "except",
+      "exports",
+      "file",
+      "finalization",
+      "finally",
+      "for",
+      "function",
+      "goto",
+      "if",
+      "implementation",
+      "in",
+      "inherited",
+      "initialization",
+      "inline",
+      "interface",
+      "is",
+      "label",
+      "library",
+      "mod",
+      "nil",
+      "not",
+      "object",
+      "of",
+      "on",
+      "or",
+      "out",
+      "packed",
+      "procedure",
+      "program",
+      "property",
+      "raise",
+      "record",
+      "repeat",
+      "resourcestring",
+      "set",
+      "shl",
+      "shr",
+      "string",
+      "then",
+      "threadvar",
+      "to",
+      "try",
+      "type",
+      "unit",
+      "until",
+      "uses",
+      "var",
+      "while",
+      "with",
+      "xor",
+      "absolute",
+      "abstract",
+      "assembler",
+      "automated",
+      "cdecl",
+      "default",
+      "dynamic",
+      "export",
+      "external",
+      "forward",
+      "generic",
+      "index",
+      "message",
+      "name",
+      "near",
+      "override",
+      "private",
+      "protected",
+      "public",
+      "published",
+      "read",
+      "register",
+      "reintroduce",
+      "safecall",
+      "stdcall",
+      "stored",
+      "strict",
+      "unsafe",
+      "virtual",
+      "write"
+    ],
+    "types": [
+      "Integer",
+      "Cardinal",
+      "Byte",
+      "Word",
+      "LongInt",
+      "Int64",
+      "Boolean",
+      "Char",
+      "String",
+      "Real",
+      "Double",
+      "Single",
+      "Extended",
+      "Pointer",
+      "TObject",
+      "TList"
+    ],
+    "builtins": [
+      "WriteLn",
+      "Write",
+      "ReadLn",
+      "Read",
+      "Length",
+      "High",
+      "Low",
+      "Inc",
+      "Dec",
+      "Ord",
+      "Chr",
+      "Assigned",
+      "Free",
+      "Create",
+      "Format"
+    ],
+    "constants": [
+      "True",
+      "False",
+      "nil"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lsp": {
+    "cmd": "pasls",
+    "args": [],
+    "install": {
+      "mac": "build from github.com/genericptr/pasls (no Homebrew formula)",
+      "linux": "build from github.com/genericptr/pasls"
+    }
+  },
+  "dap": {
+    "cmd": "lldb-dap",
+    "args": [],
+    "type": "lldb-dap",
+    "launch": {
+      "request": "launch",
+      "program": "${fileDir}/${fileBasenameNoExtension}",
+      "cwd": "${fileDir}",
+      "args": []
+    },
+    "install": {
+      "mac": "xcode-select --install  (Xcode 16+ ships lldb-dap) or brew install llvm",
+      "linux": "sudo apt install lldb  (provides lldb-dap), or gdb 14+ as a fallback"
+    }
+  },
+  "run": "fpc -Mobjfpc ${file} -o${fileDir}/${fileBasenameNoExtension} && ${fileDir}/${fileBasenameNoExtension}",
+  "build": "fpc -Mobjfpc ${file} -o${fileDir}/${fileBasenameNoExtension}",
+  "test": null,
+  "repl": null,
+  "docs": null,
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

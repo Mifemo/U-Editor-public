@@ -1,0 +1,117 @@
+{
+  "id": "algol",
+  "name": "ALGOL 68",
+  "aliases": [
+    "algol68",
+    "algol"
+  ],
+  "extensions": [
+    "a68",
+    "alg"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": null,
+    "block": [
+      "#",
+      "#"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "begin",
+      "end",
+      "if",
+      "then",
+      "else",
+      "elif",
+      "fi",
+      "case",
+      "in",
+      "out",
+      "esac",
+      "for",
+      "from",
+      "by",
+      "to",
+      "while",
+      "do",
+      "od",
+      "par",
+      "proc",
+      "op",
+      "mode",
+      "struct",
+      "union",
+      "ref",
+      "flex",
+      "loc",
+      "heap",
+      "long",
+      "short",
+      "real",
+      "int",
+      "bool",
+      "char",
+      "string",
+      "bits",
+      "bytes",
+      "format",
+      "file",
+      "compl",
+      "is",
+      "isnt",
+      "at",
+      "go",
+      "goto",
+      "skip",
+      "stop",
+      "return",
+      "co",
+      "comment",
+      "pr",
+      "nil",
+      "true",
+      "false"
+    ],
+    "types": [
+      "int",
+      "real",
+      "bool",
+      "char",
+      "string",
+      "bits",
+      "bytes",
+      "compl",
+      "format",
+      "file",
+      "void"
+    ],
+    "builtins": [],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "run": "a68g ${file}",
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

@@ -1,0 +1,149 @@
+{
+  "id": "vb6",
+  "name": "VB6 / VBA",
+  "aliases": [
+    "vb6",
+    "vba",
+    "visual basic 6",
+    "visual basic for applications"
+  ],
+  "extensions": [
+    "frm",
+    "vba"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "bas",
+    "cls"
+  ],
+  "contentHints": [
+    "(?im)^\\s*Attribute VB_",
+    "(?im)^\\s*VERSION \\d\\.\\d+ CLASS"
+  ],
+  "comment": {
+    "line": "'",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "Attribute",
+      "Begin",
+      "End",
+      "Option",
+      "Explicit",
+      "Private",
+      "Public",
+      "Dim",
+      "As",
+      "Sub",
+      "Function",
+      "Property",
+      "Get",
+      "Let",
+      "Set",
+      "If",
+      "Then",
+      "Else",
+      "ElseIf",
+      "For",
+      "To",
+      "Step",
+      "Next",
+      "While",
+      "Wend",
+      "Do",
+      "Loop",
+      "Until",
+      "Select",
+      "Case",
+      "Exit",
+      "Goto",
+      "GoSub",
+      "Return",
+      "On",
+      "Error",
+      "Resume",
+      "Call",
+      "With",
+      "Type",
+      "Enum",
+      "Const",
+      "Static",
+      "ByVal",
+      "ByRef",
+      "Optional",
+      "ParamArray",
+      "Implements",
+      "Friend",
+      "Declare",
+      "Lib",
+      "Alias",
+      "New",
+      "Is",
+      "Like",
+      "Mod",
+      "And",
+      "Or",
+      "Not",
+      "Xor",
+      "Eqv",
+      "Imp",
+      "Nothing",
+      "Me",
+      "Set",
+      "Each",
+      "In",
+      "Stop",
+      "Load",
+      "Unload",
+      "Form",
+      "VERSION"
+    ],
+    "types": [
+      "Boolean",
+      "Byte",
+      "Currency",
+      "Date",
+      "Double",
+      "Integer",
+      "Long",
+      "Single",
+      "String",
+      "Variant",
+      "Object"
+    ],
+    "builtins": [],
+    "constants": [
+      "True",
+      "False",
+      "Nothing",
+      "Null",
+      "Empty"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

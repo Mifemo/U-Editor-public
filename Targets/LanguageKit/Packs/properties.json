@@ -1,0 +1,22 @@
+{
+  "id": "properties",
+  "name": "Java Properties",
+  "extensions": [
+    "properties"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\""
+    ]
+  }
+}

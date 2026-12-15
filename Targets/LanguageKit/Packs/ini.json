@@ -1,0 +1,42 @@
+{
+  "id": "ini",
+  "name": "INI",
+  "aliases": [
+    "cfg"
+  ],
+  "extensions": [
+    "ini",
+    "cfg"
+  ],
+  "weakExtensions": [
+    "conf"
+  ],
+  "contentHints": [
+    "^\\s*\\[[^\\]\\n]+\\]\\s*$"
+  ],
+  "comment": {
+    "line": ";",
+    "block": null
+  },
+  "brackets": [
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "lexer": {
+    "keywords": [],
+    "constants": [
+      "true",
+      "false",
+      "yes",
+      "no",
+      "on",
+      "off"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

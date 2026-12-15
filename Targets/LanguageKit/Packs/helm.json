@@ -1,0 +1,83 @@
+{
+  "id": "helm",
+  "name": "Helm template",
+  "aliases": [
+    "helm-template"
+  ],
+  "extensions": [],
+  "filenames": [
+    "Chart.yaml"
+  ],
+  "pathPatterns": [
+    "*/templates/*.yaml",
+    "*/templates/*.yml",
+    "*/templates/*.tpl"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "{{/*",
+      "*/}}"
+    ]
+  },
+  "brackets": [
+    [
+      "{{",
+      "}}"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "if",
+      "else",
+      "end",
+      "range",
+      "with",
+      "define",
+      "template",
+      "block",
+      "include",
+      "required",
+      "toYaml",
+      "nindent",
+      "indent",
+      "tpl",
+      "default",
+      "quote",
+      "and",
+      "or",
+      "not",
+      "eq",
+      "ne",
+      "hasKey"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "nil"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  },
+  "lsp": {
+    "cmd": "helm_ls",
+    "args": [
+      "serve"
+    ],
+    "install": {
+      "mac": "go install github.com/mrjosh/helm-ls@latest",
+      "linux": "go install github.com/mrjosh/helm-ls@latest"
+    }
+  },
+  "build": "helm lint ${fileDir}/.."
+}

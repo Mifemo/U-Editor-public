@@ -1,0 +1,197 @@
+{
+  "id": "shell",
+  "name": "Shell",
+  "aliases": [
+    "sh",
+    "bash",
+    "zsh",
+    "ksh",
+    "shell-script"
+  ],
+  "extensions": [
+    "sh",
+    "bash",
+    "zsh",
+    "ksh"
+  ],
+  "filenames": [
+    ".bashrc",
+    ".bash_profile",
+    ".bash_aliases",
+    ".zshrc",
+    ".zprofile",
+    ".zshenv",
+    ".profile",
+    ".envrc"
+  ],
+  "shebangs": [
+    "sh",
+    "bash",
+    "zsh",
+    "ksh",
+    "dash"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "bash",
+  "lexer": {
+    "keywords": [
+      "if",
+      "then",
+      "else",
+      "elif",
+      "fi",
+      "case",
+      "esac",
+      "for",
+      "while",
+      "until",
+      "do",
+      "done",
+      "in",
+      "function",
+      "select",
+      "return",
+      "local",
+      "export",
+      "readonly",
+      "declare",
+      "typeset",
+      "unset",
+      "shift",
+      "exit",
+      "break",
+      "continue",
+      "source",
+      "alias",
+      "eval",
+      "exec",
+      "trap",
+      "set",
+      "time",
+      "coproc"
+    ],
+    "types": [],
+    "builtins": [
+      "echo",
+      "printf",
+      "read",
+      "cd",
+      "pwd",
+      "test",
+      "cat",
+      "grep",
+      "sed",
+      "awk",
+      "find",
+      "xargs",
+      "ls",
+      "rm",
+      "mv",
+      "cp",
+      "mkdir",
+      "chmod",
+      "chown",
+      "tar",
+      "curl",
+      "wget",
+      "git",
+      "sudo",
+      "env",
+      "ln",
+      "touch",
+      "head",
+      "tail",
+      "sort",
+      "uniq",
+      "wc"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "bash-language-server",
+    "args": [
+      "start"
+    ],
+    "install": {
+      "mac": "npm install -g bash-language-server",
+      "linux": "npm install -g bash-language-server  (Node.js: sudo apt install nodejs npm)"
+    }
+  },
+  "dap": {
+    "cmd": "bash-debug-adapter",
+    "args": [],
+    "type": "bashdb",
+    "launch": {
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${fileDir}",
+      "args": [],
+      "env": {},
+      "pathBash": "bash",
+      "pathCat": "cat",
+      "pathMkfifo": "mkfifo",
+      "pathPkill": "pkill",
+      "terminalKind": "integrated"
+    },
+    "install": {
+      "mac": "get vscode-bash-debug (github.com/rogalmic/vscode-bash-debug/releases) and put a bash-debug-adapter launcher on PATH that runs: node <dir>/extension/out/bashDebug.js; set pathBashdb and pathBashdbLib (<dir>/extension/bashdb_dir) in .u-editor/launch.json",
+      "linux": "get vscode-bash-debug (github.com/rogalmic/vscode-bash-debug/releases) and put a bash-debug-adapter launcher on PATH that runs: node <dir>/extension/out/bashDebug.js; set pathBashdb and pathBashdbLib (<dir>/extension/bashdb_dir) in .u-editor/launch.json"
+    }
+  },
+  "format": {
+    "cmd": "shfmt",
+    "args": [
+      "-i",
+      "2"
+    ],
+    "install": {
+      "mac": "brew install shfmt",
+      "linux": "sudo apt install shfmt"
+    }
+  },
+  "lint": {
+    "cmd": "shellcheck",
+    "args": [
+      "-f",
+      "gcc",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install shellcheck",
+      "linux": "sudo apt install shellcheck"
+    }
+  },
+  "run": "bash ${file}",
+  "build": null,
+  "test": null,
+  "repl": {
+    "cmd": "bash"
+  },
+  "docs": null
+}

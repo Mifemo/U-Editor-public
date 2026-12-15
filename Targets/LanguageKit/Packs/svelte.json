@@ -1,0 +1,80 @@
+{
+  "id": "svelte",
+  "name": "Svelte",
+  "extensions": [
+    "svelte"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "if",
+      "else",
+      "each",
+      "await",
+      "then",
+      "catch",
+      "key",
+      "html",
+      "debug",
+      "const",
+      "let",
+      "var",
+      "export",
+      "import",
+      "from",
+      "as",
+      "function",
+      "return",
+      "class",
+      "new",
+      "true",
+      "false",
+      "null"
+    ],
+    "types": [
+      "string",
+      "number",
+      "boolean"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'",
+      "`"
+    ]
+  },
+  "lsp": {
+    "cmd": "svelteserver",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g svelte-language-server",
+      "linux": "npm install -g svelte-language-server"
+    }
+  }
+}

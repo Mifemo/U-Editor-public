@@ -1,0 +1,79 @@
+{
+  "id": "restructuredtext",
+  "name": "reStructuredText",
+  "aliases": [
+    "rst"
+  ],
+  "extensions": [
+    "rst"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "..",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "code-block",
+      "code",
+      "image",
+      "figure",
+      "toctree",
+      "contents",
+      "include",
+      "raw",
+      "note",
+      "warning",
+      "tip",
+      "important",
+      "caution",
+      "danger",
+      "error",
+      "hint",
+      "attention",
+      "seealso",
+      "class",
+      "math",
+      "default-role",
+      "role",
+      "sidebar",
+      "topic",
+      "rubric",
+      "table",
+      "csv-table",
+      "list-table",
+      "only",
+      "replace",
+      "unicode",
+      "date",
+      "meta",
+      "title",
+      "sectnum",
+      "target-notes",
+      "compound",
+      "container",
+      "substitution-definition"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "esbonio",
+    "args": [],
+    "install": {
+      "mac": "pip install esbonio",
+      "linux": "pip install esbonio"
+    }
+  },
+  "run": "rst2html ${file}",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

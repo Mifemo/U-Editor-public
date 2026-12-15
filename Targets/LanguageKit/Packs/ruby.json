@@ -1,0 +1,197 @@
+{
+  "id": "ruby",
+  "name": "Ruby",
+  "aliases": [
+    "rb",
+    "jruby"
+  ],
+  "extensions": [
+    "rb",
+    "rake",
+    "gemspec"
+  ],
+  "filenames": [
+    "Gemfile",
+    "Rakefile",
+    "Guardfile",
+    "Podfile",
+    "Vagrantfile",
+    "Brewfile"
+  ],
+  "shebangs": [
+    "ruby"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "=begin",
+      "=end"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "ruby",
+  "lexer": {
+    "keywords": [
+      "alias",
+      "and",
+      "begin",
+      "break",
+      "case",
+      "class",
+      "def",
+      "defined?",
+      "do",
+      "else",
+      "elsif",
+      "end",
+      "ensure",
+      "false",
+      "for",
+      "if",
+      "in",
+      "module",
+      "next",
+      "nil",
+      "not",
+      "or",
+      "redo",
+      "rescue",
+      "retry",
+      "return",
+      "self",
+      "super",
+      "then",
+      "true",
+      "undef",
+      "unless",
+      "until",
+      "when",
+      "while",
+      "yield",
+      "__FILE__",
+      "__LINE__",
+      "__method__",
+      "require",
+      "require_relative",
+      "include",
+      "extend",
+      "attr_accessor",
+      "attr_reader",
+      "attr_writer",
+      "private",
+      "protected",
+      "public",
+      "raise",
+      "loop",
+      "lambda",
+      "proc"
+    ],
+    "types": [
+      "String",
+      "Integer",
+      "Float",
+      "Array",
+      "Hash",
+      "Symbol",
+      "Proc",
+      "Struct",
+      "Object",
+      "Class",
+      "Module",
+      "Range",
+      "NilClass",
+      "TrueClass",
+      "FalseClass"
+    ],
+    "builtins": [],
+    "constants": [
+      "true",
+      "false",
+      "nil",
+      "ARGV",
+      "ENV"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "ruby-lsp",
+    "args": [],
+    "install": {
+      "mac": "gem install ruby-lsp  (or brew install ruby first)",
+      "linux": "sudo apt install ruby-full && gem install ruby-lsp"
+    }
+  },
+  "dap": {
+    "cmd": "rdbg",
+    "args": [
+      "-n",
+      "--open",
+      "--port",
+      "${port}",
+      "-c",
+      "--",
+      "ruby",
+      "${file}"
+    ],
+    "type": "rdbg",
+    "launch": {
+      "request": "attach",
+      "localfs": true
+    },
+    "install": {
+      "mac": "gem install debug  (provides rdbg)",
+      "linux": "gem install debug  (provides rdbg)"
+    }
+  },
+  "format": {
+    "cmd": "rubocop",
+    "args": [
+      "-a",
+      "--format",
+      "quiet",
+      "${file}"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "gem install rubocop",
+      "linux": "sudo apt install rubocop"
+    }
+  },
+  "lint": {
+    "cmd": "rubocop",
+    "args": [
+      "--format",
+      "emacs",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>[A-Z]+): (?<msg>.*)$",
+    "install": {
+      "mac": "gem install rubocop",
+      "linux": "sudo apt install rubocop"
+    }
+  },
+  "run": "ruby ${file}",
+  "build": null,
+  "test": "bundle exec rspec",
+  "repl": {
+    "cmd": "irb"
+  },
+  "docs": null
+}

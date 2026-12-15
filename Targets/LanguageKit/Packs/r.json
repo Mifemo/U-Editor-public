@@ -1,0 +1,86 @@
+{
+  "id": "r",
+  "name": "R",
+  "aliases": ["rlang", "rscript"],
+  "extensions": ["r", "R"],
+  "filenames": [".Rprofile"],
+  "shebangs": ["Rscript"],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [["(", ")"], ["[", "]"], ["{", "}"]],
+  "treeSitter": "r",
+  "lexer": {
+    "keywords": [
+      "function", "if", "else", "for", "while", "repeat", "in", "next", "break", "return", "library",
+      "require", "requireNamespace", "source", "switch"
+    ],
+    "types": [
+      "numeric", "character", "logical", "integer", "complex", "list", "vector", "matrix", "array",
+      "factor", "data.frame"
+    ],
+    "builtins": [
+      "c", "print", "cat", "paste", "paste0", "length", "sum", "mean", "names", "apply", "sapply",
+      "lapply", "seq", "rep", "stop", "warning", "tryCatch"
+    ],
+    "constants": ["TRUE", "FALSE", "NULL", "NA", "Inf", "NaN", "NA_integer_", "NA_real_", "NA_character_"],
+    "strings": ["\"", "'"],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "R",
+    "args": ["--slave", "-e", "languageserver::run()"],
+    "initOptions": {},
+    "install": {
+      "mac": "brew install r  then in R: install.packages(\"languageserver\")",
+      "linux": "sudo apt install r-base  then in R: install.packages(\"languageserver\")"
+    }
+  },
+  "dap": {
+    "cmd": "R",
+    "args": ["--slave", "-e", "vscDebugger::.vsc.listen()"],
+    "type": "R-Debugger",
+    "launch": {
+      "request": "launch",
+      "program": "${file}",
+      "cwd": "${workspace}"
+    },
+    "install": {
+      "mac": "In R: install.packages(\"vscDebugger\")",
+      "linux": "In R: install.packages(\"vscDebugger\")"
+    }
+  },
+  "format": {
+    "cmd": "Rscript",
+    "args": ["-e", "cat(styler::style_text(readLines(file('stdin'))), sep = '\\n')"],
+    "inPlace": false,
+    "install": {
+      "mac": "In R: install.packages(\"styler\")",
+      "linux": "In R: install.packages(\"styler\")"
+    }
+  },
+  "lint": {
+    "cmd": "Rscript",
+    "args": ["-e", "print(lintr::lint(commandArgs(TRUE)[1]))", "${file}"],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "In R: install.packages(\"lintr\")",
+      "linux": "In R: install.packages(\"lintr\")"
+    }
+  },
+  "run": "Rscript ${file}",
+  "build": null,
+  "test": "Rscript -e \"testthat::test_local()\"",
+  "repl": {
+    "cmd": "radian",
+    "fallback": "R"
+  },
+  "inspector": "r",
+  "docs": "https://www.rdocumentation.org/search?q=${word}",
+  "snippets": "r.json",
+  "columns": {
+    "rulers": [80],
+    "fixedForm": false
+  }
+}

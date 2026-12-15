@@ -1,0 +1,195 @@
+{
+  "id": "rust",
+  "name": "Rust",
+  "aliases": [
+    "rs",
+    "rustlang"
+  ],
+  "extensions": [
+    "rs"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "rust",
+  "lexer": {
+    "keywords": [
+      "as",
+      "break",
+      "const",
+      "continue",
+      "crate",
+      "else",
+      "enum",
+      "extern",
+      "fn",
+      "for",
+      "if",
+      "impl",
+      "in",
+      "let",
+      "loop",
+      "match",
+      "mod",
+      "move",
+      "mut",
+      "pub",
+      "ref",
+      "return",
+      "self",
+      "Self",
+      "static",
+      "struct",
+      "super",
+      "trait",
+      "type",
+      "unsafe",
+      "use",
+      "where",
+      "while",
+      "async",
+      "await",
+      "dyn",
+      "union",
+      "macro_rules"
+    ],
+    "types": [
+      "bool",
+      "char",
+      "str",
+      "i8",
+      "i16",
+      "i32",
+      "i64",
+      "i128",
+      "isize",
+      "u8",
+      "u16",
+      "u32",
+      "u64",
+      "u128",
+      "usize",
+      "f32",
+      "f64",
+      "String",
+      "Vec",
+      "Option",
+      "Result",
+      "Box",
+      "Rc",
+      "Arc",
+      "HashMap",
+      "HashSet"
+    ],
+    "builtins": [
+      "Some",
+      "None",
+      "Ok",
+      "Err",
+      "println",
+      "print",
+      "eprintln",
+      "eprint",
+      "format",
+      "vec",
+      "panic",
+      "assert",
+      "assert_eq",
+      "assert_ne",
+      "debug_assert",
+      "dbg",
+      "todo",
+      "unimplemented",
+      "unreachable"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "rust-analyzer",
+    "args": [],
+    "install": {
+      "mac": "brew install rust-analyzer",
+      "linux": "rustup component add rust-analyzer  (or: sudo apt install rust-analyzer)"
+    }
+  },
+  "dap": {
+    "cmd": "lldb-dap",
+    "args": [],
+    "type": "lldb-dap",
+    "launch": {
+      "request": "launch",
+      "program": "${workspace}/target/debug/${fileBasenameNoExtension}",
+      "cwd": "${workspace}",
+      "args": []
+    },
+    "install": {
+      "mac": "xcode-select --install  (Xcode 16+ ships lldb-dap) or brew install llvm",
+      "linux": "sudo apt install lldb"
+    }
+  },
+  "format": {
+    "cmd": "rustfmt",
+    "args": [
+      "--edition",
+      "2021"
+    ],
+    "install": {
+      "mac": "rustup component add rustfmt",
+      "linux": "rustup component add rustfmt  (or: sudo apt install rustfmt)"
+    }
+  },
+  "lint": {
+    "cmd": "cargo",
+    "args": [
+      "clippy",
+      "--message-format=short",
+      "--quiet"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "rustup component add clippy",
+      "linux": "rustup component add clippy"
+    }
+  },
+  "run": "cargo run",
+  "build": "cargo build",
+  "test": "cargo test",
+  "repl": {
+    "cmd": "evcxr"
+  },
+  "docs": "https://doc.rust-lang.org/std/?search=${word}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

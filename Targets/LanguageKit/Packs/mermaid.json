@@ -1,0 +1,75 @@
+{
+  "id": "mermaid",
+  "name": "Mermaid",
+  "aliases": [
+    "mmd"
+  ],
+  "extensions": [
+    "mmd",
+    "mermaid"
+  ],
+  "comment": {
+    "line": "%%",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "graph",
+      "flowchart",
+      "sequenceDiagram",
+      "classDiagram",
+      "stateDiagram",
+      "erDiagram",
+      "gantt",
+      "pie",
+      "journey",
+      "gitGraph",
+      "mindmap",
+      "timeline",
+      "subgraph",
+      "end",
+      "participant",
+      "actor",
+      "note",
+      "loop",
+      "alt",
+      "opt",
+      "par",
+      "rect",
+      "class",
+      "style",
+      "classDef",
+      "click",
+      "linkStyle",
+      "direction",
+      "title",
+      "section",
+      "accTitle",
+      "accDescr",
+      "activate",
+      "deactivate"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

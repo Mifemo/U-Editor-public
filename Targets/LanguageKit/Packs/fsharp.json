@@ -1,0 +1,170 @@
+{
+  "id": "fsharp",
+  "name": "F#",
+  "aliases": [
+    "fsharp"
+  ],
+  "extensions": [
+    "fs",
+    "fsi",
+    "fsx"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "(*",
+      "*)"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "abstract",
+      "and",
+      "as",
+      "assert",
+      "base",
+      "begin",
+      "class",
+      "default",
+      "delegate",
+      "do",
+      "done",
+      "downcast",
+      "downto",
+      "elif",
+      "else",
+      "end",
+      "exception",
+      "extern",
+      "false",
+      "finally",
+      "fixed",
+      "for",
+      "fun",
+      "function",
+      "global",
+      "if",
+      "in",
+      "inherit",
+      "inline",
+      "interface",
+      "internal",
+      "lazy",
+      "let",
+      "match",
+      "member",
+      "module",
+      "mutable",
+      "namespace",
+      "new",
+      "not",
+      "null",
+      "of",
+      "open",
+      "or",
+      "override",
+      "private",
+      "public",
+      "rec",
+      "return",
+      "select",
+      "sig",
+      "static",
+      "struct",
+      "then",
+      "to",
+      "true",
+      "try",
+      "type",
+      "upcast",
+      "use",
+      "val",
+      "void",
+      "when",
+      "while",
+      "with",
+      "yield",
+      "const"
+    ],
+    "types": [
+      "int",
+      "float",
+      "string",
+      "bool",
+      "char",
+      "unit",
+      "list",
+      "option",
+      "array",
+      "seq",
+      "byte",
+      "decimal"
+    ],
+    "builtins": [
+      "printfn",
+      "printf",
+      "sprintf",
+      "failwith",
+      "ignore",
+      "id",
+      "fst",
+      "snd",
+      "Some",
+      "None",
+      "raise"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"\"\"",
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "fsautocomplete",
+    "args": [],
+    "install": {
+      "mac": "dotnet tool install -g fsautocomplete",
+      "linux": "dotnet tool install -g fsautocomplete"
+    }
+  },
+  "format": {
+    "cmd": "fantomas",
+    "args": [
+      "${file}"
+    ],
+    "inPlace": true,
+    "install": {
+      "mac": "dotnet tool install -g fantomas",
+      "linux": "dotnet tool install -g fantomas"
+    }
+  },
+  "run": "dotnet fsi ${file}",
+  "build": "dotnet build",
+  "test": "dotnet test",
+  "repl": {
+    "cmd": "dotnet fsi",
+    "fallback": "dotnet fsi"
+  }
+}

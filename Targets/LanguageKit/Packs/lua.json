@@ -1,0 +1,136 @@
+{
+  "id": "lua",
+  "name": "Lua",
+  "aliases": [
+    "luajit"
+  ],
+  "extensions": [
+    "lua"
+  ],
+  "filenames": [],
+  "shebangs": [
+    "lua",
+    "luajit"
+  ],
+  "comment": {
+    "line": "--",
+    "block": [
+      "--[[",
+      "]]"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "lua",
+  "lexer": {
+    "keywords": [
+      "and",
+      "break",
+      "do",
+      "else",
+      "elseif",
+      "end",
+      "for",
+      "function",
+      "goto",
+      "if",
+      "in",
+      "local",
+      "not",
+      "or",
+      "repeat",
+      "return",
+      "then",
+      "until",
+      "while"
+    ],
+    "types": [],
+    "builtins": [
+      "print",
+      "pairs",
+      "ipairs",
+      "require",
+      "type",
+      "tostring",
+      "tonumber",
+      "table",
+      "string",
+      "math",
+      "io",
+      "os",
+      "error",
+      "pcall",
+      "xpcall",
+      "select",
+      "setmetatable",
+      "getmetatable",
+      "next",
+      "assert",
+      "unpack",
+      "coroutine"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "nil"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "lua-language-server",
+    "args": [],
+    "install": {
+      "mac": "brew install lua-language-server",
+      "linux": "sudo apt install lua-language-server"
+    }
+  },
+  "format": {
+    "cmd": "stylua",
+    "args": [
+      "--stdin-filepath",
+      "${file}",
+      "-"
+    ],
+    "install": {
+      "mac": "brew install stylua",
+      "linux": "cargo install stylua  (or download from github.com/JohnnyMorganz/StyLua/releases)"
+    }
+  },
+  "lint": {
+    "cmd": "luacheck",
+    "args": [
+      "--formatter",
+      "plain",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): \\((?<sev>[WE])\\d+\\) (?<msg>.*)$",
+    "install": {
+      "mac": "luarocks install luacheck",
+      "linux": "sudo apt install luacheck"
+    }
+  },
+  "run": "lua ${file}",
+  "build": null,
+  "test": "busted",
+  "repl": {
+    "cmd": "lua",
+    "fallback": null
+  },
+  "docs": null
+}

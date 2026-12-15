@@ -1,0 +1,124 @@
+{
+  "id": "racket",
+  "name": "Racket",
+  "aliases": [
+    "rkt"
+  ],
+  "extensions": [
+    "rkt",
+    "rktl"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": ";",
+    "block": [
+      "#|",
+      "|#"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "define",
+      "lambda",
+      "λ",
+      "let",
+      "let*",
+      "letrec",
+      "if",
+      "cond",
+      "case",
+      "and",
+      "or",
+      "when",
+      "unless",
+      "begin",
+      "begin0",
+      "do",
+      "set!",
+      "quote",
+      "quasiquote",
+      "unquote",
+      "define-syntax",
+      "syntax-rules",
+      "require",
+      "provide",
+      "module",
+      "module+",
+      "struct",
+      "define-struct",
+      "for",
+      "for/list",
+      "for/fold",
+      "match",
+      "with-handlers",
+      "raise",
+      "all-defined-out",
+      "else",
+      "parameterize",
+      "let-values",
+      "define-values"
+    ],
+    "types": [],
+    "builtins": [
+      "displayln",
+      "printf",
+      "display",
+      "println",
+      "list",
+      "cons",
+      "car",
+      "cdr",
+      "map",
+      "filter",
+      "foldl",
+      "foldr",
+      "apply",
+      "vector",
+      "hash",
+      "string-append",
+      "error"
+    ],
+    "constants": [
+      "#t",
+      "#f",
+      "null"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "racket",
+    "args": [
+      "-l",
+      "racket-langserver"
+    ],
+    "install": {
+      "mac": "raco pkg install racket-langserver",
+      "linux": "raco pkg install racket-langserver"
+    }
+  },
+  "run": "racket ${file}",
+  "build": "raco make ${file}",
+  "test": "raco test ${file}",
+  "repl": {
+    "cmd": "racket",
+    "fallback": null
+  }
+}

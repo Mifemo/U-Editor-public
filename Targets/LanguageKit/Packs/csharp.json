@@ -1,0 +1,208 @@
+{
+  "id": "csharp",
+  "name": "C#",
+  "aliases": [
+    "c#",
+    "csharp",
+    "cs"
+  ],
+  "extensions": [
+    "cs",
+    "csx"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "csharp",
+  "lexer": {
+    "keywords": [
+      "abstract",
+      "as",
+      "base",
+      "break",
+      "case",
+      "catch",
+      "checked",
+      "class",
+      "const",
+      "continue",
+      "default",
+      "delegate",
+      "do",
+      "else",
+      "enum",
+      "event",
+      "explicit",
+      "extern",
+      "finally",
+      "fixed",
+      "for",
+      "foreach",
+      "goto",
+      "if",
+      "implicit",
+      "in",
+      "interface",
+      "internal",
+      "is",
+      "lock",
+      "namespace",
+      "new",
+      "operator",
+      "out",
+      "override",
+      "params",
+      "private",
+      "protected",
+      "public",
+      "readonly",
+      "ref",
+      "return",
+      "sealed",
+      "sizeof",
+      "stackalloc",
+      "static",
+      "struct",
+      "switch",
+      "this",
+      "throw",
+      "try",
+      "typeof",
+      "unchecked",
+      "unsafe",
+      "using",
+      "virtual",
+      "while",
+      "add",
+      "alias",
+      "ascending",
+      "async",
+      "await",
+      "by",
+      "descending",
+      "dynamic",
+      "equals",
+      "from",
+      "get",
+      "global",
+      "group",
+      "into",
+      "join",
+      "let",
+      "nameof",
+      "on",
+      "orderby",
+      "partial",
+      "remove",
+      "select",
+      "set",
+      "unmanaged",
+      "value",
+      "var",
+      "when",
+      "where",
+      "yield",
+      "record",
+      "init",
+      "required",
+      "file",
+      "scoped"
+    ],
+    "types": [
+      "bool",
+      "byte",
+      "sbyte",
+      "char",
+      "decimal",
+      "double",
+      "float",
+      "int",
+      "uint",
+      "long",
+      "ulong",
+      "short",
+      "ushort",
+      "object",
+      "string",
+      "String",
+      "Object",
+      "Int32",
+      "Int64",
+      "Double",
+      "Boolean",
+      "Char",
+      "DateTime",
+      "Task",
+      "List",
+      "Dictionary"
+    ],
+    "builtins": [],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "csharp-ls",
+    "args": [],
+    "install": {
+      "mac": "dotnet tool install --global csharp-ls  (needs .NET SDK: brew install --cask dotnet-sdk)",
+      "linux": "dotnet tool install --global csharp-ls  (needs .NET SDK: sudo apt install dotnet-sdk-8.0)"
+    }
+  },
+  "dap": {
+    "cmd": "netcoredbg",
+    "args": [
+      "--interpreter=vscode"
+    ],
+    "type": "coreclr",
+    "launch": {
+      "request": "launch",
+      "program": "${workspace}/bin/Debug/net10.0/${workspaceBase}.dll",
+      "cwd": "${workspace}",
+      "stopAtEntry": false,
+      "console": "internalConsole"
+    },
+    "install": {
+      "mac": "download netcoredbg from github.com/Samsung/netcoredbg/releases; set program in .u-editor/launch.json when the target framework is not net10.0",
+      "linux": "download netcoredbg from github.com/Samsung/netcoredbg/releases; set program in .u-editor/launch.json when the target framework is not net10.0"
+    }
+  },
+  "run": "dotnet run",
+  "build": "dotnet build",
+  "test": "dotnet test",
+  "repl": null,
+  "docs": "https://learn.microsoft.com/en-us/search/?terms=${word}&category=Documentation",
+  "columns": {
+    "rulers": [
+      120
+    ],
+    "fixedForm": false
+  }
+}

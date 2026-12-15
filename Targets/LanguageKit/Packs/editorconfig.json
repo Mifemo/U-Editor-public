@@ -1,0 +1,40 @@
+{
+  "id": "editorconfig",
+  "name": "EditorConfig",
+  "extensions": [],
+  "filenames": [
+    ".editorconfig"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "root",
+      "indent_style",
+      "indent_size",
+      "tab_width",
+      "end_of_line",
+      "charset",
+      "trim_trailing_whitespace",
+      "insert_final_newline",
+      "max_line_length",
+      "spelling_language"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "unset",
+      "tab",
+      "space",
+      "lf",
+      "crlf",
+      "cr",
+      "utf-8",
+      "latin1"
+    ],
+    "strings": []
+  }
+}

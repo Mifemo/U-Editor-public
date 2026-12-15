@@ -1,0 +1,58 @@
+{
+  "id": "compose",
+  "name": "Docker Compose",
+  "aliases": [
+    "docker-compose"
+  ],
+  "extensions": [],
+  "filenames": [
+    "docker-compose.yml",
+    "docker-compose.yaml",
+    "compose.yml",
+    "compose.yaml"
+  ],
+  "pathPatterns": [
+    "docker-compose.*.yml",
+    "docker-compose.*.yaml",
+    "compose.*.yml",
+    "compose.*.yaml"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "yaml",
+  "lsp": {
+    "cmd": "docker-compose-langserver",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "npm install -g @microsoft/compose-language-service",
+      "linux": "npm install -g @microsoft/compose-language-service"
+    }
+  },
+  "run": "docker compose -f ${file} up",
+  "build": "docker compose -f ${file} build",
+  "docs": "https://docs.docker.com/search/?q=${word}",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

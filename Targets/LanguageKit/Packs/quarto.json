@@ -1,0 +1,53 @@
+{
+  "id": "quarto",
+  "name": "Quarto",
+  "aliases": [
+    "quarto",
+    "qmd"
+  ],
+  "extensions": [
+    "qmd"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "contentHints": [
+    "(?m)^```\\{\\w+",
+    "(?m)^#\\|"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "quarto render ${file}",
+  "build": "quarto render ${file}",
+  "test": null,
+  "repl": null,
+  "docs": "https://quarto.org/docs/"
+}

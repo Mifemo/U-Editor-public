@@ -1,0 +1,125 @@
+{
+  "id": "applescript",
+  "name": "AppleScript",
+  "aliases": [
+    "osascript",
+    "scpt"
+  ],
+  "extensions": [
+    "applescript"
+  ],
+  "filenames": [],
+  "shebangs": [
+    "osascript"
+  ],
+  "comment": {
+    "line": "--",
+    "block": [
+      "(*",
+      "*)"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "tell",
+      "end",
+      "on",
+      "to",
+      "if",
+      "then",
+      "else",
+      "repeat",
+      "with",
+      "while",
+      "set",
+      "get",
+      "return",
+      "try",
+      "error",
+      "property",
+      "script",
+      "of",
+      "is",
+      "not",
+      "and",
+      "or",
+      "as",
+      "given",
+      "parameter",
+      "handler",
+      "function",
+      "local",
+      "global",
+      "put",
+      "into",
+      "prompt",
+      "display",
+      "dialog",
+      "run",
+      "beep",
+      "log",
+      "copy",
+      "count",
+      "every",
+      "some",
+      "it",
+      "me",
+      "my",
+      "his",
+      "her",
+      "their",
+      "where",
+      "by",
+      "thru",
+      "through",
+      "make",
+      "new",
+      "delete",
+      "exit",
+      "continue"
+    ],
+    "types": [
+      "text",
+      "integer",
+      "real",
+      "boolean",
+      "list",
+      "record",
+      "date",
+      "string",
+      "alias",
+      "file"
+    ],
+    "builtins": [],
+    "constants": [
+      "true",
+      "false",
+      "missing",
+      "value"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "run": "osascript ${file}",
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

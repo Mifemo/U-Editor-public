@@ -1,0 +1,187 @@
+{
+  "id": "c",
+  "name": "C",
+  "aliases": [
+    "c language"
+  ],
+  "extensions": [
+    "c",
+    "h"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "c",
+  "lexer": {
+    "keywords": [
+      "auto",
+      "break",
+      "case",
+      "char",
+      "const",
+      "continue",
+      "default",
+      "do",
+      "double",
+      "else",
+      "enum",
+      "extern",
+      "float",
+      "for",
+      "goto",
+      "if",
+      "inline",
+      "int",
+      "long",
+      "register",
+      "restrict",
+      "return",
+      "short",
+      "signed",
+      "sizeof",
+      "static",
+      "struct",
+      "switch",
+      "typedef",
+      "union",
+      "unsigned",
+      "void",
+      "volatile",
+      "while",
+      "_Bool",
+      "_Complex",
+      "_Imaginary",
+      "_Alignas",
+      "_Alignof",
+      "_Atomic",
+      "_Generic",
+      "_Noreturn",
+      "_Static_assert",
+      "_Thread_local"
+    ],
+    "types": [
+      "size_t",
+      "ssize_t",
+      "ptrdiff_t",
+      "uint8_t",
+      "uint16_t",
+      "uint32_t",
+      "uint64_t",
+      "int8_t",
+      "int16_t",
+      "int32_t",
+      "int64_t",
+      "FILE",
+      "bool"
+    ],
+    "builtins": [
+      "printf",
+      "fprintf",
+      "sprintf",
+      "snprintf",
+      "malloc",
+      "calloc",
+      "realloc",
+      "free",
+      "memcpy",
+      "memset",
+      "strlen",
+      "strcpy",
+      "strcmp",
+      "fopen",
+      "fclose",
+      "fgets",
+      "fputs",
+      "scanf",
+      "exit",
+      "assert"
+    ],
+    "constants": [
+      "NULL",
+      "true",
+      "false",
+      "EOF"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "clangd",
+    "args": [],
+    "install": {
+      "mac": "brew install llvm",
+      "linux": "sudo apt install clangd"
+    }
+  },
+  "dap": {
+    "cmd": "lldb-dap",
+    "args": [],
+    "type": "lldb-dap",
+    "launch": {
+      "request": "launch",
+      "program": "${fileDir}/${fileBasenameNoExtension}",
+      "cwd": "${workspace}",
+      "args": []
+    },
+    "install": {
+      "mac": "xcode-select --install  (Xcode 16+ ships lldb-dap) or brew install llvm",
+      "linux": "sudo apt install lldb"
+    }
+  },
+  "format": {
+    "cmd": "clang-format",
+    "args": [
+      "--assume-filename=${file}"
+    ],
+    "install": {
+      "mac": "brew install clang-format",
+      "linux": "sudo apt install clang-format"
+    }
+  },
+  "lint": {
+    "cmd": "clang-tidy",
+    "args": [
+      "${file}",
+      "--quiet"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install llvm",
+      "linux": "sudo apt install clang-tidy"
+    }
+  },
+  "run": "cc -std=c17 -Wall ${file} -o ${fileDir}/${fileBasenameNoExtension} && ${fileDir}/${fileBasenameNoExtension}",
+  "build": "make",
+  "test": null,
+  "repl": null,
+  "docs": "https://en.cppreference.com/mwiki/index.php?search=${word}",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

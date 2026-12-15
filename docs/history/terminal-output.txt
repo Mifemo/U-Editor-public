@@ -1,0 +1,71 @@
+Last login: Mon May 11 13:07:47 on ttys000
+simonhagmair@MBP-von-Simon U-Editor % swift build
+[1/1] Planning build
+Building for debugging...
+/Users/simonhagmair/Programmieren/GitHub/U-Editor/.build/checkouts/swift-composable-architecture/Sources/ComposableArchitecture/Observation/Binding+Observation.swift:86:5: error: type 'WritableKeyPath<Root, Value>' does not conform to the 'Sendable' protocol
+ 84 |     bindingAction: Self
+ 85 |   ) -> Bool where Root: ObservableState {
+ 86 |     keyPath == bindingAction.keyPath
+    |     `- error: type 'WritableKeyPath<Root, Value>' does not conform to the 'Sendable' protocol
+ 87 |   }
+ 88 | }
+
+Swift.WritableKeyPath:1:14: note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+1 | public class WritableKeyPath<Root, Value> : KeyPath<Root, Value> {
+  |              `- note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+2 |     @objc deinit
+3 | }
+/Users/simonhagmair/Programmieren/GitHub/U-Editor/.build/checkouts/swift-composable-architecture/Sources/ComposableArchitecture/Observation/Binding+Observation.swift:86:5: error: type 'WritableKeyPath<Root, Value>' does not conform to the 'Sendable' protocol
+ 84 |     bindingAction: Self
+ 85 |   ) -> Bool where Root: ObservableState {
+ 86 |     keyPath == bindingAction.keyPath
+    |     `- error: type 'WritableKeyPath<Root, Value>' does not conform to the 'Sendable' protocol
+ 87 |   }
+ 88 | }
+
+Swift.WritableKeyPath:1:14: note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+1 | public class WritableKeyPath<Root, Value> : KeyPath<Root, Value> {
+  |              `- note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+2 |     @objc deinit
+3 | }
+/Users/simonhagmair/Programmieren/GitHub/U-Editor/.build/checkouts/swift-composable-architecture/Sources/ComposableArchitecture/Observation/Binding+Observation.swift:86:5: error: type 'WritableKeyPath<Root, Value>' does not conform to the 'Sendable' protocol
+ 84 |     bindingAction: Self
+ 85 |   ) -> Bool where Root: ObservableState {
+ 86 |     keyPath == bindingAction.keyPath
+    |     `- error: type 'WritableKeyPath<Root, Value>' does not conform to the 'Sendable' protocol
+ 87 |   }
+ 88 | }
+
+Swift.WritableKeyPath:1:14: note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+1 | public class WritableKeyPath<Root, Value> : KeyPath<Root, Value> {
+  |              `- note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+2 |     @objc deinit
+3 | }
+/Users/simonhagmair/Programmieren/GitHub/U-Editor/.build/checkouts/swift-composable-architecture/Sources/ComposableArchitecture/SwiftUI/Binding.swift:235:5: error: type 'WritableKeyPath<Root, BindingState<Value>>' does not conform to the 'Sendable' protocol
+233 |     bindingAction: Self
+234 |   ) -> Bool {
+235 |     keyPath == bindingAction.keyPath
+    |     `- error: type 'WritableKeyPath<Root, BindingState<Value>>' does not conform to the 'Sendable' protocol
+236 |   }
+237 | 
+
+Swift.WritableKeyPath:1:14: note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+1 | public class WritableKeyPath<Root, Value> : KeyPath<Root, Value> {
+  |              `- note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+2 |     @objc deinit
+3 | }
+/Users/simonhagmair/Programmieren/GitHub/U-Editor/.build/checkouts/swift-composable-architecture/Sources/ComposableArchitecture/SwiftUI/Binding.swift:235:5: error: type 'WritableKeyPath<Root, BindingState<Value>>' does not conform to the 'Sendable' protocol
+233 |     bindingAction: Self
+234 |   ) -> Bool {
+235 |     keyPath == bindingAction.keyPath
+    |     `- error: type 'WritableKeyPath<Root, BindingState<Value>>' does not conform to the 'Sendable' protocol
+236 |   }
+237 | 
+
+Swift.WritableKeyPath:1:14: note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+1 | public class WritableKeyPath<Root, Value> : KeyPath<Root, Value> {
+  |              `- note: generic class 'WritableKeyPath' does not conform to the 'Sendable' protocol
+2 |     @objc deinit
+3 | }
+[80/83] Compiling ComposableArchitecture ViewStore.swift
+simonhagmair@MBP-von-Simon U-Editor % 

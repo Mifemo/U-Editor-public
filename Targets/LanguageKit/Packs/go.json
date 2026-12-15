@@ -1,0 +1,179 @@
+{
+  "id": "go",
+  "name": "Go",
+  "aliases": [
+    "golang"
+  ],
+  "extensions": [
+    "go"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "go",
+  "lexer": {
+    "keywords": [
+      "break",
+      "case",
+      "chan",
+      "const",
+      "continue",
+      "default",
+      "defer",
+      "else",
+      "fallthrough",
+      "for",
+      "func",
+      "go",
+      "goto",
+      "if",
+      "import",
+      "interface",
+      "map",
+      "package",
+      "range",
+      "return",
+      "select",
+      "struct",
+      "switch",
+      "type",
+      "var"
+    ],
+    "types": [
+      "bool",
+      "byte",
+      "complex64",
+      "complex128",
+      "error",
+      "float32",
+      "float64",
+      "int",
+      "int8",
+      "int16",
+      "int32",
+      "int64",
+      "rune",
+      "string",
+      "uint",
+      "uint8",
+      "uint16",
+      "uint32",
+      "uint64",
+      "uintptr",
+      "any"
+    ],
+    "builtins": [
+      "append",
+      "cap",
+      "close",
+      "complex",
+      "copy",
+      "delete",
+      "imag",
+      "len",
+      "make",
+      "new",
+      "panic",
+      "print",
+      "println",
+      "real",
+      "recover",
+      "fmt",
+      "os",
+      "io",
+      "errors",
+      "strings",
+      "strconv",
+      "context",
+      "time",
+      "sync"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "iota",
+      "nil"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "gopls",
+    "args": [],
+    "install": {
+      "mac": "brew install gopls",
+      "linux": "go install golang.org/x/tools/gopls@latest"
+    }
+  },
+  "dap": {
+    "cmd": "dlv",
+    "args": [
+      "dap",
+      "--listen=127.0.0.1:${port}"
+    ],
+    "type": "go",
+    "launch": {
+      "request": "launch",
+      "mode": "debug",
+      "program": "${file}",
+      "cwd": "${workspace}"
+    },
+    "install": {
+      "mac": "brew install delve",
+      "linux": "go install github.com/go-delve/delve/cmd/dlv@latest"
+    }
+  },
+  "format": {
+    "cmd": "gofmt",
+    "args": [],
+    "install": {
+      "mac": "brew install go  (includes gofmt)",
+      "linux": "sudo apt install golang-go  (includes gofmt)"
+    }
+  },
+  "lint": {
+    "cmd": "golangci-lint",
+    "args": [
+      "run",
+      "--out-format",
+      "line-number"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install golangci-lint",
+      "linux": "go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest"
+    }
+  },
+  "run": "go run ${file}",
+  "build": "go build ./...",
+  "test": "go test ./...",
+  "repl": null,
+  "docs": "https://pkg.go.dev/search?q=${word}",
+  "columns": {
+    "rulers": [],
+    "fixedForm": false
+  }
+}

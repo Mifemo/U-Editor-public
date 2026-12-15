@@ -1,0 +1,49 @@
+{
+  "id": "toml",
+  "name": "TOML",
+  "extensions": [
+    "toml"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "toml",
+  "lsp": {
+    "cmd": "taplo",
+    "args": [
+      "lsp",
+      "stdio"
+    ],
+    "install": {
+      "mac": "brew install taplo",
+      "linux": "cargo install taplo-cli --locked"
+    }
+  },
+  "format": {
+    "cmd": "taplo",
+    "args": [
+      "format",
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install taplo",
+      "linux": "cargo install taplo-cli --locked"
+    }
+  }
+}

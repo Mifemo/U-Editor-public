@@ -1,0 +1,90 @@
+{
+  "id": "swift",
+  "name": "Swift",
+  "aliases": [],
+  "extensions": ["swift"],
+  "filenames": [],
+  "shebangs": ["swift"],
+  "comment": {
+    "line": "//",
+    "block": ["/*", "*/"]
+  },
+  "brackets": [["(", ")"], ["[", "]"], ["{", "}"]],
+  "treeSitter": "swift",
+  "lexer": {
+    "keywords": [
+      "let", "var", "func", "class", "struct", "enum", "protocol", "extension", "import", "if", "else",
+      "switch", "case", "default", "for", "while", "repeat", "return", "guard", "in", "where", "throw",
+      "throws", "rethrows", "do", "catch", "try", "async", "await", "public", "private", "internal",
+      "fileprivate", "open", "static", "mutating", "nonmutating", "init", "deinit", "subscript",
+      "typealias", "associatedtype", "inout", "some", "any", "is", "as", "break", "continue",
+      "fallthrough", "defer", "lazy", "weak", "unowned", "override", "final", "required", "convenience",
+      "indirect", "operator", "actor", "nonisolated", "isolated", "get", "set", "willSet", "didSet",
+      "macro", "consuming", "borrowing"
+    ],
+    "types": [
+      "Int", "String", "Double", "Float", "Bool", "Character", "Array", "Dictionary", "Set", "Optional",
+      "Any", "AnyObject", "Void", "Never", "Error", "Result"
+    ],
+    "builtins": ["self", "Self", "super"],
+    "constants": ["true", "false", "nil"],
+    "strings": ["\"\"\"", "\""],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "sourcekit-lsp",
+    "args": [],
+    "initOptions": {},
+    "install": {
+      "mac": "xcode-select --install  (sourcekit-lsp ships with Xcode and the Command Line Tools)",
+      "linux": "Install the Swift toolchain from swift.org/install (includes sourcekit-lsp)"
+    }
+  },
+  "dap": {
+    "cmd": "lldb-dap",
+    "args": [],
+    "type": "lldb-dap",
+    "launch": {
+      "request": "launch",
+      "program": "${workspace}/.build/debug/${workspaceBase}",
+      "cwd": "${workspace}",
+      "args": []
+    },
+    "install": {
+      "mac": "xcode-select --install  (lldb-dap ships with recent Xcode; found through xcrun)",
+      "linux": "sudo apt install lldb  (provides lldb-dap), or use the Swift toolchain from swift.org"
+    }
+  },
+  "format": {
+    "cmd": "swift-format",
+    "args": ["format"],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install swift-format",
+      "linux": "Included in the Swift 6 toolchain (swift.org/install); or build github.com/swiftlang/swift-format"
+    }
+  },
+  "lint": {
+    "cmd": "swiftlint",
+    "args": ["lint", "--quiet", "--reporter", "emacs", "${file}"],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>warning|error): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install swiftlint",
+      "linux": "Download the binary from github.com/realm/SwiftLint/releases or use the swiftlint Docker image"
+    }
+  },
+  "run": "swift ${file}",
+  "build": "swift build",
+  "test": "swift test",
+  "repl": {
+    "cmd": "swift repl",
+    "fallback": null
+  },
+  "inspector": null,
+  "docs": "https://developer.apple.com/search/?q=${word}",
+  "snippets": "swift.json",
+  "columns": {
+    "rulers": [120],
+    "fixedForm": false
+  }
+}

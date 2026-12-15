@@ -1,0 +1,138 @@
+{
+  "id": "cython",
+  "name": "Cython",
+  "aliases": [
+    "pyx"
+  ],
+  "extensions": [
+    "pyx",
+    "pxd",
+    "pxi"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "def",
+      "cdef",
+      "cpdef",
+      "class",
+      "cimport",
+      "import",
+      "from",
+      "as",
+      "ctypedef",
+      "extern",
+      "nogil",
+      "with",
+      "gil",
+      "except",
+      "inline",
+      "struct",
+      "union",
+      "enum",
+      "fused",
+      "property",
+      "readonly",
+      "public",
+      "api",
+      "DEF",
+      "IF",
+      "ELIF",
+      "ELSE",
+      "include",
+      "if",
+      "elif",
+      "else",
+      "for",
+      "while",
+      "in",
+      "return",
+      "try",
+      "except",
+      "finally",
+      "raise",
+      "pass",
+      "break",
+      "continue",
+      "lambda",
+      "yield",
+      "async",
+      "await",
+      "and",
+      "or",
+      "not",
+      "is",
+      "del",
+      "global",
+      "nonlocal",
+      "assert"
+    ],
+    "types": [
+      "int",
+      "long",
+      "double",
+      "float",
+      "char",
+      "void",
+      "bint",
+      "object",
+      "unsigned",
+      "size_t",
+      "Py_ssize_t"
+    ],
+    "builtins": [
+      "print",
+      "len",
+      "range",
+      "str",
+      "int",
+      "float",
+      "list",
+      "dict",
+      "isinstance",
+      "cast",
+      "sizeof"
+    ],
+    "constants": [
+      "None",
+      "True",
+      "False",
+      "NULL"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "cython-language-server",
+    "args": [
+      "--stdio"
+    ],
+    "install": {
+      "mac": "pip install cython-language-server",
+      "linux": "pip install cython-language-server"
+    }
+  },
+  "build": "cythonize -i ${file}"
+}

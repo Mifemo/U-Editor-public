@@ -1,0 +1,61 @@
+{
+  "id": "ssh-config",
+  "name": "SSH config",
+  "aliases": [
+    "ssh"
+  ],
+  "extensions": [],
+  "filenames": [
+    "ssh_config",
+    "sshd_config"
+  ],
+  "pathPatterns": [
+    ".ssh/config",
+    ".ssh/*.conf"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "Host",
+      "Match",
+      "HostName",
+      "User",
+      "Port",
+      "IdentityFile",
+      "IdentitiesOnly",
+      "ProxyJump",
+      "ProxyCommand",
+      "ForwardAgent",
+      "ForwardX11",
+      "LocalForward",
+      "RemoteForward",
+      "DynamicForward",
+      "Include",
+      "ServerAliveInterval",
+      "ServerAliveCountMax",
+      "AddKeysToAgent",
+      "StrictHostKeyChecking",
+      "UserKnownHostsFile",
+      "Compression",
+      "ControlMaster",
+      "ControlPath",
+      "ControlPersist",
+      "PasswordAuthentication",
+      "PubkeyAuthentication",
+      "PermitRootLogin"
+    ],
+    "constants": [
+      "yes",
+      "no"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  }
+}

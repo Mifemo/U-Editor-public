@@ -1,0 +1,124 @@
+{
+  "id": "wgsl",
+  "name": "WGSL",
+  "aliases": [
+    "webgpu-shading"
+  ],
+  "extensions": [
+    "wgsl"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "fn",
+      "let",
+      "var",
+      "const",
+      "override",
+      "struct",
+      "return",
+      "if",
+      "else",
+      "for",
+      "while",
+      "loop",
+      "continuing",
+      "break",
+      "continue",
+      "switch",
+      "case",
+      "default",
+      "discard",
+      "alias",
+      "enable",
+      "requires",
+      "type",
+      "break_if",
+      "private",
+      "workgroup",
+      "uniform",
+      "storage",
+      "read",
+      "write",
+      "read_write"
+    ],
+    "types": [
+      "f32",
+      "f16",
+      "i32",
+      "u32",
+      "bool",
+      "vec2",
+      "vec3",
+      "vec4",
+      "mat2x2",
+      "mat3x3",
+      "mat4x4",
+      "array",
+      "ptr",
+      "atomic",
+      "sampler",
+      "texture_2d",
+      "texture_depth_2d"
+    ],
+    "builtins": [
+      "textureSample",
+      "textureLoad",
+      "dot",
+      "normalize",
+      "length",
+      "min",
+      "max",
+      "clamp",
+      "mix",
+      "select",
+      "cross",
+      "abs",
+      "floor",
+      "fract",
+      "pow"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "wgsl_analyzer",
+    "args": [],
+    "install": {
+      "mac": "cargo install wgsl_analyzer",
+      "linux": "cargo install wgsl_analyzer"
+    }
+  },
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

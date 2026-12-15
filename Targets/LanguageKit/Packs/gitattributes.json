@@ -1,0 +1,41 @@
+{
+  "id": "gitattributes",
+  "name": "gitattributes",
+  "extensions": [],
+  "filenames": [
+    ".gitattributes"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "text",
+      "binary",
+      "eol",
+      "diff",
+      "merge",
+      "filter",
+      "export-ignore",
+      "export-subst",
+      "linguist-language",
+      "linguist-vendored",
+      "linguist-generated",
+      "linguist-documentation",
+      "whitespace",
+      "working-tree-encoding",
+      "delta",
+      "textconv",
+      "lfs"
+    ],
+    "constants": [
+      "set",
+      "unset",
+      "unspecified",
+      "auto"
+    ],
+    "strings": []
+  }
+}

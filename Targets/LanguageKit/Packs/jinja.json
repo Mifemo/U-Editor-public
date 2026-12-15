@@ -1,0 +1,105 @@
+{
+  "id": "jinja",
+  "name": "Jinja",
+  "aliases": [
+    "jinja2"
+  ],
+  "extensions": [
+    "j2",
+    "jinja",
+    "jinja2"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "{#",
+      "#}"
+    ]
+  },
+  "brackets": [
+    [
+      "{{",
+      "}}"
+    ],
+    [
+      "{%",
+      "%}"
+    ],
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "if",
+      "elif",
+      "else",
+      "endif",
+      "for",
+      "endfor",
+      "in",
+      "block",
+      "endblock",
+      "extends",
+      "include",
+      "import",
+      "from",
+      "macro",
+      "endmacro",
+      "set",
+      "endset",
+      "with",
+      "endwith",
+      "filter",
+      "endfilter",
+      "call",
+      "endcall",
+      "raw",
+      "endraw",
+      "autoescape",
+      "endautoescape",
+      "trans",
+      "endtrans",
+      "pluralize",
+      "do",
+      "not",
+      "and",
+      "or",
+      "is",
+      "as",
+      "recursive",
+      "ignore",
+      "missing",
+      "context"
+    ],
+    "builtins": [
+      "range",
+      "dict",
+      "lipsum",
+      "cycler",
+      "joiner",
+      "namespace"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "none",
+      "True",
+      "False",
+      "None"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

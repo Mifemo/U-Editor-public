@@ -1,0 +1,139 @@
+{
+  "id": "wolfram",
+  "name": "Wolfram Language",
+  "aliases": [
+    "mathematica",
+    "wolfram",
+    "wl"
+  ],
+  "extensions": [
+    "wl",
+    "wls",
+    "nb"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "m"
+  ],
+  "contentHints": [
+    "\\(\\*",
+    "\\b(Module|Block|Map|Apply|Table|Plot)\\["
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "(*",
+      "*)"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "Module",
+      "Block",
+      "With",
+      "Function",
+      "Set",
+      "SetDelayed",
+      "Table",
+      "Do",
+      "For",
+      "While",
+      "If",
+      "Which",
+      "Switch",
+      "Return",
+      "Break",
+      "Continue",
+      "Print",
+      "Plot",
+      "Manipulate",
+      "Map",
+      "Apply",
+      "Select",
+      "Scan",
+      "Nest",
+      "Fold",
+      "Part",
+      "Length",
+      "Range",
+      "Sum",
+      "Total",
+      "Needs",
+      "Get",
+      "Begin",
+      "End",
+      "BeginPackage",
+      "EndPackage",
+      "Unprotect",
+      "Protect",
+      "Clear",
+      "Definition",
+      "Information",
+      "Import",
+      "Export"
+    ],
+    "types": [
+      "Integer",
+      "Real",
+      "Complex",
+      "String",
+      "List",
+      "Association",
+      "Image",
+      "Graph"
+    ],
+    "builtins": [
+      "Print",
+      "Plot",
+      "ListPlot",
+      "Graphics",
+      "Sin",
+      "Cos",
+      "Exp",
+      "Log",
+      "Sqrt",
+      "Range",
+      "Table",
+      "Length",
+      "Dimensions"
+    ],
+    "constants": [
+      "True",
+      "False",
+      "Null",
+      "Pi",
+      "E",
+      "I",
+      "Infinity",
+      "ComplexInfinity",
+      "Indeterminate"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "wolframscript -file ${file}",
+  "build": null,
+  "test": null,
+  "repl": {
+    "cmd": "wolframscript"
+  },
+  "docs": "https://reference.wolfram.com/search/?q=${word}"
+}

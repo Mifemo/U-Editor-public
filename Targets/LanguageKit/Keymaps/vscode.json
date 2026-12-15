@@ -1,0 +1,31 @@
+{
+  "id": "vscode",
+  "name": "Visual Studio Code",
+  "summary": "Command palette, quick open, line moves, multiple cursors and debugging keys of VS Code on macOS.",
+  "bindings": {
+    "commandPalette": "cmd+shift+p",
+    "openQuickly": "cmd+p",
+    "searchSymbols": "cmd+shift+o",
+    "goToLine": "ctrl+g",
+    "moveLineUp": "option+up",
+    "moveLineDown": "option+down",
+    "duplicateLine": "option+shift+down",
+    "addCursorAbove": "option+cmd+up",
+    "addCursorBelow": "option+cmd+down",
+    "selectAllOccurrences": "cmd+shift+l",
+    "formatDocument": "option+shift+f",
+    "jumpToDefinition": "f12",
+    "peekDefinition": "option+f12",
+    "findReferences": "shift+f12",
+    "renameSymbol": "f2",
+    "fold": "option+cmd+[",
+    "startDebugging": "f5",
+    "stop": "shift+f5",
+    "stepOver": "f10",
+    "stepInto": "f11",
+    "stepOut": "shift+f11",
+    "breakpoint": "f9",
+    "print": "ctrl+option+cmd+p",
+    "pageSetup": "ctrl+option+shift+cmd+p"
+  }
+}

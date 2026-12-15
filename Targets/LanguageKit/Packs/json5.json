@@ -1,0 +1,38 @@
+{
+  "id": "json5",
+  "name": "JSON5",
+  "extensions": [
+    "json5"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "{",
+      "}"
+    ],
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "lexer": {
+    "keywords": [],
+    "constants": [
+      "true",
+      "false",
+      "null",
+      "Infinity",
+      "NaN"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

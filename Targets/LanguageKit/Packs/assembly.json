@@ -1,0 +1,166 @@
+{
+  "id": "assembly",
+  "name": "Assembly",
+  "aliases": [
+    "asm",
+    "nasm",
+    "gas",
+    "x86 assembly"
+  ],
+  "extensions": [
+    "asm",
+    "s",
+    "S",
+    "nasm"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "inc"
+  ],
+  "contentHints": [
+    "(?im)^\\s*(section|segment|global|extern|%include|\\.text|\\.data)\\b",
+    "(?im)^\\s*(mov|push|pop|call|ret|jmp)\\s"
+  ],
+  "comment": {
+    "line": ";",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "mov",
+      "push",
+      "pop",
+      "call",
+      "ret",
+      "jmp",
+      "je",
+      "jne",
+      "jz",
+      "jnz",
+      "jl",
+      "jg",
+      "jle",
+      "jge",
+      "ja",
+      "jb",
+      "add",
+      "sub",
+      "mul",
+      "imul",
+      "div",
+      "idiv",
+      "inc",
+      "dec",
+      "and",
+      "or",
+      "xor",
+      "not",
+      "shl",
+      "shr",
+      "sar",
+      "lea",
+      "cmp",
+      "test",
+      "nop",
+      "int",
+      "syscall",
+      "section",
+      "global",
+      "extern",
+      "db",
+      "dw",
+      "dd",
+      "dq",
+      "resb",
+      "resw",
+      "resd",
+      "resq",
+      "times",
+      "equ",
+      "org",
+      "bits",
+      "align",
+      "segment",
+      "text",
+      "data",
+      "bss",
+      "macro",
+      "endmacro",
+      "proc",
+      "endp"
+    ],
+    "types": [
+      "byte",
+      "word",
+      "dword",
+      "qword"
+    ],
+    "builtins": [
+      "rax",
+      "rbx",
+      "rcx",
+      "rdx",
+      "rsi",
+      "rdi",
+      "rsp",
+      "rbp",
+      "r8",
+      "r9",
+      "r10",
+      "r11",
+      "r12",
+      "r13",
+      "r14",
+      "r15",
+      "eax",
+      "ebx",
+      "ecx",
+      "edx",
+      "esi",
+      "edi",
+      "esp",
+      "ebp",
+      "al",
+      "bl",
+      "cl",
+      "dl",
+      "ah",
+      "bh",
+      "ch",
+      "dh"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lsp": {
+    "cmd": "asm-lsp",
+    "args": [],
+    "install": {
+      "mac": "cargo install asm-lsp",
+      "linux": "cargo install asm-lsp"
+    }
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

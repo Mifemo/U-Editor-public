@@ -1,0 +1,156 @@
+{
+  "id": "java",
+  "name": "Java",
+  "aliases": [
+    "jdk"
+  ],
+  "extensions": [
+    "java"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "java",
+  "lexer": {
+    "keywords": [
+      "abstract",
+      "assert",
+      "break",
+      "case",
+      "catch",
+      "class",
+      "const",
+      "continue",
+      "default",
+      "do",
+      "else",
+      "enum",
+      "extends",
+      "final",
+      "finally",
+      "for",
+      "goto",
+      "if",
+      "implements",
+      "import",
+      "instanceof",
+      "interface",
+      "native",
+      "new",
+      "package",
+      "private",
+      "protected",
+      "public",
+      "return",
+      "static",
+      "strictfp",
+      "super",
+      "switch",
+      "synchronized",
+      "this",
+      "throw",
+      "throws",
+      "transient",
+      "try",
+      "void",
+      "volatile",
+      "while",
+      "var",
+      "record",
+      "yield",
+      "sealed",
+      "permits"
+    ],
+    "types": [
+      "boolean",
+      "byte",
+      "char",
+      "double",
+      "float",
+      "int",
+      "long",
+      "short",
+      "String",
+      "Object",
+      "Integer",
+      "Long",
+      "Double",
+      "Boolean",
+      "Character",
+      "List",
+      "Map",
+      "Set",
+      "Optional"
+    ],
+    "builtins": [
+      "System",
+      "Math",
+      "Override",
+      "Deprecated",
+      "SuppressWarnings",
+      "FunctionalInterface"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "jdtls",
+    "args": [],
+    "install": {
+      "mac": "brew install jdtls",
+      "linux": "sudo snap install jdtls  (or unpack an Eclipse JDT.LS release)"
+    }
+  },
+  "format": {
+    "cmd": "google-java-format",
+    "args": [
+      "-"
+    ],
+    "install": {
+      "mac": "brew install google-java-format",
+      "linux": "download google-java-format jar from github.com/google/google-java-format/releases (needs Java 17+)"
+    }
+  },
+  "run": "java ${file}",
+  "build": "mvn -q package",
+  "test": "mvn -q test",
+  "repl": {
+    "cmd": "jshell",
+    "args": []
+  },
+  "docs": null,
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hcl",
+  "name": "HCL",
+  "extensions": [
+    "hcl"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "hcl",
+  "format": {
+    "cmd": "terraform",
+    "args": [
+      "fmt",
+      "-"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install terraform",
+      "linux": "see developer.hashicorp.com/terraform/install"
+    }
+  }
+}

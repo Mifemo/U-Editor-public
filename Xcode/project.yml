@@ -1,0 +1,156 @@
+# Xcode project for the U-Editor app bundle: the app (linking the UEditorKit package library), its App Intents and
+# its extensions. Generate it with Scripts/generate-xcode-project.sh (XcodeGen); the .xcodeproj is not committed.
+name: U-Editor
+options:
+  bundleIdPrefix: com.mifemo
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "0.3.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "-"
+    ENABLE_HARDENED_RUNTIME: NO
+    DEAD_CODE_STRIPPING: YES
+packages:
+  UEditor:
+    path: ..
+targets:
+  U-Editor:
+    type: application
+    platform: macOS
+    sources:
+      - path: App
+      - path: Shared
+    dependencies:
+      - package: UEditor
+        product: UEditorKit
+      - target: U-Editor Quick Look
+      - target: U-Editor Controls
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mifemo.ueditor
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) UEDITOR_APP"
+        PRODUCT_NAME: U-Editor
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: U-Editor
+        CFBundleName: U-Editor
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleIconName: AppIcon
+        LSApplicationCategoryType: public.app-category.developer-tools
+        LSMinimumSystemVersion: "26.0"
+        NSPrincipalClass: NSApplication
+        NSMicrophoneUsageDescription: U-Editor transcribes speech into your documents only when you ask it to.
+        NSSpeechRecognitionUsageDescription: U-Editor transcribes audio files into your documents on this Mac.
+        NSUserActivityTypes:
+          - com.mifemo.ueditor.editing
+        NSServices:
+          - NSMenuItem:
+              default: Open in U-Editor
+            NSMessage: openFromService
+            NSPortName: U-Editor
+            NSRequiredContext: {}
+            NSSendTypes: [public.file-url, public.utf8-plain-text]
+          - NSMenuItem:
+              default: New U-Editor Document with Selection
+            NSMessage: newDocumentFromService
+            NSPortName: U-Editor
+            NSRequiredContext: {}
+            NSSendTypes: [public.utf8-plain-text]
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Document
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Alternate
+            LSItemContentTypes:
+              - net.daringfireball.markdown
+              - public.plain-text
+              - public.html
+              - public.rtf
+              - org.openxmlformats.wordprocessingml.document
+              - public.source-code
+              - public.script
+              - public.json
+              - public.xml
+              - public.yaml
+              - org.tug.tex
+          - CFBundleTypeName: Text File
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Alternate
+            CFBundleTypeExtensions: [md, markdown, mdown, tex, bib, calc, txt, log, csv, toml, ini, conf, env]
+          - CFBundleTypeName: Folder
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.folder]
+
+  U-Editor Quick Look:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: QuickLook
+    dependencies:
+      - package: UEditor
+        product: MarkdownCore
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mifemo.ueditor.quicklook
+    entitlements:
+      path: QuickLook/QuickLook.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.files.user-selected.read-only: true
+    info:
+      path: QuickLook/Info.plist
+      properties:
+        CFBundleDisplayName: U-Editor Preview
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.quicklook.preview
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).PreviewProvider
+          NSExtensionAttributes:
+            QLIsDataBasedPreview: true
+            QLSupportsSearchableItems: false
+            QLSupportedContentTypes:
+              - net.daringfireball.markdown
+              - org.tug.tex
+
+  U-Editor Controls:
+    type: app-extension
+    platform: macOS
+    sources:
+      - path: Controls
+      - path: Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.mifemo.ueditor.controls
+    entitlements:
+      path: Controls/Controls.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+    info:
+      path: Controls/Info.plist
+      properties:
+        CFBundleDisplayName: U-Editor Controls
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+
+schemes:
+  U-Editor:
+    build:
+      targets:
+        U-Editor: all
+        U-Editor Quick Look: all
+        U-Editor Controls: all
+    run:
+      config: Debug
+    archive:
+      config: Release

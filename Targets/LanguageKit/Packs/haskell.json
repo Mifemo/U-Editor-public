@@ -1,0 +1,159 @@
+{
+  "id": "haskell",
+  "name": "Haskell",
+  "aliases": [
+    "hs"
+  ],
+  "extensions": [
+    "hs",
+    "lhs"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "--",
+    "block": [
+      "{-",
+      "-}"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "haskell",
+  "lexer": {
+    "keywords": [
+      "case",
+      "class",
+      "data",
+      "default",
+      "deriving",
+      "do",
+      "else",
+      "foreign",
+      "if",
+      "import",
+      "in",
+      "infix",
+      "infixl",
+      "infixr",
+      "instance",
+      "let",
+      "module",
+      "newtype",
+      "of",
+      "then",
+      "type",
+      "where",
+      "forall",
+      "mdo",
+      "rec",
+      "proc",
+      "family",
+      "pattern"
+    ],
+    "types": [
+      "Int",
+      "Integer",
+      "Double",
+      "Float",
+      "Char",
+      "String",
+      "Bool",
+      "Maybe",
+      "Either",
+      "IO",
+      "Ordering",
+      "Word"
+    ],
+    "builtins": [
+      "map",
+      "filter",
+      "foldr",
+      "foldl",
+      "putStrLn",
+      "print",
+      "show",
+      "read",
+      "return",
+      "pure",
+      "fmap",
+      "mapM_",
+      "length",
+      "id",
+      "const",
+      "concatMap",
+      "zip"
+    ],
+    "constants": [
+      "True",
+      "False",
+      "Nothing",
+      "Just",
+      "Left",
+      "Right"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "haskell-language-server-wrapper",
+    "args": [
+      "--lsp"
+    ],
+    "install": {
+      "mac": "ghcup install hls  (or: brew install haskell-language-server)",
+      "linux": "ghcup install hls  (or: sudo apt install haskell-language-server)"
+    }
+  },
+  "format": {
+    "cmd": "ormolu",
+    "args": [
+      "--stdin-input-file",
+      "${file}"
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install ormolu",
+      "linux": "cabal install ormolu"
+    }
+  },
+  "lint": {
+    "cmd": "hlint",
+    "args": [
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install hlint",
+      "linux": "cabal install hlint"
+    }
+  },
+  "run": "runghc ${file}",
+  "build": "cabal build",
+  "test": "cabal test",
+  "repl": {
+    "cmd": "ghci",
+    "fallback": "ghci"
+  },
+  "docs": "https://hoogle.haskell.org/?hoogle=${word}",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}

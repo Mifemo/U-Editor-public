@@ -1,0 +1,35 @@
+{
+  "id": "makefile",
+  "name": "Makefile",
+  "aliases": [
+    "make",
+    "gnumake"
+  ],
+  "extensions": [
+    "mk",
+    "mak"
+  ],
+  "filenames": [
+    "Makefile",
+    "GNUmakefile",
+    "makefile"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "make",
+  "build": "make -f ${file}",
+  "test": "make test",
+  "run": "make -f ${file}"
+}

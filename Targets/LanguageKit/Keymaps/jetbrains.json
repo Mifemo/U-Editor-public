@@ -1,0 +1,27 @@
+{
+  "id": "jetbrains",
+  "name": "JetBrains (IntelliJ, PyCharm)",
+  "summary": "Find Action, duplicate line, reformat, rename and debugging keys of the JetBrains macOS keymap.",
+  "bindings": {
+    "commandPalette": "cmd+shift+a",
+    "codeActions": "option+return",
+    "duplicateLine": "cmd+d",
+    "selectNext": "ctrl+g",
+    "deleteLine": "cmd+delete",
+    "moveLineUp": "option+shift+up",
+    "moveLineDown": "option+shift+down",
+    "joinLines": "ctrl+shift+j",
+    "expandSelection": "option+up",
+    "shrinkSelection": "option+down",
+    "renameSymbol": "shift+f6",
+    "findReferences": "option+f7",
+    "formatDocument": "option+cmd+l",
+    "organizeImports": "ctrl+option+o",
+    "run": "ctrl+r",
+    "build": "cmd+f9",
+    "stepOver": "f8",
+    "stepInto": "f7",
+    "stepOut": "shift+f8",
+    "breakpoint": "cmd+f8"
+  }
+}

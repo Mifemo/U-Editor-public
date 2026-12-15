@@ -1,0 +1,54 @@
+{
+  "id": "rmarkdown",
+  "name": "R Markdown",
+  "aliases": [
+    "rmarkdown",
+    "r markdown",
+    "rmd"
+  ],
+  "extensions": [
+    "rmd"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "contentHints": [
+    "(?m)^```\\{r",
+    "(?m)^```\\{\\w+"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [],
+    "types": [],
+    "builtins": [],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "run": "Rscript -e \"rmarkdown::render('${file}')\"",
+  "build": "Rscript -e \"rmarkdown::render('${file}')\"",
+  "test": null,
+  "repl": null,
+  "docs": "https://rmarkdown.rstudio.com/"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "typst",
+  "name": "Typst",
+  "aliases": [],
+  "extensions": [
+    "typ"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "let",
+      "set",
+      "show",
+      "import",
+      "include",
+      "as",
+      "if",
+      "else",
+      "for",
+      "while",
+      "in",
+      "not",
+      "and",
+      "or",
+      "return",
+      "break",
+      "continue",
+      "context",
+      "true",
+      "false",
+      "none",
+      "auto",
+      "function",
+      "export"
+    ],
+    "types": [
+      "str",
+      "int",
+      "float",
+      "bool",
+      "array",
+      "dictionary",
+      "content",
+      "length",
+      "color"
+    ],
+    "builtins": [
+      "heading",
+      "text",
+      "image",
+      "figure",
+      "table",
+      "grid",
+      "stack",
+      "box",
+      "block",
+      "par",
+      "link",
+      "ref",
+      "cite",
+      "bibliography",
+      "outline",
+      "raw",
+      "lorem"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "none",
+      "auto"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "tinymist",
+    "args": [
+      "lsp"
+    ],
+    "install": {
+      "mac": "brew install tinymist",
+      "linux": "cargo install --locked tinymist"
+    }
+  },
+  "run": "typst compile ${file}",
+  "build": "typst compile ${file}"
+}

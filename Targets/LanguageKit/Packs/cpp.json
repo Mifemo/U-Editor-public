@@ -1,0 +1,234 @@
+{
+  "id": "cpp",
+  "name": "C++",
+  "aliases": [
+    "cplusplus",
+    "cxx"
+  ],
+  "extensions": [
+    "cpp",
+    "cc",
+    "cxx",
+    "c++",
+    "hpp",
+    "hh",
+    "hxx",
+    "h++"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "weakExtensions": [
+    "h"
+  ],
+  "contentHints": [
+    "\\bnamespace\\s+\\w",
+    "\\btemplate\\s*<",
+    "\\bstd::",
+    "\\busing\\s+namespace\\b",
+    "\\bclass\\s+\\w+\\s*[:{]"
+  ],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "cpp",
+  "lexer": {
+    "keywords": [
+      "auto",
+      "break",
+      "case",
+      "char",
+      "const",
+      "continue",
+      "default",
+      "do",
+      "double",
+      "else",
+      "enum",
+      "extern",
+      "float",
+      "for",
+      "goto",
+      "if",
+      "inline",
+      "int",
+      "long",
+      "register",
+      "restrict",
+      "return",
+      "short",
+      "signed",
+      "sizeof",
+      "static",
+      "struct",
+      "switch",
+      "typedef",
+      "union",
+      "unsigned",
+      "void",
+      "volatile",
+      "while",
+      "bool",
+      "alignas",
+      "alignof",
+      "asm",
+      "catch",
+      "class",
+      "co_await",
+      "co_return",
+      "co_yield",
+      "concept",
+      "consteval",
+      "constexpr",
+      "constinit",
+      "const_cast",
+      "decltype",
+      "delete",
+      "dynamic_cast",
+      "explicit",
+      "export",
+      "final",
+      "friend",
+      "mutable",
+      "namespace",
+      "new",
+      "noexcept",
+      "operator",
+      "override",
+      "private",
+      "protected",
+      "public",
+      "reinterpret_cast",
+      "requires",
+      "static_assert",
+      "static_cast",
+      "template",
+      "this",
+      "thread_local",
+      "throw",
+      "try",
+      "typeid",
+      "typename",
+      "using",
+      "virtual"
+    ],
+    "types": [
+      "string",
+      "vector",
+      "map",
+      "set",
+      "unordered_map",
+      "unordered_set",
+      "array",
+      "pair",
+      "tuple",
+      "optional",
+      "variant",
+      "shared_ptr",
+      "unique_ptr",
+      "weak_ptr",
+      "size_t",
+      "int8_t",
+      "int16_t",
+      "int32_t",
+      "int64_t",
+      "uint8_t",
+      "uint16_t",
+      "uint32_t",
+      "uint64_t"
+    ],
+    "builtins": [
+      "std",
+      "cout",
+      "cin",
+      "cerr",
+      "clog",
+      "endl",
+      "printf"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "nullptr",
+      "NULL"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "clangd",
+    "args": [],
+    "install": {
+      "mac": "brew install llvm",
+      "linux": "sudo apt install clangd"
+    }
+  },
+  "dap": {
+    "cmd": "lldb-dap",
+    "args": [],
+    "type": "lldb-dap",
+    "launch": {
+      "request": "launch",
+      "program": "${fileDir}/${fileBasenameNoExtension}",
+      "cwd": "${workspace}",
+      "args": []
+    },
+    "install": {
+      "mac": "xcode-select --install  (Xcode 16+ ships lldb-dap) or brew install llvm",
+      "linux": "sudo apt install lldb"
+    }
+  },
+  "format": {
+    "cmd": "clang-format",
+    "args": [
+      "--assume-filename=${file}"
+    ],
+    "install": {
+      "mac": "brew install clang-format",
+      "linux": "sudo apt install clang-format"
+    }
+  },
+  "lint": {
+    "cmd": "clang-tidy",
+    "args": [
+      "${file}",
+      "--quiet"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install llvm",
+      "linux": "sudo apt install clang-tidy"
+    }
+  },
+  "run": "c++ -std=c++17 -Wall ${file} -o ${fileDir}/${fileBasenameNoExtension} && ${fileDir}/${fileBasenameNoExtension}",
+  "build": "cmake --build build",
+  "test": "ctest --test-dir build",
+  "repl": null,
+  "docs": "https://en.cppreference.com/mwiki/index.php?search=${word}",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

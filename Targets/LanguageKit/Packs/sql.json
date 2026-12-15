@@ -1,0 +1,205 @@
+{
+  "id": "sql",
+  "name": "SQL",
+  "aliases": [
+    "postgres",
+    "postgresql",
+    "mysql",
+    "sqlite",
+    "plsql"
+  ],
+  "extensions": [
+    "sql"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "--",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "sql",
+  "lexer": {
+    "keywords": [
+      "select",
+      "from",
+      "where",
+      "insert",
+      "into",
+      "values",
+      "update",
+      "set",
+      "delete",
+      "create",
+      "table",
+      "alter",
+      "drop",
+      "index",
+      "view",
+      "join",
+      "inner",
+      "outer",
+      "left",
+      "right",
+      "full",
+      "cross",
+      "on",
+      "as",
+      "and",
+      "or",
+      "not",
+      "in",
+      "is",
+      "null",
+      "like",
+      "between",
+      "exists",
+      "case",
+      "when",
+      "then",
+      "else",
+      "end",
+      "group",
+      "by",
+      "order",
+      "having",
+      "limit",
+      "offset",
+      "union",
+      "all",
+      "distinct",
+      "primary",
+      "key",
+      "foreign",
+      "references",
+      "default",
+      "unique",
+      "check",
+      "constraint",
+      "with",
+      "recursive",
+      "returning",
+      "begin",
+      "commit",
+      "rollback",
+      "transaction",
+      "declare",
+      "cursor",
+      "fetch",
+      "returns",
+      "function",
+      "procedure",
+      "trigger",
+      "database",
+      "schema",
+      "grant",
+      "revoke",
+      "if",
+      "replace",
+      "truncate"
+    ],
+    "types": [
+      "int",
+      "integer",
+      "bigint",
+      "smallint",
+      "tinyint",
+      "decimal",
+      "numeric",
+      "float",
+      "real",
+      "double",
+      "varchar",
+      "char",
+      "text",
+      "boolean",
+      "bool",
+      "date",
+      "time",
+      "timestamp",
+      "datetime",
+      "blob",
+      "json",
+      "jsonb",
+      "uuid",
+      "serial"
+    ],
+    "builtins": [
+      "count",
+      "sum",
+      "avg",
+      "min",
+      "max",
+      "coalesce",
+      "nullif",
+      "cast",
+      "concat",
+      "substring",
+      "length",
+      "now",
+      "current_date",
+      "current_timestamp"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lsp": {
+    "cmd": "sqls",
+    "args": [],
+    "install": {
+      "mac": "brew install sqls",
+      "linux": "go install github.com/sqls-server/sqls@latest"
+    }
+  },
+  "format": {
+    "cmd": "sql-formatter",
+    "args": [],
+    "install": {
+      "mac": "npm install -g sql-formatter",
+      "linux": "npm install -g sql-formatter  (Node.js: sudo apt install nodejs npm)"
+    }
+  },
+  "lint": {
+    "cmd": "sqlfluff",
+    "args": [
+      "lint",
+      "--format",
+      "parseable",
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "pipx install sqlfluff",
+      "linux": "pipx install sqlfluff"
+    }
+  },
+  "run": null,
+  "build": null,
+  "test": null,
+  "repl": null,
+  "docs": null
+}

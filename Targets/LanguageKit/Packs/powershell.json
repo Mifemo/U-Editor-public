@@ -1,0 +1,143 @@
+{
+  "id": "powershell",
+  "name": "PowerShell",
+  "aliases": [
+    "pwsh",
+    "posh"
+  ],
+  "extensions": [
+    "ps1",
+    "psm1",
+    "psd1"
+  ],
+  "filenames": [],
+  "shebangs": [
+    "pwsh"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "<#",
+      "#>"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "begin",
+      "break",
+      "catch",
+      "class",
+      "continue",
+      "data",
+      "define",
+      "do",
+      "dynamicparam",
+      "else",
+      "elseif",
+      "end",
+      "enum",
+      "exit",
+      "filter",
+      "finally",
+      "for",
+      "foreach",
+      "from",
+      "function",
+      "hidden",
+      "if",
+      "in",
+      "param",
+      "process",
+      "return",
+      "static",
+      "switch",
+      "throw",
+      "trap",
+      "try",
+      "until",
+      "using",
+      "var",
+      "while",
+      "workflow"
+    ],
+    "types": [
+      "string",
+      "int",
+      "bool",
+      "double",
+      "float",
+      "char",
+      "array",
+      "hashtable",
+      "datetime",
+      "object",
+      "void",
+      "PSCustomObject",
+      "pscredential",
+      "guid"
+    ],
+    "builtins": [
+      "Write-Host",
+      "Write-Output",
+      "Get-ChildItem",
+      "Get-Content",
+      "Set-Content",
+      "Get-Item",
+      "Set-Item",
+      "Invoke-Command",
+      "Invoke-WebRequest",
+      "Invoke-RestMethod",
+      "Where-Object",
+      "ForEach-Object",
+      "Select-Object",
+      "Sort-Object",
+      "Import-Module",
+      "Get-Command",
+      "Get-Help"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": true
+  },
+  "lint": {
+    "cmd": "pwsh",
+    "args": [
+      "-NoProfile",
+      "-Command",
+      "Invoke-ScriptAnalyzer -Path '${file}' | ForEach-Object { '{0}:{1}:{2}: {3} {4}' -f $_.ScriptName,$_.Line,$_.Column,$_.Severity,$_.Message }"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<sev>\\w+) (?<msg>.*)$",
+    "install": {
+      "mac": "brew install --cask powershell; then Install-Module PSScriptAnalyzer",
+      "linux": "sudo snap install powershell --classic; then Install-Module PSScriptAnalyzer"
+    }
+  },
+  "run": "pwsh -NoProfile -File ${file}",
+  "build": null,
+  "test": "pwsh -NoProfile -Command Invoke-Pester",
+  "repl": {
+    "cmd": "pwsh"
+  },
+  "docs": "https://learn.microsoft.com/en-us/search/?terms=${word}%20powershell"
+}

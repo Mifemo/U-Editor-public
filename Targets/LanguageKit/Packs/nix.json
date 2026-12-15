@@ -1,0 +1,79 @@
+{
+  "id": "nix",
+  "name": "Nix",
+  "extensions": [
+    "nix"
+  ],
+  "comment": {
+    "line": "#",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "let",
+      "in",
+      "with",
+      "rec",
+      "inherit",
+      "if",
+      "then",
+      "else",
+      "assert",
+      "or"
+    ],
+    "builtins": [
+      "import",
+      "builtins",
+      "derivation",
+      "throw",
+      "abort",
+      "toString",
+      "map",
+      "filter"
+    ],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "''"
+    ]
+  },
+  "lsp": {
+    "cmd": "nil",
+    "args": [],
+    "install": {
+      "mac": "nix profile install nixpkgs#nil",
+      "linux": "nix profile install nixpkgs#nil"
+    }
+  },
+  "format": {
+    "cmd": "nixfmt",
+    "args": [],
+    "inPlace": false,
+    "install": {
+      "mac": "nix profile install nixpkgs#nixfmt-rfc-style",
+      "linux": "nix profile install nixpkgs#nixfmt-rfc-style"
+    }
+  },
+  "run": "nix-instantiate --parse ${file}"
+}

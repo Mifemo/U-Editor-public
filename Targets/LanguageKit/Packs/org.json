@@ -1,0 +1,57 @@
+{
+  "id": "org",
+  "name": "Org",
+  "aliases": [
+    "org-mode"
+  ],
+  "extensions": [
+    "org"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "#+TITLE",
+      "#+AUTHOR",
+      "#+DATE",
+      "#+EMAIL",
+      "#+OPTIONS",
+      "#+STARTUP",
+      "#+FILETAGS",
+      "#+BEGIN_SRC",
+      "#+END_SRC",
+      "#+BEGIN_EXAMPLE",
+      "#+END_EXAMPLE",
+      "#+BEGIN_QUOTE",
+      "#+END_QUOTE",
+      "#+BEGIN_EXPORT",
+      "#+END_EXPORT",
+      "#+TBLFM",
+      "#+CALL",
+      "#+RESULTS",
+      "#+NAME",
+      "#+HEADER",
+      "#+CAPTION",
+      "TODO",
+      "DONE",
+      "NEXT",
+      "WAITING",
+      "CANCELLED",
+      "SCHEDULED",
+      "DEADLINE",
+      "CLOSED",
+      "PROPERTIES",
+      "END",
+      "TAGS"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [],
+    "caseInsensitive": false
+  }
+}

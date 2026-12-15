@@ -1,0 +1,46 @@
+{
+  "id": "ndjson",
+  "name": "NDJSON",
+  "aliases": [
+    "jsonl",
+    "jsonlines"
+  ],
+  "extensions": [
+    "ndjson",
+    "jsonl"
+  ],
+  "brackets": [
+    [
+      "{",
+      "}"
+    ],
+    [
+      "[",
+      "]"
+    ]
+  ],
+  "lexer": {
+    "keywords": [],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\""
+    ]
+  },
+  "run": "jq -c . ${file}",
+  "format": {
+    "cmd": "jq",
+    "args": [
+      "-c",
+      "."
+    ],
+    "inPlace": false,
+    "install": {
+      "mac": "brew install jq",
+      "linux": "sudo apt install jq"
+    }
+  }
+}

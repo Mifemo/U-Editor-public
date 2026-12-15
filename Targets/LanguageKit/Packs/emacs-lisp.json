@@ -1,0 +1,106 @@
+{
+  "id": "emacs-lisp",
+  "name": "Emacs Lisp",
+  "aliases": [
+    "elisp"
+  ],
+  "extensions": [
+    "el"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": ";",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "defun",
+      "defmacro",
+      "defvar",
+      "defconst",
+      "defcustom",
+      "defgroup",
+      "defface",
+      "defsubst",
+      "defalias",
+      "let",
+      "let*",
+      "lambda",
+      "if",
+      "cond",
+      "when",
+      "unless",
+      "while",
+      "progn",
+      "prog1",
+      "setq",
+      "and",
+      "or",
+      "not",
+      "condition-case",
+      "unwind-protect",
+      "catch",
+      "throw",
+      "save-excursion",
+      "save-restriction",
+      "with-current-buffer",
+      "interactive",
+      "require",
+      "provide",
+      "declare-function",
+      "autoload",
+      "cl-defun",
+      "cl-loop",
+      "pcase",
+      "dolist",
+      "dotimes"
+    ],
+    "types": [],
+    "builtins": [
+      "message",
+      "insert",
+      "goto-char",
+      "point",
+      "buffer-string",
+      "car",
+      "cdr",
+      "cons",
+      "list",
+      "mapcar",
+      "concat",
+      "format",
+      "string=",
+      "setq-local",
+      "add-hook",
+      "define-key",
+      "global-set-key",
+      "funcall",
+      "apply"
+    ],
+    "constants": [
+      "t",
+      "nil"
+    ],
+    "strings": [
+      "\""
+    ],
+    "caseInsensitive": false
+  },
+  "run": "emacs --script ${file}",
+  "test": "emacs -batch -l ert -l ${file} -f ert-run-tests-batch-and-exit"
+}

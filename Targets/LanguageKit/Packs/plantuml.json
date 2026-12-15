@@ -1,0 +1,91 @@
+{
+  "id": "plantuml",
+  "name": "PlantUML",
+  "aliases": [
+    "uml"
+  ],
+  "extensions": [
+    "puml",
+    "plantuml"
+  ],
+  "comment": {
+    "line": "'",
+    "block": [
+      "/'",
+      "'/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "@startuml",
+      "@enduml",
+      "participant",
+      "actor",
+      "boundary",
+      "control",
+      "entity",
+      "database",
+      "class",
+      "interface",
+      "abstract",
+      "enum",
+      "package",
+      "component",
+      "usecase",
+      "node",
+      "note",
+      "end",
+      "alt",
+      "else",
+      "loop",
+      "par",
+      "group",
+      "activate",
+      "deactivate",
+      "title",
+      "skinparam",
+      "as",
+      "left",
+      "right",
+      "top",
+      "bottom",
+      "hide",
+      "show",
+      "autonumber",
+      "start",
+      "stop",
+      "if",
+      "endif",
+      "repeat",
+      "while",
+      "endwhile",
+      "partition",
+      "rectangle",
+      "queue",
+      "folder"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  },
+  "run": "plantuml -tpng ${file}"
+}

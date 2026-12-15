@@ -1,0 +1,51 @@
+{
+  "id": "drawio",
+  "name": "draw.io diagram",
+  "aliases": [
+    "diagrams-net"
+  ],
+  "extensions": [
+    "drawio"
+  ],
+  "comment": {
+    "line": null,
+    "block": [
+      "<!--",
+      "-->"
+    ]
+  },
+  "brackets": [
+    [
+      "<",
+      ">"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "mxfile",
+      "diagram",
+      "mxGraphModel",
+      "root",
+      "mxCell",
+      "mxGeometry",
+      "mxPoint",
+      "id",
+      "parent",
+      "value",
+      "style",
+      "vertex",
+      "edge",
+      "source",
+      "target",
+      "as",
+      "x",
+      "y",
+      "width",
+      "height"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "fish",
+  "name": "Fish",
+  "aliases": [
+    "fish-shell"
+  ],
+  "extensions": [
+    "fish"
+  ],
+  "filenames": [],
+  "shebangs": [
+    "fish"
+  ],
+  "comment": {
+    "line": "#",
+    "block": null
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "function",
+      "end",
+      "if",
+      "else",
+      "switch",
+      "case",
+      "for",
+      "while",
+      "begin",
+      "return",
+      "set",
+      "and",
+      "or",
+      "not",
+      "in",
+      "break",
+      "continue",
+      "command",
+      "builtin",
+      "contains",
+      "exec",
+      "exit",
+      "source",
+      "string",
+      "test",
+      "functions",
+      "argparse",
+      "status",
+      "count",
+      "math",
+      "read",
+      "eval",
+      "echo",
+      "printf",
+      "abbr",
+      "alias",
+      "bind",
+      "cd",
+      "complete",
+      "emit",
+      "random",
+      "set_color",
+      "block"
+    ],
+    "types": [],
+    "builtins": [
+      "echo",
+      "printf",
+      "set",
+      "test",
+      "string",
+      "math",
+      "read",
+      "status",
+      "count"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "fish-lsp",
+    "args": [
+      "start"
+    ],
+    "install": {
+      "mac": "npm install -g fish-lsp",
+      "linux": "npm install -g fish-lsp  (Node.js: sudo apt install nodejs npm)"
+    }
+  },
+  "format": {
+    "cmd": "fish_indent",
+    "args": [],
+    "install": {
+      "mac": "brew install fish",
+      "linux": "sudo apt install fish"
+    }
+  },
+  "run": "fish ${file}",
+  "build": null,
+  "test": null,
+  "repl": {
+    "cmd": "fish"
+  },
+  "docs": null
+}

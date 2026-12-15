@@ -1,0 +1,161 @@
+{
+  "id": "glsl",
+  "name": "GLSL",
+  "aliases": [
+    "opengl-shading"
+  ],
+  "extensions": [
+    "glsl",
+    "vert",
+    "frag",
+    "geom",
+    "comp"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "lexer": {
+    "keywords": [
+      "void",
+      "if",
+      "else",
+      "for",
+      "while",
+      "do",
+      "return",
+      "break",
+      "continue",
+      "discard",
+      "switch",
+      "case",
+      "default",
+      "struct",
+      "uniform",
+      "in",
+      "out",
+      "inout",
+      "const",
+      "layout",
+      "flat",
+      "smooth",
+      "noperspective",
+      "centroid",
+      "precision",
+      "highp",
+      "mediump",
+      "lowp",
+      "attribute",
+      "varying",
+      "buffer",
+      "shared",
+      "invariant",
+      "subroutine",
+      "true",
+      "false"
+    ],
+    "types": [
+      "float",
+      "double",
+      "int",
+      "uint",
+      "bool",
+      "vec2",
+      "vec3",
+      "vec4",
+      "ivec2",
+      "ivec3",
+      "ivec4",
+      "uvec2",
+      "uvec3",
+      "uvec4",
+      "bvec2",
+      "bvec3",
+      "bvec4",
+      "mat2",
+      "mat3",
+      "mat4",
+      "mat2x3",
+      "mat3x4",
+      "sampler2D",
+      "samplerCube",
+      "sampler3D",
+      "image2D"
+    ],
+    "builtins": [
+      "texture",
+      "texture2D",
+      "normalize",
+      "dot",
+      "cross",
+      "mix",
+      "clamp",
+      "length",
+      "reflect",
+      "refract",
+      "pow",
+      "min",
+      "max",
+      "abs",
+      "sin",
+      "cos",
+      "floor",
+      "fract",
+      "step",
+      "smoothstep",
+      "gl_Position",
+      "gl_FragColor"
+    ],
+    "constants": [
+      "true",
+      "false"
+    ],
+    "strings": [],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "glsl_analyzer",
+    "args": [],
+    "install": {
+      "mac": "cargo install glsl_analyzer",
+      "linux": "cargo install glsl_analyzer"
+    }
+  },
+  "lint": {
+    "cmd": "glslangValidator",
+    "args": [
+      "${file}"
+    ],
+    "matcher": "^(?<sev>ERROR|WARNING): (?<file>[^:\\n]+):(?<line>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install glslang",
+      "linux": "sudo apt install glslang-tools"
+    }
+  },
+  "build": "glslangValidator -V ${file} -o ${fileBasenameNoExtension}.spv",
+  "columns": {
+    "rulers": [
+      100
+    ],
+    "fixedForm": false
+  }
+}

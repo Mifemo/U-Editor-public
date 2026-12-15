@@ -1,0 +1,189 @@
+{
+  "id": "kotlin",
+  "name": "Kotlin",
+  "aliases": [
+    "kts"
+  ],
+  "extensions": [
+    "kt",
+    "kts"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "/*",
+      "*/"
+    ]
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ],
+    [
+      "[",
+      "]"
+    ],
+    [
+      "{",
+      "}"
+    ]
+  ],
+  "treeSitter": "kotlin",
+  "lexer": {
+    "keywords": [
+      "as",
+      "break",
+      "class",
+      "continue",
+      "do",
+      "else",
+      "false",
+      "for",
+      "fun",
+      "if",
+      "in",
+      "interface",
+      "is",
+      "null",
+      "object",
+      "package",
+      "return",
+      "super",
+      "this",
+      "throw",
+      "true",
+      "try",
+      "typealias",
+      "val",
+      "var",
+      "when",
+      "while",
+      "by",
+      "catch",
+      "constructor",
+      "delegate",
+      "dynamic",
+      "field",
+      "file",
+      "finally",
+      "get",
+      "import",
+      "init",
+      "param",
+      "property",
+      "receiver",
+      "set",
+      "setparam",
+      "where",
+      "actual",
+      "abstract",
+      "annotation",
+      "companion",
+      "const",
+      "crossinline",
+      "data",
+      "enum",
+      "external",
+      "final",
+      "infix",
+      "inline",
+      "inner",
+      "internal",
+      "lateinit",
+      "noinline",
+      "open",
+      "operator",
+      "out",
+      "override",
+      "private",
+      "protected",
+      "public",
+      "reified",
+      "sealed",
+      "suspend",
+      "tailrec",
+      "vararg"
+    ],
+    "types": [
+      "Any",
+      "Unit",
+      "Nothing",
+      "Int",
+      "Long",
+      "Short",
+      "Byte",
+      "Double",
+      "Float",
+      "Boolean",
+      "Char",
+      "String",
+      "Array",
+      "List",
+      "Map",
+      "Set",
+      "Pair"
+    ],
+    "builtins": [],
+    "constants": [
+      "true",
+      "false",
+      "null"
+    ],
+    "strings": [
+      "\"",
+      "'"
+    ],
+    "caseInsensitive": false
+  },
+  "lsp": {
+    "cmd": "kotlin-lsp",
+    "args": [
+      "--stdio"
+    ],
+    "alternatives": [
+      "kotlin-language-server"
+    ],
+    "install": {
+      "mac": "brew install JetBrains/utils/kotlin-lsp",
+      "linux": "download kotlin-lsp from github.com/Kotlin/kotlin-lsp releases"
+    }
+  },
+  "format": {
+    "cmd": "ktlint",
+    "args": [
+      "--format",
+      "--stdin"
+    ],
+    "install": {
+      "mac": "brew install ktlint",
+      "linux": "download ktlint binary from github.com/pinterest/ktlint/releases"
+    }
+  },
+  "lint": {
+    "cmd": "ktlint",
+    "args": [
+      "${file}"
+    ],
+    "matcher": "^(?<file>[^:\\n]+):(?<line>\\d+):(?<col>\\d+): (?<msg>.*)$",
+    "install": {
+      "mac": "brew install ktlint",
+      "linux": "download ktlint binary from github.com/pinterest/ktlint/releases"
+    }
+  },
+  "run": "kotlinc ${file} -include-runtime -d ${fileDir}/${fileBasenameNoExtension}.jar && java -jar ${fileDir}/${fileBasenameNoExtension}.jar",
+  "build": "gradle build",
+  "test": "gradle test",
+  "repl": {
+    "cmd": "kotlinc"
+  },
+  "docs": null,
+  "columns": {
+    "rulers": [
+      120
+    ],
+    "fixedForm": false
+  }
+}

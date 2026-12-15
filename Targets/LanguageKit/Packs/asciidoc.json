@@ -1,0 +1,65 @@
+{
+  "id": "asciidoc",
+  "name": "AsciiDoc",
+  "aliases": [
+    "asciidoctor"
+  ],
+  "extensions": [
+    "adoc",
+    "asciidoc"
+  ],
+  "filenames": [],
+  "shebangs": [],
+  "comment": {
+    "line": "//",
+    "block": [
+      "////",
+      "////"
+    ]
+  },
+  "brackets": [],
+  "lexer": {
+    "keywords": [
+      "NOTE",
+      "TIP",
+      "IMPORTANT",
+      "WARNING",
+      "CAUTION",
+      "TODO",
+      "include",
+      "ifdef",
+      "ifndef",
+      "ifeval",
+      "endif",
+      "image",
+      "video",
+      "audio",
+      "link",
+      "xref",
+      "footnote",
+      "admonition",
+      "toc",
+      "sidebar",
+      "example",
+      "listing",
+      "literal",
+      "pass",
+      "quote",
+      "verse",
+      "sourcecode",
+      "source"
+    ],
+    "types": [],
+    "builtins": [],
+    "strings": [],
+    "caseInsensitive": false
+  },
+  "run": "asciidoctor ${file}",
+  "build": "asciidoctor ${file}",
+  "columns": {
+    "rulers": [
+      80
+    ],
+    "fixedForm": false
+  }
+}
